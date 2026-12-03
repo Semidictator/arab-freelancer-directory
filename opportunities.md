@@ -299,3 +299,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not verified today: eligible countries; PartnerStack payout methods for Saudi/Gulf residents; whether the 20% applies to customers billed in local currency (terms mention USD conversion of GBP/EUR only).
 - Fit: low-medium. Useful only for freelancers/agencies who manage client pipelines; no page currently recommends a CRM. Would need a neutral, quality-first comparison (with free options) before any mention.
 - Status: researched only; not signed up; no referral link on the site.
+
+## Saily eSIM Affiliate Program (by Nord Security) (added 2026-12-03 08:00 Asia/Riyadh)
+- What: affiliate programme of Saily, the travel eSIM app from Nord Security (NordVPN). Official page read 3 Dec 2026: https://saily.com/affiliate/ (curl from the box got a 403 bot check; read through the fetch tool).
+- Terms on the official page: "earn 15% with every new user"; application form then review; a dedicated partnership manager shares tracking links; no website or blog required (YouTube/social accepted); 30-day cookie ("If a sale happens within 30 days of a customer visiting Saily, you will still get paid"); SEO support and marketing assets provided. Other Nord Security products via affiliate@sailymedia.com (not contacted).
+- Not verified today: whether 15% applies to the first purchase only or recurring top-ups; payout method, threshold and network; eligible countries (Saudi/Gulf residents); full programme terms (not linked from the page).
+- Fit: medium. travel-booking.html #esim compares eSIM vs roaming (Airalo already listed above); any mention would need a neutral comparison with operator roaming and Airalo, with disclosure.
+- Also checked: Holafly affiliate page (https://esim.holafly.com/affiliate-program/) — commission per sale via affiliate coupon, contact-form application, but no rate, cookie or payout published, so not added.
+- Status: researched only; not signed up; no referral link on the site.
