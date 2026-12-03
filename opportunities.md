@@ -314,3 +314,10 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not verified today: the full affiliate terms document (not linked as a separate page); whether Saudi/Gulf residents are among excluded countries; BoldSign's current free-plan limits.
 - Fit: medium. free-tools.html#contract uses Zoho Sign's free plan, and the new freelance-kuwait.html#e-contract-kw explains that a free e-signature tool is not automatically a "protected" signature; any mention would need a neutral comparison (Zoho Sign free plan, SignWell, PandaDoc already listed) with disclosure and the same legal caveats.
 - Status: researched only; not signed up; no referral link on the site.
+
+## Kickresume Affiliate / Partner Program (via Dub Partners) (added 2026-12-03 10:00 Asia/Riyadh)
+- What: affiliate programme of Kickresume (resume/cover-letter builder with AI writer and ATS checker; EU-based). Pages read 3 Dec 2026: https://partners.dub.co/kickresume (programme page hosted on Dub Partners) and the kickresume.com footer, whose "Affiliates" link goes to a Typeform application (https://form.typeform.com/to/lr6p9OUR), not to the Dub page.
+- Terms on the programme page: "Earn 30% per sale for 1 year" (30% commission on every sale from each referred customer for up to one year); sign up, then share a unique referral link; payouts through Dub Partners ("1-click global payouts").
+- Not verified today: cookie length (a third-party listing says 30 days — not official), payout threshold and methods, eligible countries (Saudi/Gulf residents), full programme terms (FAQ section on the Dub page rendered empty), and why the kickresume.com footer uses a Typeform instead of the Dub page (which route is current).
+- Fit: low-medium. remote-jobs.html #cv explains writing an English CV; any mention would need a neutral comparison with free options (e.g. a plain document template) and disclosure. No page currently recommends a paid CV builder.
+- Status: researched only; not signed up; no referral link on the site.
