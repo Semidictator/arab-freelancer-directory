@@ -427,3 +427,10 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not verified: bonus amounts ($500 after month 1 + $500 after month 6 for standard roles, $200 flex) come only from a search summary of the "Refer a friend" article, not read directly.
 - Fit: low/not usable. The site owner is not an Andela technologist, so there is no publisher programme to join; listed only so future runs don't re-research it.
 - Status: researched only; not signed up; no referral link on the site.
+
+## Skillshare Affiliate Program (via Impact) (added 2026-12-04 02:00 Asia/Riyadh)
+- What: affiliate programme of Skillshare (online classes in illustration, design, photography, etc.). Official page: https://www.skillshare.com/en/affiliates (read 4 Dec 2026); signup is through Impact (campaign page https://member.impactradius.com/campaign-campaign-info/Skillshare.brand).
+- Terms read on the official page: free to join; "20% commission, up to $34" per new customer who starts a paid membership; 30-day cookie (referral must sign up within 30 days of using the link); eligibility = at least one demonstrated channel and audience aligned with Skillshare's brand (blogs, Facebook groups, Pinterest, Instagram, X, newsletters); affiliate needs an Impact account plus a free Skillshare account; payouts 30 days after the end of the month in which commissions lock, via the payment method chosen in Impact; rotating monthly offers; contact skillshare@dmipartners.com (an agency address, suggesting the programme is managed by DMi Partners).
+- Not verified: Impact contract details (brand-bidding rules, coupon rules, whether free-trial sign-ups that cancel are excluded beyond "starts their paid membership"), country restrictions for publishers, and Arabic-audience acceptance.
+- Fit: medium-low. Classes are English; would fit a future "learning design skills" note near freelance-platforms.html#dribbble / #99designs, but the site has no Skillshare coverage today, so no natural placement without new content.
+- Status: researched only; not signed up; no affiliate link on the site.
