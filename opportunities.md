@@ -451,3 +451,9 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Payout: bank transfer in USD or HKD; minimum USD 200 / HKD 1,500 (rolls over); ~40-60 business days from booking month to funds.
 - Sources: us.trip.com/ask/questions/trip.com-affiliate-progarm.html (25 Nov 2026) and jp.trip.com/guide/info/tripcom-affiliate.html (25 Nov 2026), both Trip.com-operated; the FAQ page itself renders via JavaScript and could not be read directly — verify terms there before joining. Awin also lists a Trip.com North America program (separate terms).
 - Fit: medium for travel-booking.html (business-trip hotels/flights); no Gulf-country restriction found but not verified.
+## Riverside Affiliate Program (via PartnerStack) (added 2026-12-04 05:00 Asia/Riyadh)
+- What: affiliate programme of Riverside (browser-based podcast/video recording and editing). Official page: https://riverside.com/affiliate-program (read 4 Dec 2026); help article: https://support.riverside.com/hc/en-us/articles/5446156382237-How-does-the-affiliate-program-pay-out-commissions. Signup via a short form on the official page; tracking through PartnerStack.
+- Terms read on official pages: "up to 20% commission for every customer you refer (up to $85+ per sale)"; exact rate depends on the individual affiliate agreement and is shown in the PartnerStack dashboard; commissions "typically paid about 60 days after the sale"; official page says monthly payouts; no fees to join; contact affiliates@riverside.com.
+- Not verified: cookie length (third-party sites say 90 days), recurring vs first payment only, payout minimum/methods, country restrictions for publishers.
+- Fit: low-medium. The site has no Riverside coverage; would only fit a neutral note in free-tools.html if a section on recording calls/podcasts/voice-over samples is added on merit.
+- Status: researched only; not signed up; no affiliate link on the site.
