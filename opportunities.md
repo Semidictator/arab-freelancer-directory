@@ -442,3 +442,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not verified: full affiliate terms for the EMEA region (only a North America terms short link was found), cookie length, payout timing/minimum, paid-search/brand-bidding rules.
 - Fit: low-medium. free-tools.html covers free Google Docs/Drive (new #office-suite, #files), not paid Workspace; any mention would need a neutral paid-vs-free comparison with disclosure, and the publisher's country must be on the list.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## Trip.com Affiliate Program (direct) (added 2026-12-04 04:00 Asia/Riyadh)
+- Official page: https://www.trip.com/partners/ (FAQ: https://www.trip.com/partners/faq). Signup from the partners page. Not signed up.
+- Who: individuals and companies (bloggers, website owners, affiliate networks, travel agencies); free to join (per Trip.com's own guide pages).
+- Commission (Trip.com-published examples, Nov 2026 — confirm in the official Commission Plan after joining): hotels 5% (0-199 completed bookings/month), 6% (200-999), 7% (1,000+); international flights 0.5% (0-299) / 0.8% (300+); trains 2%; attractions & shows 1.5%; other activities 4%; flight+hotel 2-2.5%; car rental, airport transfers, cruise 5%. Excludes child tickets, insurance, in-flight meals, and amounts paid with promo codes/vouchers/Trip Coins/gift cards; cancellations/no-shows earn nothing.
+- Cookie: 30 days website, 7 days app. Commission counted after hotel checkout / flight ticket issuance / train departure / car return.
+- Payout: bank transfer in USD or HKD; minimum USD 200 / HKD 1,500 (rolls over); ~40-60 business days from booking month to funds.
+- Sources: us.trip.com/ask/questions/trip.com-affiliate-progarm.html (25 Nov 2026) and jp.trip.com/guide/info/tripcom-affiliate.html (25 Nov 2026), both Trip.com-operated; the FAQ page itself renders via JavaScript and could not be read directly — verify terms there before joining. Awin also lists a Trip.com North America program (separate terms).
+- Fit: medium for travel-booking.html (business-trip hotels/flights); no Gulf-country restriction found but not verified.
