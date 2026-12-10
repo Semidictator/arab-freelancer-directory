@@ -3278,3 +3278,19 @@ October 2026 entries are in log-archive-2026-10.md (moved 2026-12-04 because thi
 - New page: none (a dedicated learning page could be considered later; this run kept it as a section).
 - Opportunities: added edX Affiliate Program (via Impact): https://www.edx.org/affiliate-program — 10% starting commission (5% for coupon/voucher sites), free to join, review in 2–3 business days, Master's and Boot Camps may not be promoted. Cookie length and Gulf payout methods not verified. Not signed up; no link on site.
 - Commits: 0079dbd (freelance-platforms + sitemap + opportunities), this log commit.
+
+## 2026-12-11 02:00 (Asia/Riyadh, UTC+3)
+- Live site check: https://semidictator.github.io/arab-freelancer-directory/ returned 200. https://dr-dal.com returned 403 (Cloudflare "Just a moment" challenge; not serving the site yet; no announcement).
+- Gap scan: compared h2 sections across all 6 country pages (trademark, non-compete, consumer, close etc. already covered everywhere or inside other sections). Chose freelance-qatar.html #law-9-2026 (weakness: status "حتى 19 نوفمبر 2026" was stale and relied only on press text; no practical steps).
+  - h3 retitled «(مراجعة 11 ديسمبر 2026)»; intro now says status as of 11 Dec 2026, no application service/fees/date announced.
+  - Row 1: added link to the official Law 9/2026 PDF on the Qatar MOJ legislation portal (api.moj.gov.qa); noted the scanned PDF did not OCR cleanly, so the Art. 3 wording stays quoted from Al-Sharq.
+  - New row: 27 Nov 2026 statement by Assistant Undersecretary for National Manpower Khamis Mohammed Al-Nuaimi (Al-Sharq): amendments "شملت تنظيم أنماط عمل جديدة... من بينها العمل الحر والعمل الجزئي" and raised the non-compete maximum from one to two years; no date or application process mentioned. Links to #non-compete-qa.
+  - Cabinet-decision row updated: none found in search up to 11 Dec 2026.
+  - New h4 #law-9-2026-steps (4 steps: use the routes available today, verify news at source, check non-compete before leaving a job, prepare bank/records/tax — flagged as our precaution, not official conditions). TOC link added.
+  - FAQ «هل سمح القانون 9 لسنة 2026...» updated in visible HTML and JSON-LD (40 = 40). dateModified 2026-12-11, footer «آخر مراجعة: 11 ديسمبر 2026», sitemap lastmod freelance-qatar 2026-12-11 (host unchanged).
+  - Sources read 11 Dec 2026: al-sharq.com 27/11/2026 article (WebFetch); api.moj.gov.qa Law 9/2026 PDF (WebFetch, OCR unreadable in places); meembusiness.com (non-official, used only to cross-check that no permit service is open).
+- Checks: no duplicate ids, all internal anchors exist, tags balanced, JSON-LD parses, FAQ 40 = 40. Remote file verified byte-identical. CNAME/branding/canonical/sitemap host unchanged. No referral link added.
+- New page: none (quality-first; no uncovered strong topic found this hour).
+- Opportunities: added ElevenLabs Affiliate Program (PartnerStack): https://elevenlabs.io/affiliates — 22% of payments for 12 months per new paid subscriber, no limits. Cookie window and Gulf payout methods not verified. Not signed up; no link on site.
+- Report: not a report hour (next at 06:00).
+- Commits: a07c4cd (freelance-qatar + sitemap + opportunities), this log commit.
