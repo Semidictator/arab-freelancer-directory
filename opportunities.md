@@ -586,3 +586,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Weak/unverified (غير متحقق): cookie length, payout threshold and methods for Saudi/Gulf residents (Impact), whether Arabic-interface or Arabic courses exist in useful number, and full program terms (only visible inside Impact after applying).
 - Fit: medium — next to freelance-platforms #learn-free as one optional paid learning source after the free ones (Edraak, Doroob, Skillshop, Coursera financial aid), with disclosure. Distinct from Coursera, Udemy, Skillshare and DataCamp already listed.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+
+## ElevenLabs Affiliate Program (via PartnerStack) (added 2026-12-11 02:00 Asia/Riyadh)
+- What: ElevenLabs — AI voice generation, dubbing/localization into 90+ languages, Studio for audio/video; affiliate program for creators and publishers. Official page read 11 Dec 2026 (WebFetch): https://elevenlabs.io/affiliates
+- Signup: apply from the official affiliates page; the program dashboard and support are run with PartnerStack (stated on the page). No cost to join stated.
+- Terms (official page): 22% of all payments for every new paid subscriber plan, for the first 12 months, "with no limits"; ready-to-use banners, logos, videos and ads provided; personal dashboard with reports.
+- Weak/unverified (غير متحقق): cookie/attribution window, payout threshold and methods for Saudi/Gulf residents (PartnerStack), approval criteria, and whether Arabic voice quality suits Arabic content creators (not tested).
+- Fit: medium — for content creators/voice-over and video freelancers; could sit in free-tools or a future AI-tools section with disclosure. Not previously listed (no ElevenLabs entry in this file).
+- Status: researched only; not signed up; no affiliate link on the site.
