@@ -578,3 +578,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Weak/unverified (غير متحقق): cookie length, lock period, and whether the "signs up" wording pays anything without a Teal+ upgrade (page says commission on upgrades = $20); Impact payout methods for Saudi/Gulf residents; Teal has no Arabic interface (English CVs only).
 - Fit: medium — next to remote-jobs #cv (English CV for remote roles), as one optional paid tool among free alternatives, with disclosure. Distinct from Jobscan and Kickresume already listed.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## edX Affiliate Program (via Impact) (added 2026-12-11 01:00 Asia/Riyadh)
+- What: edX (edX LLC, part of 2U) — online courses and certificates from universities and companies; affiliate program for publishers run on Impact. Official page read 11 Dec 2026 (curl 200 + WebFetch): https://www.edx.org/affiliate-program ; the page's signup button points to the Impact campaign page https://app.impact.com/campaign-campaign-info-v2/edX.brand
+- Signup: apply via the Impact campaign link on the official page; edX says it reviews requests in 2–3 business days. No cost to join. Questions: affiliate-inquiries@edx.org.
+- Terms (official FAQ): starting commission 5% for voucher/coupon/discount sites and 10% for all other affiliates; no earnings cap stated. Promoting Master's degrees and Boot Camps is not allowed (no commission, since students apply to the university); everything else purchased on edX may be promoted. Tracking and payments handled by Impact.
+- Weak/unverified (غير متحقق): cookie length, payout threshold and methods for Saudi/Gulf residents (Impact), whether Arabic-interface or Arabic courses exist in useful number, and full program terms (only visible inside Impact after applying).
+- Fit: medium — next to freelance-platforms #learn-free as one optional paid learning source after the free ones (Edraak, Doroob, Skillshop, Coursera financial aid), with disclosure. Distinct from Coursera, Udemy, Skillshare and DataCamp already listed.
+- Status: researched only; not signed up; no affiliate link on the site.
