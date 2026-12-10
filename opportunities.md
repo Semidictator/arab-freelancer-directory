@@ -570,3 +570,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Weak/unverified (غير متحقق): withdrawal methods and their availability to Saudi/Gulf residents (contributor payout procedure not read); whether self-referral or coupon sites are allowed (not addressed); cookie duration; no Arabic referral terms.
 - Fit: low-to-medium — only next to free-tools #free-assets as a paid alternative when free licences (Unsplash/Pexels/Pixabay) are not enough, with disclosure.
 - Status: researched only; not signed up; no referral link on the site.
+
+## Teal Affiliate Program (tealhq.com, via Impact) (added 2026-12-11 00:00 Asia/Riyadh)
+- What: Teal (Teal Labs, Inc.) — AI resume builder, job application tracker and ATS resume checker; affiliate program for publishers. Official page read 11 Dec 2026 (curl 200): https://www.tealhq.com/partner/affiliate ; site terms https://www.tealhq.com/terms
+- Signup: "Apply to Join" on the official page (application, affiliate link given after acceptance; the page's apply button points to http://tealhq.co/affiliate_partners — redirect target not checked). Program runs on Impact. Organizations/universities/brands are asked to email hello@tealhq.com instead.
+- Terms (official page): $20 for every upgrade to Teal+ through the affiliate link. Referral does not qualify if the user is already a Teal member, or for self-referrals (yourself or your own organization). Not accepted: coupon/deal sites, third-party email brokers, paid search, sub-affiliate networks, rebrokered offers, loyalty/cash-back/incentivized traffic. Payout via Impact, can be requested once commissions are locked, no minimum.
+- Weak/unverified (غير متحقق): cookie length, lock period, and whether the "signs up" wording pays anything without a Teal+ upgrade (page says commission on upgrades = $20); Impact payout methods for Saudi/Gulf residents; Teal has no Arabic interface (English CVs only).
+- Fit: medium — next to remote-jobs #cv (English CV for remote roles), as one optional paid tool among free alternatives, with disclosure. Distinct from Jobscan and Kickresume already listed.
+- Status: researched only; not signed up; no affiliate link on the site.
