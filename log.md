@@ -3327,3 +3327,11 @@ October 2026 entries are in log-archive-2026-10.md (moved 2026-12-04 because thi
 - Opportunities: added Tidio Affiliate Program: https://www.tidio.com/affiliate-program/ — "up to 25%" per sale, monthly payments, open to everyone. Recurrence/cookie/Gulf payout not verified. Not signed up; no link on site.
 - Report: not a report hour (next at 06:00).
 - Commits: ff08df7 (oman + sitemap + opportunities), this log commit.
+
+## 2026-12-11 06:00 (Asia/Riyadh)
+- Live check: GitHub Pages 200; dr-dal.com 403 (no announcement).
+- Improved: freelance-bahrain.html — #sijili (core section, no review date). New h3 #sijili-portal-conflict + table: compared the MOIC Sijili guide (Jan 2026, summarizing Decision 51/2024) with the Sijili text on sijilat.bh (EN) on 11 Dec 2026. Key conflict: the portal still says the applicant "shall not be an owner of an individual commercial registration/ICR or a sole partner in a W.L.L. company", while the guide/Decision 51 allow owning an establishment or company; advice to cite Decision 51 and contact 80008001. Website requirement only in guide; foreign-worker ban consistent. Note: bahrain.bh general CR renewal card (psID=2036) lists 50 BD renewal + 100 BD activity fees (if applicable), not Sijili-specific; Jan 2026 guide lists no fee. TOC link, footer + sitemap 2026-12-11. Checks: no dup ids, anchors resolve, JSON-LD parses, tags balanced.
+- New pages: none.
+- Opportunities: added Metricool Affiliate Program: https://metricool.com/affiliate-program/ — recurring; Tier 1 25% up to $100/user, Tier 2 50% up to $300/user (200 paid registrations). Not signed up; no link on site.
+- Report: 6-hour report (00:00–06:00) sent to the user this run.
+- Commits: a096527 (bahrain + sitemap + opportunities), this log commit.
