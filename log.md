@@ -3294,3 +3294,16 @@ October 2026 entries are in log-archive-2026-10.md (moved 2026-12-04 because thi
 - Opportunities: added ElevenLabs Affiliate Program (PartnerStack): https://elevenlabs.io/affiliates — 22% of payments for 12 months per new paid subscriber, no limits. Cookie window and Gulf payout methods not verified. Not signed up; no link on site.
 - Report: not a report hour (next at 06:00).
 - Commits: a07c4cd (freelance-qatar + sitemap + opportunities), this log commit.
+
+## 2026-12-11 03:00 (Asia/Riyadh, UTC+3)
+- Live site check: https://semidictator.github.io/arab-freelancer-directory/ returned 200. https://dr-dal.com returned 403 (not serving the site yet; no announcement).
+- Improved receive-payments-saudi-gulf.html #choose (weakness: the $1,000 comparison was last reviewed 24 Oct 2026, Saudi-only, and the shortest section on the page).
+  - Wise row refreshed with 11 Dec 2026 figures: 9.43 USD fee, mid rate 3.7547, ≈3,719.29 SAR (was 9.50 USD / 3,717.74 SAR on 24 Oct).
+  - New h3 #choose-gulf + table #choose-gulf-table: the same $1,000 from a Wise USD balance to a local bank account for residents of Qatar (≈3,610.88 QAR, rate 3.64525), Kuwait (≈306.48 KWD, 0.3094), Bahrain (≈373.47 BHD, 0.37703; personal accounts only), fee 9.43 USD each; UAE/Oman row explains they are not on Wise's list of countries whose residents can hold a balance (links #wise-gulf). Cross-links to freelance-qatar #payments-swift and freelance-kuwait #payments/#bank. Note: bank fees on incoming Wise deposits in QA/KW/BH = غير متحقق.
+  - TOC link added; footer «آخر تحديث للصفحة: 11 ديسمبر 2026»; sitemap lastmod 2026-12-11 (host unchanged).
+  - Source: Wise public price endpoint wise.com/gateway/v1/price (payIn BALANCE → payOut BANK_TRANSFER, PERSONAL, read 11 Dec 2026 ~03:02 Asia/Riyadh); public pricing page https://wise.com/gb/pricing/send-money (200).
+- Checks: no duplicate ids, all internal anchors exist (incl. cross-page targets), tags balanced, JSON-LD parses. Remote file verified byte-identical. CNAME/branding/canonical/sitemap host unchanged. No referral link added.
+- New page: none (quality-first).
+- Opportunities: added Surfer Affiliate Program: https://surferseo.com/affiliate-program/ — 90-day cookie; monthly plans 75%/100%/125% of first month by tier, yearly 15%/20%/25%. Gulf payout method not verified. Not signed up; no link on site.
+- Report: not a report hour (next at 06:00).
+- Commits: 85eb079 (receive-payments + sitemap + opportunities), this log commit.
