@@ -595,3 +595,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Weak/unverified (غير متحقق): cookie/attribution window, payout threshold and methods for Saudi/Gulf residents (PartnerStack), approval criteria, and whether Arabic voice quality suits Arabic content creators (not tested).
 - Fit: medium — for content creators/voice-over and video freelancers; could sit in free-tools or a future AI-tools section with disclosure. Not previously listed (no ElevenLabs entry in this file).
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## Surfer Affiliate Program (added 2026-12-11 03:00 Asia/Riyadh)
+- What: Surfer (surferseo.com / surfer.ai) — SEO content optimization and "AI search visibility" platform; affiliate program for educators, agencies, content creators and communities. Official page read 11 Dec 2026 (WebFetch): https://surferseo.com/affiliate-program/
+- Signup: apply on the official page ("Tell us where you'll talk about Surfer and who's listening"); Surfer says it replies within about 24 hours Monday–Friday.
+- Terms (official page): 90-day cookie. Monthly plans: one-time CPA of 75% of the referral's first month (0–10 referred customers), 100% (11–50), 125% (51+). Yearly plans: 15% / 20% / 25% of the yearly subscription by the same tiers. Not a fit per Surfer: coupon/incentive/cashback sites, sites under construction or with little content, off-topic audiences, branded paid-ads media buyers, no public presence.
+- Weak/unverified (غير متحقق): payout method/threshold for Saudi/Gulf residents, tracking platform, Arabic-language SEO support quality.
+- Fit: low–medium — relevant to freelance writers/SEO freelancers; the site has no SEO-tools section yet, so only worth using if such a section is added. Not previously listed.
+- Status: researched only; not signed up; no affiliate link on the site.
