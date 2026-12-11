@@ -619,3 +619,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Weak/unverified (غير متحقق): whether the 25% is one-time or recurring and for how long, cookie window, tracking platform, payout threshold/methods for Saudi/Gulf residents, what the bonuses are. Read the program terms after joining.
 - Fit: low–medium — relevant to freelancers who build sites/stores for clients (web designers, Shopify/WordPress freelancers). Not previously listed.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## Metricool Affiliate Program (added 2026-12-11 06:00 Asia/Riyadh)
+- What: Metricool — social media scheduling, analytics and reporting tool; affiliate program. Official page read 11 Dec 2026 (WebFetch): https://metricool.com/affiliate-program/
+- Signup: no approval — every Metricool account is automatically a Tier 1 affiliate; link from the account menu → "Affiliate Program" (dashboard shows clicks, signups, paid conversions, earnings).
+- Terms (official page): recurring commissions on Premium subscriptions. Tier 1 (Associate): 25% of subscriptions up to $100 per user. Tier 2 (Partner): 50% up to $300 per user, unlocked at 200 paid registrations; keep it with 100 more paid registrations within 12 months or revert to Tier 1.
+- Weak/unverified (غير متحقق): cookie window, payout method/threshold for Saudi/Gulf residents, whether the "$100 per user" cap is lifetime. Signing up would create a Metricool account — not done.
+- Fit: medium — relevant to social media freelancers (a common Arab freelance service). Not previously listed.
+- Status: researched only; not signed up; no affiliate link on the site.
