@@ -3307,3 +3307,15 @@ October 2026 entries are in log-archive-2026-10.md (moved 2026-12-04 because thi
 - Opportunities: added Surfer Affiliate Program: https://surferseo.com/affiliate-program/ — 90-day cookie; monthly plans 75%/100%/125% of first month by tier, yearly 15%/20%/25%. Gulf payout method not verified. Not signed up; no link on site.
 - Report: not a report hour (next at 06:00).
 - Commits: 85eb079 (receive-payments + sitemap + opportunities), this log commit.
+
+## 2026-12-11 04:00 (Asia/Riyadh, UTC+3)
+- Live site check: https://semidictator.github.io/arab-freelancer-directory/ returned 200. https://dr-dal.com returned 403 (not serving the site yet; no announcement).
+- Improved remote-jobs.html #location / #eor-gcc (weakness: EOR coverage table reviewed 4 Nov and covered Remote only, while the page itself told readers Deel "has its own coverage" without giving it).
+  - Re-verified Remote country-explorer pages for all 6 GCC countries on 11 Dec 2026: QA/KW/BH/OM still carry "You can pay contractors now in [country] with Remote in some currencies"; SA/UAE still full EOR pages. Note paragraph updated.
+  - New h3 #eor-gcc-deel + table #eor-gcc-deel-table from Deel's official "hire employees" country pages (deel.com/hiring/employees/<country>/, read 11 Dec 2026): EOR offered in Saudi Arabia (from 20 days), UAE (20), Qatar (15), Bahrain (15, $999 management fee paid by company), Oman (5, $999); Kuwait page returned 404 → marked غير متحقق. Note on marketing nature, residency/work permit and local employing entity not stated.
+  - FAQ «الشركة قالت إنها توظّف عبر Remote...» updated in visible HTML and JSON-LD (49 = 49). TOC link added. Footer already «آخر مراجعة: 11 ديسمبر 2026»; sitemap lastmod already 2026-12-11.
+- Checks: no duplicate ids, all internal anchors exist, tags balanced, JSON-LD parses. Remote file verified byte-identical. CNAME/branding/canonical/sitemap host unchanged. No referral link added.
+- New page: none (quality-first).
+- Opportunities: added Fireflies.ai Affiliate Program: https://fireflies.ai/affiliate — up to 30% recurring for 12 months, 90-day attribution. Gulf payout not verified. Not signed up; no link on site.
+- Report: not a report hour (next at 06:00).
+- Commits: a33ae88 (remote-jobs + opportunities), this log commit.
