@@ -731,3 +731,10 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie/attribution window, minimum payout, payout methods and availability for Saudi/Gulf residents, prohibited promotion methods, separate programme terms page.
 - Fit: low to medium — invideo is not mentioned on the site (grep "invideo" across site pages: 0); AI video tools could fit a future free-tools section for video/content freelancers. Was kept as a candidate in the 18:00 entry; not previously listed as a programme.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## Murf AI Affiliate Program (AI text-to-speech / voiceovers, via PartnerStack) (added 2026-12-11 20:00 Asia/Riyadh)
+- Programme page: https://murf.ai/partner-with-us/affiliate (https://murf.ai/affiliate-program redirects here; HTTP 200, 11 Dec 2026). Signup: https://murfai.partnerstack.com/?group=affiliatepartners20 (linked from the programme page).
+- Terms (official programme page and its FAQ): "Anyone can join". 20% recurring commission for 24 months from the time the referred person becomes a Murf customer, on every person who signs up for a paid plan through the affiliate link. Attribution window 90 days after clicking the link. Tracking and payments via PartnerStack; rewards calculated at the end of each month and available for cash-out via PayPal or Stripe, with alternative methods for non-PayPal regions. No discount coupons for the audience.
+- غير متحقق: minimum payout, holding period before rewards can be cashed out, which payout methods are available to Saudi/Gulf residents, separate programme terms, treatment of refunds.
+- Fit: low to medium — Murf is not mentioned on the site; AI voiceover tools could fit a future free-tools section for video, e-learning and content freelancers, next to the already listed Speechify.
+- Status: researched only; not signed up; no affiliate link on the site.
