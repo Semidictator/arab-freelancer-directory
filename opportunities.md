@@ -738,3 +738,10 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: minimum payout, holding period before rewards can be cashed out, which payout methods are available to Saudi/Gulf residents, separate programme terms, treatment of refunds.
 - Fit: low to medium — Murf is not mentioned on the site; AI voiceover tools could fit a future free-tools section for video, e-learning and content freelancers, next to the already listed Speechify.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## QuillBot Affiliate Program (AI writing assistant / paraphraser / grammar checker, via Impact) (added 2026-12-11 21:00 Asia/Riyadh)
+- Programme page and signup: https://quillbot.com/affiliates (read 11 Dec 2026 via web fetch; plain curl gets a Cloudflare 403). Contact: affiliate@quillbot.com.
+- Terms (official programme page): "Anyone who wants to join can apply"; joining is free. Page headline: "Earn up to 20% commission on affiliate sales"; "competitive commission rates of up to $20 per subscriber"; no limit on monthly earnings. 30-day cookie window, restarted if the visitor clicks again; cross-device tracking with a unique URL. Run on Impact. Commissions are verified and paid the month after they are earned (example on the page: commissions earned in February available 16 March). Commission period per subscriber "will be stated in your specific affiliate partner's group". Approval required before the personal referral link is issued. Affiliate manager and co-branded materials.
+- غير متحقق: exact commission by plan, whether commission recurs, minimum payout, payout methods and availability for Saudi/Gulf residents, prohibited promotion methods, separate programme terms page.
+- Fit: low to medium — QuillBot is not mentioned on the site (grep across pages: 0); English writing/paraphrasing tools could fit the free-tools #writing section next to the already listed Grammarly programme, for freelancers writing proposals and gig descriptions in English.
+- Status: researched only; not signed up; no affiliate link on the site.
