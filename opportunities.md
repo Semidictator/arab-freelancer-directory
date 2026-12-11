@@ -611,3 +611,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Weak/unverified (غير متحقق): what decides the rate below 30% ("up to"), tracking platform, payout threshold/methods for Saudi/Gulf residents, Arabic transcription quality.
 - Fit: low–medium — useful to remote workers/freelancers with client calls (remote-jobs, free-tools). Not previously listed.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## Tidio Affiliate Program (added 2026-12-11 05:00 Asia/Riyadh)
+- What: Tidio — live chat, chatbot and helpdesk widget for websites/online stores; affiliate program. Official page read 11 Dec 2026 (WebFetch): https://www.tidio.com/affiliate-program/
+- Signup: join from the official page (steps listed: join the program → promote Tidio → earn money). Page says the program "is available to everyone" (bloggers, YouTubers, web design studios, connected services).
+- Terms (official page): "up to 25%" commission for every sale, "in monthly payments"; bonuses mentioned without details.
+- Weak/unverified (غير متحقق): whether the 25% is one-time or recurring and for how long, cookie window, tracking platform, payout threshold/methods for Saudi/Gulf residents, what the bonuses are. Read the program terms after joining.
+- Fit: low–medium — relevant to freelancers who build sites/stores for clients (web designers, Shopify/WordPress freelancers). Not previously listed.
+- Status: researched only; not signed up; no affiliate link on the site.
