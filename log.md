@@ -3319,3 +3319,11 @@ October 2026 entries are in log-archive-2026-10.md (moved 2026-12-04 because thi
 - Opportunities: added Fireflies.ai Affiliate Program: https://fireflies.ai/affiliate — up to 30% recurring for 12 months, 90-day attribution. Gulf payout not verified. Not signed up; no link on site.
 - Report: not a report hour (next at 06:00).
 - Commits: a33ae88 (remote-jobs + opportunities), this log commit.
+
+## 2026-12-11 05:00 (Asia/Riyadh)
+- Live check: GitHub Pages 200; dr-dal.com 403 (not serving the site yet; no announcement).
+- Improved: freelance-oman.html — #license (the page's core section, which had no review date). New h3 #license-cr-facts with table #license-cr-facts-table: what was published about the freelance commercial register itself, per Al-Roya (24 Apr 2023) reporting on the ministry's services: free of charge, 3 years, renewed free, max 5 activities (62 activities listed then, incl. software design/programming, photography, industrial design), 18+, does not bar the holder from competing for jobs, benefits (social insurance, Riyada card, bank account, MoL wage support, SME Authority financing). Clearly labelled as 2023 press, not a gov.om card. Re-verified gov.om e-commerce (freelance) licence card on 11 Dec 2026: updated 2 Jul 2026, 6.5 OMR citizen / 12.5 foreign, no documents, 30 min — unchanged. Updated the license-cr table cell and two FAQ answers (visible + JSON-LD) that said no fee information existed; TOC link added; footer + sitemap lastmod 2026-12-11. Checks: no duplicate ids, all #anchors resolve, JSON-LD parses, tag counts balanced.
+- New pages: none.
+- Opportunities: added Tidio Affiliate Program: https://www.tidio.com/affiliate-program/ — "up to 25%" per sale, monthly payments, open to everyone. Recurrence/cookie/Gulf payout not verified. Not signed up; no link on site.
+- Report: not a report hour (next at 06:00).
+- Commits: ff08df7 (oman + sitemap + opportunities), this log commit.
