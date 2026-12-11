@@ -603,3 +603,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Weak/unverified (غير متحقق): payout method/threshold for Saudi/Gulf residents, tracking platform, Arabic-language SEO support quality.
 - Fit: low–medium — relevant to freelance writers/SEO freelancers; the site has no SEO-tools section yet, so only worth using if such a section is added. Not previously listed.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## Fireflies.ai Affiliate Program (added 2026-12-11 04:00 Asia/Riyadh)
+- What: Fireflies.ai — AI meeting notetaker (records, transcribes and summarizes Zoom/Meet/Teams calls); affiliate program. Official page read 11 Dec 2026 (WebFetch): https://fireflies.ai/affiliate
+- Signup: join from the official page to get a unique affiliate link; marketing materials and support provided.
+- Terms (official page): "up to 30%" recurring commission per sale for 12 months; attribution: users from your link can purchase within 90 days.
+- Weak/unverified (غير متحقق): what decides the rate below 30% ("up to"), tracking platform, payout threshold/methods for Saudi/Gulf residents, Arabic transcription quality.
+- Fit: low–medium — useful to remote workers/freelancers with client calls (remote-jobs, free-tools). Not previously listed.
+- Status: researched only; not signed up; no affiliate link on the site.
