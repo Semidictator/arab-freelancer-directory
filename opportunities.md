@@ -692,3 +692,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Weak/unverified (غير متحقق): payout methods available to Saudi/Gulf residents (only visible inside the affiliate account); whether the 12-month period covers renewals of monthly/annual plans in practice; approval time.
 - Fit: low to medium — Synthesia is not mentioned anywhere on the site; AI video tools could be a future free-tools topic. Not previously listed (grep "synthesia" in opportunities.md, log.md, log-archive and all pages: 0). Also checked Epidemic Sound Community program (cash only after 12 paying referrals, requires a subscription) and Airtable (PartnerStack listing without published commission) — not added.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## Durable Affiliate Program (AI website builder, via Dub) (added 2026-12-11 15:00 Asia/Riyadh)
+- Programme page: https://durable.com/affiliate (curl 200, 11 Dec 2026). Platform listing: https://partners.dub.co/durable (curl 200).
+- Signup: https://partners.dub.co/durable/apply (curl 200). Applications are reviewed manually for fit and quality; not everyone is approved (programme page FAQ). Dub is the platform for generating links, tracking referrals and getting paid.
+- Terms (official programme page and Dub listing): "Earn up to 30% commission" per sale of each Durable paid subscription, "up to 1 year" (Dub listing: "Earn 30% per sale for 1 year"). Paid-keyword bidding with affiliate links is not allowed. Pricing shown on the programme page: Launch from $22/month, Grow from $41/month; subscriptions include website, custom domain, AI assistant, invoicing and AI CRM.
+- غير متحقق: cookie window, payout methods and minimum for Saudi/Gulf residents, approval time, and whether commission applies to renewals within the year in the same way.
+- Fit: low to medium — Durable is not mentioned on the site; it could fit a future portfolio/website-builder comparison on free-tools. Not previously listed (grep "durable" in opportunities.md and site pages: 0).
+- Status: researched only; not signed up; no affiliate link on the site.
