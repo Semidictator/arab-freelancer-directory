@@ -644,3 +644,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Weak/unverified (غير متحقق): the length of the "locking period", the Sprocket cost-per-sign-up amount, payout schedule, and whether direct deposit/PayPal payouts work for Saudi/Gulf residents.
 - Fit: medium — relevant to marketing, CRM and automation freelancers and to content creators writing about business tools. Not previously listed.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## Miro Affiliate Program (via PartnerStack) (added 2026-12-11 09:00 Asia/Riyadh)
+- What: Miro — online collaborative whiteboard / visual workspace used for workshops, planning and design reviews with clients. Official program page read 11 Dec 2026: https://miro.com/affiliates/join-our-program/ ; PartnerStack directory listing: https://market.partnerstack.com/page/miroaffiliate
+- Signup: apply through the PartnerStack link on the official page (https://miroaffiliate.partnerstack.com/?group=bronze). The page targets owners of a website, blog or YouTube channel. Contact for signup problems: affiliates@miro.com
+- Terms (official page): commission of $10–$40 for every corporate sign-up to the free trial, amount based on the GEO (country) of the sign-up; the user must sign up with a corporate email domain; if the customer's last click contains another paid channel, the sign-up is attributed to that channel; cookie lasts 30 days; approved sign-ups are paid 20 days after they are locked in; tracking and payments via PartnerStack; payment methods wire or PayPal.
+- Weak/unverified (غير متحقق): which countries map to which amount within $10–$40 (including Gulf countries), the length of the lock-in period, minimum payout, and whether wire/PayPal payouts work for Saudi/Gulf residents.
+- Fit: low to medium — Miro is not currently mentioned on the site, so it would only fit a future section on collaboration/workshop tools for freelancers working with client teams. Not previously listed.
+- Status: researched only; not signed up; no affiliate link on the site.
