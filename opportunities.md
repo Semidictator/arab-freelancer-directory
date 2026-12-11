@@ -752,3 +752,10 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie/attribution window, minimum payout amount per currency, whether PayPal/bank payouts are available to Saudi/Gulf residents, treatment of refunds after validation.
 - Fit: low to medium — Freepik/Magnific is not mentioned on the site; stock assets and AI image tools could fit a future free-tools section for design freelancers.
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## Artlist Affiliate Program (AI creation platform: AI video/image, music, voiceovers, stock catalog; via Impact) (added 2026-12-11 23:00 Asia/Riyadh)
+- Programme page and application: https://artlist.io/lp/ambassador-program/ (read 11 Dec 2026 via web fetch; plain curl gets 403). Help article: https://help.artlist.io/hc/en-us/articles/29507775230877-Become-an-Artlist-Ambassador
+- Terms (official programme page): apply through the form; applications reviewed, usually within 48 hours to a week. Commission via tiers: $30 to $70 per monthly subscription and $80 to $120 per yearly plan; no commission cap. Every new paid subscriber through the link counts as a conversion. Audience gets two extra months on any annual plan plus exclusive offers through the link. Paid monthly through Impact; successful partners receive a complimentary Artlist subscription. Not allowed: spam, misleading advertising, bidding on Artlist branded keywords or variations (including misspellings) on any search engine (forfeits payouts and removal).
+- غير متحقق: cookie/attribution window, minimum payout, payout methods and availability for Saudi/Gulf residents, tier thresholds, full programme terms page.
+- Fit: medium — Artlist is not listed in opportunities.md before; music, voiceover and stock footage licensing is relevant to video-editing and content freelancers, and could fit a free-tools audio/video section.
+- Status: researched only; not signed up; no affiliate link on the site.
