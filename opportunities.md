@@ -1103,3 +1103,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low to medium — Piktochart is not mentioned on any site page (grep -i piktochart: 0 in the repo HTML pages); infographic and presentation tools could suit freelance designers, marketers and content creators, and free-tools has design sections.
 - Not mentioned in opportunities.md, log.md or the log archives before this entry (grep -i piktochart: 0).
 - Status: researched only; not signed up; no affiliate link on the site.
+## Vecteezy Affiliate Partner Program (stock vectors, photos, videos and design resources; Vecteezy Pro subscriptions; via Impact) (added 2026-12-13 19:00 Asia/Riyadh)
+- Programme page (official): https://www.vecteezy.com/affiliates (HTTP 200, read 13 Dec 2026, title "Earn Money as a Vecteezy Affiliate"). "Join the movement, and start making money with Vecteezy's affiliate partner program." "Joining is simple, free and no minimum sales." Target partners listed: creative professionals, bloggers, educators, marketers, YouTubers, influencers.
+- Signup: the "Join Now" link goes to the Impact branded application https://app.impact.com/campaign-promo-signup/Vecteezycom.brand (HTTP 200 with cookies, read 13 Dec 2026, "Vecteezy Affiliate Program Application — The technology for the Vecteezy Affiliate Program is powered by Impact."); affiliate login https://app.impact.com/bla/Vecteezycom/login.user.
+- Commission: "Earn a 30% commission for each new Vecteezy Pro subscriber that signs up from your referral link."
+- Referral window: "We offer a robust referral window of 45 days to track referred sales."
+- Payout: "We payout monthly, so you get paid faster."
+- Terms: no separate affiliate terms page linked from the programme page; the site Terms of Use https://www.vecteezy.com/terms (HTTP 200) do not mention the affiliate programme.
+- غير متحقق: whether the 30% is one-time on the first payment or recurring (page says "each new ... subscriber"); minimum payout, payout methods, and availability for a Saudi/Gulf-based affiliate (Impact account settings not visible without login); programme restrictions (brand bidding, coupon sites, self-referrals); approval criteria; acceptance of a GitHub Pages directory site.
+- Fit: low to medium — Vecteezy is not mentioned on any site page (grep -i vecteezy: 0 in the repo HTML pages); stock vectors, photos and video could suit freelance designers and video editors, and free-tools has design and stock sections.
+- Not mentioned in opportunities.md, log.md or the log archives before this entry (grep -i vecteezy: 0). Candidates checked and not added: Motion Array (its ambassador page now presents the Artlist Ambassador Program, already listed).
+- Status: researched only; not signed up; no affiliate link on the site.
