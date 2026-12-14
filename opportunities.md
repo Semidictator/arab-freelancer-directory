@@ -1186,3 +1186,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: medium — encrypted backup and file sharing is relevant to freelancers delivering and backing up client files (free-tools.html covers Google Drive vs Dropbox backup). Sync.com mentions in site HTML: 0.
 - Not listed before this entry (grep -i 'sync.com' in opportunities.md, log.md and log archives: 0).
 - Status: researched only; not signed up; no affiliate link on the site.
+
+## YouCanBookMe Affiliate Program (online appointment scheduling / booking pages; via Reditus) (added 2026-12-14 05:00 Asia/Riyadh)
+- Official sources read 14 Dec 2026: YouCanBookMe affiliate page https://youcanbook.me/affiliate (HTTP 200, title "Become A YouCanBookMe Affiliate"). Signup linked from that page (Reditus): https://app.getreditus.com/affiliate/sign_up/youcanbookme (HTTP 200).
+- Terms as published: free to join; "Earn 20% recurring commission for 24 months on your first five referrals. After that, every new referral pays 30%."; aimed at consultants, coaches, agency owners, creators covering business/productivity tools, newsletters, communities and SaaS/integration partners; the product has a free plan. Commission length, rate changes and payouts are subject to the programme terms on Reditus, which we did not open.
+- غير متحقق: payout frequency (the page says both "Quartlerly commissions" [sic] and "Get paid every month"); cookie window; minimum payout and payout methods; eligibility of a Saudi/Gulf-based affiliate; approval of a GitHub Pages directory site.
+- Fit: medium — scheduling/booking pages are relevant to freelancers booking client calls; free-tools.html #scheduling compares Google Calendar, Calendly and Cal.com. YouCanBookMe mentions in site HTML: 0.
+- Not listed before this entry (grep -i 'youcanbook\|you can book' in opportunities.md, site HTML and log archives: 0; log.md: 0).
+- Status: researched only; not signed up; no affiliate link on the site.
