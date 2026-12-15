@@ -1610,3 +1610,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low — a domain registrar, useful to freelancers who build client or portfolio websites, but domains are a small purchase and the site has no domain-registrar section; Namecheap and Hostinger are mentioned in opportunities.md, Dynadot is not.
 - Not listed before this entry (grep -i 'dynadot' in opportunities.md, log.md, log archives, referrals.html and site HTML: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## Spaceship Affiliate Program (domain registrar with website hosting, professional email and SSL; Spaceship, Inc.; via Impact) (added 2026-12-16 02:00 Asia/Riyadh)
+- Official pages (read 16 Dec 2026): programme page https://www.spaceship.com/affiliate-program/ (403 to curl, read through WebFetch and through the Wayback Machine capture of 9 Nov 2026); Spaceship blog "The 10 best affiliate programs" https://www.spaceship.com/blog/10-best-affiliate-programs/ (updated 21 Nov 2024).
+- Signup: through Impact, linked from the programme page as https://app.impact.com/campaign-campaign-info-v2/Spaceship.brand (redirects to https://app.impact.com/campaign-promo-signup/Spaceship.brand, HTTP 200, title "Spaceship.com - Spaceship"); "Log in or create a new account on Impact"; "Anyone can apply"; Spaceship decides whether to accept applications.
+- Commission: "Introductory commissions" from 25% for domain registrations and transfers, and from 50% for website hosting and email; custom commission rates and bonuses for high performers. "Unless otherwise stated, Spaceship will only pay commission for first-time purchases by new customers." Only products integrated into the affiliate programme count; exempt products include premium domains, domains bought at Spaceship Marketplace, web hosting add-ons and apps. No commission on purchases by the affiliate or related accounts. Commission on coupon orders only if the coupon is provided exclusively through the programme. Refunded, cancelled or fraudulent orders revert the pending commission.
+- Cookie: "Our tracking cookie remains valid for 30 days."
+- Payout: through Impact, monthly; methods Electronic Funds Transfer, PayPal, ACH/Wire Transfer and check; minimum the equivalent of US$10; amounts below the threshold carry over to later months.
+- Restrictions: paid search must add Spaceship, Spaceship.com and derivatives/misspellings as negative keywords and must not use them in ad copy; no use of the Spaceship logo without prior approval.
+- غير متحقق: whether "from 25%" / "from 50%" means higher tiers exist; commission on renewals (terms say first-time purchases by new customers); payout availability for residents of Gulf and Arab countries; Arabic interface.
+- Fit: low — a domain registrar and hosting provider, useful to freelancers who build client or portfolio sites, but the site has no domain-registrar section; Dynadot, Namecheap, Porkbun and Hostinger are already listed, Spaceship is not.
+- Not listed before this entry (grep -i 'spaceship' in opportunities.md: 0).
+- Status: researched only; not signed up; no referral link on the site.
