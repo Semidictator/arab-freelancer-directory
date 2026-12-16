@@ -1622,3 +1622,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low — a domain registrar and hosting provider, useful to freelancers who build client or portfolio sites, but the site has no domain-registrar section; Dynadot, Namecheap, Porkbun and Hostinger are already listed, Spaceship is not.
 - Not listed before this entry (grep -i 'spaceship' in opportunities.md: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## Dreamstime Referral Program (stock photos, vectors, illustrations, video and audio marketplace; Dreamstime; direct, referral tools inside a free Dreamstime account) (added 2026-12-16 03:00 Asia/Riyadh)
+- Official pages (read 16 Dec 2026): programme page https://www.dreamstime.com/affiliate-referral-program (403 to curl, read through WebFetch); referral terms in the Terms of Use, section "Referral program" https://www.dreamstime.com/terms (403 to curl, read through WebFetch).
+- Signup: https://www.dreamstime.com/affiliate-referral-program — the page offers referral codes, referral links, dynamic badges and banners and a WordPress plugin; the referral tools are used from a Dreamstime account (no separate network signup is named on the page). Exact page where a new user gets the referral link after registering: غير متحقق.
+- Commission: "10% of the gross value"; 10% from all credit packages bought by a referred buyer (designer) and 10% from all sales made by a referred contributor, for 3 years after the referral's registration/sign-up. Only members who were not current or past Dreamstime members qualify.
+- Tracking: cookie 30 days from the first click (cookies must be enabled); the referred visitor must arrive through a badge link or referral link, or enter the referral ID at registration.
+- Payout: referral income is added to the Dreamstime earnings account; payment can be requested once the balance exceeds US$100 (including regular contributor income). No reward when a referred purchase is charged back or credited; already-paid awards are debited from the balance.
+- Restrictions: no spam or fraud; no bidding on or use of "Dreamstime", "dreamstime.com" or similar spellings as search keywords or ad words; no use of the trademark with competing sites; no domain names containing the trademark or misspellings; breach can end the account and forfeit unpaid earnings. Dreamstime may change or cancel the programme.
+- غير متحقق: payout methods and payout availability for residents of Gulf and Arab countries; whether a non-contributor (buyer-only) account can join; Arabic interface.
+- Fit: medium — a stock marketplace for photographers, illustrators and designers, relevant to the receive-payments section #stock-contributors (Adobe Stock and Shutterstock); Shutterstock's contributor referral programme, Vecteezy, Depositphotos and others are already listed, Dreamstime is not.
+- Not listed before this entry (grep -i 'dreamstime' in opportunities.md, log.md and log archives: 0).
+- Status: researched only; not signed up; no referral link on the site.
