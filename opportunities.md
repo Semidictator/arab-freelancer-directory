@@ -1659,3 +1659,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: medium — video hosting for video editors, marketers and course creators; Wistia is not mentioned on any site page (grep -i "wistia" across pages: 0), so relevance is to video freelancers generally rather than an existing section.
 - Not listed before this entry (grep -i 'wistia' in opportunities.md, log.md and log archives: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## Railway Affiliate Program (cloud platform for deploying and hosting apps, databases and services; Railway Corp.; direct, referral link in the Railway workspace) (added 2026-12-16 06:00 Asia/Riyadh)
+- Official pages (read 16 Dec 2026): programme page https://railway.com/affiliate-program (markdown version https://railway.com/affiliate-program.md, 200) and docs https://docs.railway.com/community/affiliate-program (200).
+- Signup: free; create a Railway account, click "Refer" in the dashboard or open the workspace referrals page, and copy the unique link. No separate application or approval step is described. Only signups through the link are credited.
+- Commission: 15% of every invoice a referred customer pays, for the first 12 months after their signup; "No dollar cap". Referred signups get $20 in Railway credits (about a free month of the Pro tier).
+- Payout: choice of cash or Railway credits; credits do not expire and roll over month to month. Cash withdrawals in $100–$10,000 increments via Stripe Connect, paid monthly (programme page). The docs page says to connect Stripe Connect, then request a withdrawal of the available balance from the workspace Earnings page.
+- Requirements: valid Railway account; comply with Railway's Terms of Service and Fair Use Policy; stay relevant to Railway's mission ("you only get paid when your referrals are successful customers"); use the unique referral link in all promotions.
+- Related: Railway also lists a separate "Template Kickback" (25% on template deploys, https://railway.com/open-source-kickback), not reviewed here.
+- غير متحقق: cookie period; minimum cash balance before a withdrawal (only the $100 increment is stated); whether Stripe Connect payouts are available to residents of Saudi Arabia and other Gulf/Arab countries; treatment of refunds; Arabic interface.
+- Fit: medium-low — hosting/deployment for freelance web and backend developers; Railway is not mentioned on any site page (grep -i railway across site HTML: 0).
+- Not listed before this entry (grep -i 'railway' in opportunities.md, log.md and log archives: 0).
+- Also checked, not added: Transkriptor Affiliate Program (https://transkriptor.com/affiliate/, 30% lifetime recurring, monthly payouts, no minimum) — the Impact signup link given on its page returned 404 to curl and WebFetch on 16 Dec 2026, so it is left for a later check. Podbean — a third-party notice says its previous programme ended in May 2026. Replit — referral rewards in credits, not cash.
+- Status: researched only; not signed up; no referral link on the site.
