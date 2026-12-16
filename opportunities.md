@@ -1731,3 +1731,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low to medium — relevant mainly to freelancers who write SaaS/marketing content or build onboarding material for clients; Supademo is not mentioned on the site's tools pages.
 - Not listed before this entry (grep -i "supademo" in opportunities.md and log.md: 0). Also checked: Arcade affiliate URLs returned 404.
 - Status: researched only; not signed up; no referral link on the site.
+
+## Raycast Affiliate Program (productivity launcher for macOS, Windows and iOS with extensions, clipboard history, snippets, window management and Raycast AI in paid Pro plans; via Rewardful) (added 2026-12-16 13:00 Asia/Riyadh)
+- Official pages (curl 200, read 16 Dec 2026): announcement and FAQ https://www.raycast.com/blog/affiliate-program (dated 3 July 2024, still online); pricing https://www.raycast.com/pricing; affiliate dashboard login https://affiliates.raycast.com/login (Rewardful).
+- How to join (blog FAQ): any Raycast account holder can apply, unlike the separate Referral Program limited to Pro users; apply from the "Affiliate Program" page in settings or the "Become an Affiliate" command in Raycast. The affiliate URL comes from the Rewardful dashboard (format https://raycast.com?via=...).
+- Terms (blog FAQ): 30% commission on all payments from users brought to Raycast Pro; referred users get a 10% discount. Payouts via Wise once they exceed £50; commissions pending for 30 days before becoming payable (to account for cancellations and refunds). Without a Wise account, and if one cannot be created because of country restrictions, payment is not possible; PayPal is not offered. No self-referrals: Rewardful flags them and the referral and the Pro subscription are deactivated.
+- Pricing (read 16 Dec 2026): Free $0; Pro $10/month or $96/year; Plus $20/month or $192/year; Max $50/month or $480/year; team plans per user.
+- غير متحقق: cookie duration, how long recurring commission continues (the post says "all payments" but gives no duration), payout schedule, whether Pro/Plus/Max and team plans all count, whether applications are reviewed, eligibility of residents of Gulf/Arab countries (payout depends on being able to hold a Wise account).
+- Fit: low to medium — relevant to freelancers and developers on Mac/Windows who write productivity content; Raycast is not mentioned on the site's tools pages.
+- Not listed before this entry (grep -i "raycast" in opportunities.md, log.md and the log archives: 0). Also checked: Buy Me a Coffee referral programme (help article updated 18 Aug 2026) gives non-cash rewards only (features, newsletter shoutout, Discord, swag), so not added.
+- Status: researched only; not signed up; no referral link on the site.
