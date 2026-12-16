@@ -1646,3 +1646,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: medium — a stock video/music marketplace relevant to video editors, musicians and photographers, next to receive-payments #stock-contributors; Shutterstock, Dreamstime, Depositphotos and Vecteezy referral programmes are already listed, Pond5 is not.
 - Not listed before this entry (grep -i 'pond5' in opportunities.md, log.md and log archives: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## Wistia Affiliate Program (video marketing platform: video hosting and player, video editing, webinars, lead capture and analytics; Wistia, Inc.; via PartnerStack) (added 2026-12-16 05:00 Asia/Riyadh)
+- Official pages (read 16 Dec 2026): affiliate page https://wistia.com/partner-program/affiliates (WebFetch; curl with a browser user agent 200); Partner Program Terms and Conditions, effective 19 Dec 2022, https://wistia.com/partner-program-terms (200).
+- Signup: free; "provide a few details at sign up", confirmation that the partnership is pending, then Wistia reviews the submission and, if it is the right fit, sends onboarding details with the referral dashboard and a custom referral link. The link offers a free 14-day Wistia trial. Program runs on PartnerStack.
+- Commission (affiliate page): 20% of every payment the referred customer makes to Wistia in their first year; Business plan referrals "up to $1,140 per referral when purchased with the webinar add-on"; Enterprise referrals earn more. Annual plans qualify for the 20% but are paid as a one-time payment. If the customer downgrades to freemium, commission stops; upgrades or downgrades between paid plans adjust the commission for the rest of the year.
+- Terms: a Successful Referral is a new customer who signs up through the affiliate link and converts to a paid account, excluding customers Wistia already contracted with or contacted, or already referred by a third party. Non-exclusive. Payments are handled by PartnerStack and governed by PartnerStack data; records final 12 months after the referral. Either party may terminate on 30 days' written notice; if Wistia terminates, payment obligations survive one month. Wistia may change the program and terms at any time. FTC Endorsement Guides disclosure required.
+- Cookie: 90 days after clicking the link; the customer must sign up for a paid subscription within those 90 days; a repeat click restarts the 90 days.
+- Payout: payments expected by the 15th of each month (example: March earnings, invoice 1 April, review 1–7 April, charged 8 April, processed 8–12 April, available to withdraw 13 April).
+- Restrictions: no motivated/incentivized traffic; no PPC bidding on Wistia and Soapbox branded terms; email recipients must be double opted-in; no redirects that hide the click source.
+- غير متحقق: minimum payout; payout methods available to residents of Gulf and Arab countries; Arabic interface.
+- Fit: medium — video hosting for video editors, marketers and course creators; Wistia is not mentioned on any site page (grep -i "wistia" across pages: 0), so relevance is to video freelancers generally rather than an existing section.
+- Not listed before this entry (grep -i 'wistia' in opportunities.md, log.md and log archives: 0).
+- Status: researched only; not signed up; no referral link on the site.
