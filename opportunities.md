@@ -1723,3 +1723,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low to medium — useful only for freelancers on Mac; CleanShot is not mentioned on the site's tools pages yet.
 - Not listed before this entry (grep -i "cleanshot" in opportunities.md, log.md and the log archives: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## Supademo Affiliate Program (interactive product demo and screen-recording platform: clickable demos, demo videos with automatic zooms, AI demo agents; Supademo, New York; application form on the programme page) (added 2026-12-16 12:00 Asia/Riyadh)
+- Official pages (curl 200, read 16 Dec 2026): programme page and application form https://supademo.com/affiliates (form anchor #affiliate-form; applications reviewed, link sent after approval); pricing https://supademo.com/pricing (Free $0; paid plans billed annually Scale $38 per creator/month, Business $199/month, Growth $350/month; monthly billing $50, $249, $450).
+- Terms (programme page): free to join, no minimum sales or monthly targets, not required to be a Supademo customer; 30% recurring commission on every payment referred customers make, on all paid plans including enterprise; commission continues until the referred customer's final billing month if they cancel; cap of $10,000 per referred customer, no cap on number of customers. Rules: no self-referrals, no discount/offer websites, no search ads on Supademo keywords (brand or non-brand), no cookie stuffing, no affiliate links in spam emails, no impersonating Supademo; terms may change at any time. Suggested fit on the page includes freelance content writers, agencies and newsletter creators.
+- غير متحقق: cookie duration, payout schedule, minimum payout and payout method, commission duration limit beyond the $10,000 cap, eligibility of residents of Gulf/Arab countries.
+- Fit: low to medium — relevant mainly to freelancers who write SaaS/marketing content or build onboarding material for clients; Supademo is not mentioned on the site's tools pages.
+- Not listed before this entry (grep -i "supademo" in opportunities.md and log.md: 0). Also checked: Arcade affiliate URLs returned 404.
+- Status: researched only; not signed up; no referral link on the site.
