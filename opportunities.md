@@ -1939,3 +1939,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low to medium — freelancers and consultants who share proposals, pitch decks or portfolios as tracked links could recommend it; Papermark is not mentioned on the site pages.
 - Not listed before this entry (grep -i papermark in all repo .md and .html files in this checkout: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## Blocksy Affiliate Program (WordPress theme with free and PRO versions, used with Gutenberg, Elementor and WooCommerce for client and business websites; Creative Themes; affiliate account on the Blocksy site) (added 2026-12-17 21:00 Asia/Riyadh)
+- Official page (read 17 Dec 2026, curl 200): affiliate page https://creativethemes.com/blocksy/affiliates/: "Our 30% commission applies to all premium plans, one year & lifetime packages (excluding payout fees)"; payouts monthly, "the minimum payout balance is $100"; cookie: referred visitors "have up to 30 days to purchase"; FAQ: 30% commission "for each qualified sale using your affiliate link"; application reviewed and status emailed "on the next business day", approval email links to the affiliate dashboard; attribution if the user purchases within 30 days of visiting the affiliate link; payouts go directly to the PayPal email given in the application "(excluding payout fees)"; being a Blocksy user is not required; coupon/deal sites are not eligible and accounts may be suspended if such activity is found.
+- Signup: registration form on the same page (#affiliate-register, form class ct-affiliation-form). Not signed up.
+- Terms and Conditions https://creativethemes.com/blocksy/terms-and-conditions/ (curl 200; last updated 9 May 2022) are general site terms with no affiliate-specific clauses found. No separate affiliate agreement found.
+- غير متحقق: commission on renewals; payout availability for Saudi/Gulf residents via PayPal; holding period before a commission is payable; other affiliate restrictions (brand bidding, self-referrals).
+- Fit: medium-low — relevant to freelancers who build WordPress sites for clients; Blocksy is not mentioned on the site pages.
+- Not listed before this entry (grep -i blocksy in opportunities.md, log.md and all site .html files: 0).
+- Status: researched only; not signed up; no referral link on the site.
