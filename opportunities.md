@@ -1887,3 +1887,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie/tracking window (not stated in the terms); whether the programme is still accepting new affiliates (no current affiliate landing page found); payout methods available to Saudi/Gulf residents through PartnerStack.
 - Fit: low to medium — no-code app building for freelancers who build internal tools or client apps from spreadsheets; Glide is not mentioned on the site. Not previously listed (grep -i glide in opportunities.md, log.md and log archives: 0). Checked and not added: Bubble, Adalo, Attio, Streak (/affiliates returned 404).
 - Status: researched only; not signed up; no referral link on the site.
+
+## 10Web Partner Program (AI WordPress website builder and hosting: build websites, stores and apps from prompts or existing sites, hosting, domains; run by TenWeb, Inc., Newark, Delaware) (added 2026-12-17 16:00 Asia/Riyadh)
+- Official pages (read 17 Dec 2026): programme page https://10web.io/partner-program/ (also served at https://10web.io/affiliates/; HTTP 200); Partner Program Terms https://10web.io/legal/partner-terms/ (HTTP 200; "Date last updated: 16/11/2026").
+- Signup: https://my.10web.io/partner-program (HTTP 200; linked from the programme page). Apply with a 10Web account and verify a channel you own (DM a code to @10web or put it in your bio). Not signed up.
+- Commission (terms s.4): standard 30% on each payment a referred customer makes for a 10Web plan in the 12 months after their first payment (monthly plans up to 12 payments; yearly plan earns once; upgrades on the amount charged). Referral counts if the new account is created within 30 days of the click, first partner link wins (terms s.3).
+- Extras (terms s.5): approved partners get the AI Ultimate plan free for 6 months, extended 6 months if referred customers pay at least 200 USD in that period; partner link 10web.io/{handle}, partner page, and a badge on sites the partner builds (client's OK needed before leaving it on a client site).
+- Payment (terms s.10-11): monthly via PayPal once the ready balance is 100 USD or more; each commission clears 30 days after the payment; PayPal email and approved tax form (W-8BEN for individuals outside the US) required.
+- Rules (terms s.7-9): disclose that you earn from the link; mark website links rel="sponsored" or rel="nofollow"; no paid search on 10Web/TenWeb names; no paid ads sending clicks straight to the link or 10Web pages; no coupon/cashback sites; no self-referrals; no spam.
+- Eligibility (terms s.1, s.20): 18+, a 10Web account in one of 80 listed countries, including Saudi Arabia, UAE, Kuwait, Qatar, Bahrain and Oman; must own a channel (social account, YouTube, podcast, newsletter, community or website).
+- غير متحقق: whether a website-only partner without a social audience is approved (the programme page says channels with 5K+ followers are approved on the spot; the terms set no follower minimum); whether PayPal payouts can be received by Saudi residents.
+- Fit: medium — web-design freelancers who build WordPress sites for clients.
+- Not previously listed (grep -i "10web\|tenweb" in opportunities.md: 0).
+- Status: researched only; not signed up; no referral link on the site.
