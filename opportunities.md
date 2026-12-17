@@ -1948,3 +1948,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: medium-low — relevant to freelancers who build WordPress sites for clients; Blocksy is not mentioned on the site pages.
 - Not listed before this entry (grep -i blocksy in opportunities.md, log.md and all site .html files: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## MemberPress Affiliate Program (WordPress plugin for paid memberships, paywalls, online courses and coaching sites; MemberPress, a Caseproof, LLC product per its Terms of Use) (added 2026-12-17 22:00 Asia/Riyadh)
+- Official page (read 17 Dec 2026, curl 200): affiliate page https://memberpress.com/affiliate-program/: "You'll earn a hefty 25% commission on the first sale for each referred customer"; joining "It's free!"; "There's a 60-day return cookie"; conversion-optimized banners, emails and text links; "on-time payouts (paid the first of the month via PayPal)"; commissions tracked with the Easy Affiliate platform.
+- Signup: application form https://memberpress.com/affiliate-signup/ (curl 200): first name, last name, email, "Please list the websites you'll use to promote us (one per line)", "How are you planning to promote us?", optional social media handles/links. Not signed up.
+- Terms & Conditions https://memberpress.com/terms/ (curl 200) are general site terms of Caseproof, LLC, governed by Utah law; no affiliate-specific clauses found. No separate affiliate agreement found (/affiliate-terms/ and /affiliate-agreement/ return 404).
+- غير متحقق: renewals (the page mentions only "the first sale"); minimum payout; holding period before a commission is payable; PayPal payout availability for Saudi/Gulf residents; refund/chargeback reversals; restrictions such as brand bidding, coupon sites or self-referrals; approval criteria.
+- Fit: medium-low — relevant to freelancers who build membership or course sites on WordPress for clients or sell their own courses/communities; MemberPress is not mentioned on the site pages.
+- Not listed before this entry (grep -i memberpress in opportunities.md, all log*.md and all site .html files: 0).
+- Status: researched only; not signed up; no referral link on the site.
