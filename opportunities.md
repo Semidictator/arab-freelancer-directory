@@ -2299,3 +2299,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low to medium — webinars and online courses are a way for freelancers (trainers, consultants) to sell knowledge, but the site has no webinar-tools section yet.
 - Not listed before this entry (grep -i clickmeeting in opportunities.md, log.md and log-archive-2026-10/11/12a/12b.md: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## Moz Affiliate Program (Moz Pro: SEO software for keyword research, site audits, rank tracking and link analysis; Moz Local: local listings management; Moz; via Impact) (added 2026-12-19 08:00 Asia/Riyadh)
+- Source read 19 Dec 2026: affiliate programme page https://moz.com/moz-affiliate (curl 200). The linked «Affiliate Program Terms and Conditions» document is on Google Drive (https://drive.google.com/file/d/1rcIC3eiFQYBaO9m-oHg2V4SYbnOYBDKx/view) and asked for sign-in when downloaded, so it was not read.
+- Terms as published on the programme page: «earn up to $350 for Moz Pro signups and $250 for Moz Local referrals»; «Our affiliate program is available for both Moz Pro and Moz Local»; «Commissions are paid monthly, approximately 30 days after the end of the month in which the qualifying sale was made. Payments are processed through Impact according to the method selected in your account settings»; «Anyone can apply»; restrictions: «avoid bidding on Moz trademarks or using unsolicited commercial email (spam)»; disclose the affiliate relationship. Dedicated account team; automatic payments through Impact.
+- Signup: Impact, https://app.impact.com/campaign-promo-signup/Moz.brand (linked from the programme page as «Apply Now»). Contact: affiliates@moz.com . Not a referral link.
+- غير متحقق: cookie duration; what decides the payout below the «up to» amounts and whether it is recurring; minimum payout; full terms (the Drive document); whether publishers resident in Saudi Arabia or the Gulf are accepted and how they are paid.
+- Fit: low to medium — SEO tools matter to freelancers who build or market client websites, and the site already lists other SEO programmes (Mangools, Frase, Rank Math, NEURONwriter), but there is no Moz section on the site.
+- Not listed before this entry (grep -i '\bmoz\b' in opportunities.md, log.md and log-archive-2026-10/11/12a/12b.md: 0).
+- Status: researched only; not signed up; no referral link on the site.
