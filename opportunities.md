@@ -2403,3 +2403,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low to medium — hosting and domains for freelancers building portfolios or client websites; overlaps with Namecheap, Hostinger, SiteGround, Bluehost and other hosting programmes already listed.
 - Not listed before this entry (grep -i ionos in opportunities.md, log.md, log archives and site pages: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## Venngage Affiliate Program («The Creator Circle by Venngage»; Venngage: online design maker for infographics, reports, brochures, proposals, presentations and 100+ AI design generators; Venngage, Inc.) (added 2026-12-19 18:00 Asia/Riyadh)
+- Sources read 19 Dec 2026 (curl 200): official programme page «Venngage Affiliate Program for Creators – Earn 35% Commission» https://venngage.com/affiliate-program; application form linked from its «Join Now» button «The Creator Circle by Venngage» https://forms.gle/XCkeXJuuMzFbiwuB8 (redirects to a Google Forms page, 200). No separate public affiliate terms page found (affiliate-terms, affiliate-program-terms and creator-circle-terms paths returned 404).
+- Commission: programme page: «35% recurring commission on every subscriber you refer»; «every recommendation you make comes with a 35% commission on every subscription — no cap, no catch»; FAQ: «you earn a 35% commission for every successful referral». The hero and the «Your Content Keeps Earning» section say recurring; the FAQ wording «35% commission for every successful referral» does not say recurring, so the duration of recurring payments is غير متحقق.
+- Tracking: referrals are tracked by a «unique referral code» that affiliates share (page and form); cookie / attribution window not stated: غير متحقق.
+- Payout: «monthly basis via bank transfer or Wise» (FAQ). Minimum payout amount and payment timing after the billing cycle not stated: غير متحقق.
+- Requirements: free to join; «sign up, get approved»; the application form asks for name, email, social platforms and links, motivation and how the applicant found the programme; members get full access to the Venngage Design Suite, are asked to tag Venngage in content and keep a tracker of what they create, and Venngage may feature their creations with a link back to their LinkedIn or website.
+- Restrictions (FAQ «Are there any promotional restrictions?»): follow Venngage brand guidelines; avoid bidding on branded keywords, misleading claims, or unauthorized promotional methods.
+- Signup: https://forms.gle/XCkeXJuuMzFbiwuB8 (official «Join Now» link on the programme page). Not a referral link.
+- غير متحقق: duration of recurring commission; cookie window; minimum payout; whether affiliates resident in Saudi Arabia or the Gulf are accepted; whether a separate terms document is provided after approval.
+- Fit: medium — design tool for freelancers making portfolios, proposals, reports and social graphics for clients; overlaps with Canva, Visme and Piktochart programmes already listed.
+- Not listed before this entry (grep -i venngage in opportunities.md, log.md, log archives and site pages: 0).
+- Status: researched only; not signed up; no referral link on the site.
