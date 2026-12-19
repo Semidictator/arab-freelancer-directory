@@ -2317,3 +2317,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low to medium — relevant to freelance writers, researchers and content creators, but Readwise has no section on the site.
 - Not listed before this entry (grep -i 'readwise' in opportunities.md, log.md, log archives and site pages: 0).
 - Status: researched only; not signed up; no referral link on the site.
+## Text Blaze Affiliate Program (Text Blaze: text expander / snippet and template tool for Chrome, Windows and macOS that inserts saved text, templates and forms with keyboard shortcuts, useful to freelancers who repeat proposals, replies and client messages; Blaze Today Inc, «© Blaze Today Inc» in the site footer) (added 2026-12-19 10:00 Asia/Riyadh)
+- Source read 19 Dec 2026: official programme page https://blaze.today/affiliate/ (curl 200).
+- Terms as published there: «Become a Blaze affiliate — Share Text Blaze with your community, and earn 50% of all referred payments. There's no limit to how much you can earn.»; «You'll earn 50% of all your referred users' payments for the first 12 months. There's no limit on how much you can earn.» Examples on the page: Pro annual plan 1 × $36 → earn $18; Business annual plan for a team of 20: 20 × $83.88 = $1,678 → earn $839. Share the affiliate link «though any channel». Questions: affiliates@blaze.today.
+- Signup: «Apply now» links to an application form on Data Blaze https://data.blaze.today/public/form/hkmP-Tf9tE0MG_BVZqDlgtF0ZKsyKSKAdxX1N9hVe98 (curl 200, form rendered by script). Not a referral link.
+- غير متحقق: cookie/attribution window; payout method, schedule and minimum payout; programme terms document (none linked); whether publishers resident in Saudi Arabia or the Gulf are accepted; whether the examples' prices are current.
+- Fit: low to medium — useful to freelancers who write repetitive client messages and proposals, but Text Blaze has no section on the site.
+- Not listed before this entry (grep -i 'text blaze\|textblaze' in opportunities.md, log.md and log archives: 0).
+- Status: researched only; not signed up; no referral link on the site.
