@@ -2308,3 +2308,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: low to medium — SEO tools matter to freelancers who build or market client websites, and the site already lists other SEO programmes (Mangools, Frase, Rank Math, NEURONwriter), but there is no Moz section on the site.
 - Not listed before this entry (grep -i '\bmoz\b' in opportunities.md, log.md and log-archive-2026-10/11/12a/12b.md: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## Readwise Affiliate Program (Readwise: reading and highlight-review app (Readwise Highlights) and read-later app Readwise Reader, useful to writers, researchers and content creators) (added 2026-12-19 09:00 Asia/Riyadh)
+- Source read 19 Dec 2026: official programme page on Readwise Docs https://docs.readwise.io/affiliates (curl 200).
+- Terms as published there: «Earn 33% commission for every paying subscriber you refer. ($22-$40 per paid sign up)»; «Referrals receive 2 months of Readwise free (2x our usual trial)»; referrals get 60 days of Highlights and Reader free through the link, no credit card required; after signup Readwise reaches out with custom referral links for both Readwise Highlights and Readwise Reader; other benefits: affiliates' content is shared by Readwise across channels, and early access to new features.
+- Signup: Typeform linked from the programme page as «Get Started»: https://readwise.typeform.com/to/idQKoaCD (curl 200). Questions go to Readwise by email from the same page. Not a referral link.
+- غير متحقق: whether the 33% is one-time or recurring; cookie/attribution window; payout method, schedule and minimum; whether publishers resident in Saudi Arabia or the Gulf are accepted; any programme terms document (none linked on the page).
+- Fit: low to medium — relevant to freelance writers, researchers and content creators, but Readwise has no section on the site.
+- Not listed before this entry (grep -i 'readwise' in opportunities.md, log.md, log archives and site pages: 0).
+- Status: researched only; not signed up; no referral link on the site.
