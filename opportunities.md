@@ -2365,3 +2365,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: medium — presentations and pitch decks for freelancers, consultants and agencies; low link to the directory's core licensing and payments topics.
 - Not listed before this entry (grep -i decktopus in opportunities.md, log.md, log archives and site pages: 0).
 - Status: researched only; not signed up; no referral link on the site.
+
+## GanttPRO Affiliate Program (GanttPRO: online Gantt chart and project planning software for project managers, teams, freelancers and consultants, with timelines, task dependencies, workload and portfolio views; company shown in the page footer as DPM Solutions Sp. z o.o., Poland) (added 2026-12-19 15:00 Asia/Riyadh)
+- Sources read 19 Dec 2026 (curl 200): official programme page «GanttPRO Affiliate Program» https://ganttpro.com/affiliate-program/ ; the registration form is on the same page («Affiliate program registration»).
+- Terms as published: «50% commission – first sale only» (headline: «Get 50% reward the first purchase when promoting our software»); cookie period 60 days; free marketing promo materials; personalised affiliate link; dedicated affiliate manager. The page also says «The more clients you attract, the higher your commission», without publishing tiers.
+- Payout: «Commissions are paid out via PayPro. The most popular payment methods are supported, including PayPal, Wire transfer, WebMoney, Payoneer, etc.»; «You will be paid once a month from $400» (read as a $400 minimum payout).
+- Guidelines: Do — use GanttPRO marketing materials, place the affiliate link on blogs and comparisons, promote with the link on social media. Don't — use the affiliate link on sites with adult or illegal content; «Promote the product through any kind of advertising platforms.» Own banners must be approved by emailing partners@ganttpro.com.
+- Signup: the form on https://ganttpro.com/affiliate-program/ (full name, email, promotion channels; agreement to GanttPRO's Terms of Use, Privacy Policy and DPA). Not a referral link.
+- غير متحقق: whether «first sale only» means the first payment of a referred customer only (no renewals); whether the commission rises with volume and at what tiers; whether «from $400» is exactly the minimum payout and whether balances roll over; hold period before commissions are approved; whether affiliates resident in Saudi Arabia or the Gulf can be paid via PayPro/Payoneer; whether a separate affiliate agreement applies beyond the Terms of Use.
+- Fit: medium — project planning for freelancers and small agencies; free-tools.html covers time tracking and invoicing tools, but GanttPRO is not mentioned on any site page. The $400 minimum payout is high for a small directory.
+- Not listed before this entry (grep -i 'ganttpro', 'gantt pro' and 'gantt' in opportunities.md, log.md, log archives and site pages: 0).
+- Status: researched only; not signed up; no referral link on the site.
