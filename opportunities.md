@@ -2914,3 +2914,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: medium for freelance course creators, tutorial makers and video freelancers with an audience; low without an audience, since applications are reviewed. Tella is not mentioned on the site pages checked.
 - Not previously listed (grep -iw tella in opportunities.md and log.md: 0).
 - Status: researched only; not signed up; no link on the site.
+
+## Lickd Affiliate Scheme (Lickd: licensed mainstream music for content creators — tracks cleared for YouTube and other platforms, with licences sold per use or by subscription; usable by freelance video editors and video freelancers who add music to client videos; Lickd Ltd) (added 2026-12-24 12:00 Asia/Riyadh)
+- What: Lickd pays a fixed reward for each referred person who becomes a paying subscriber. Scheme page: «We offer $25 for every successful referral.»
+- Official pages read 24 Dec 2026:
+  - Scheme page https://lickd.co/referral-affiliate-scheme/ : sign up by selecting USD, GBP or EUR; share a unique link; a successful referral is someone who clicked the link, signed up for a Lickd subscription and made their first subscription payment (if they start a 7-day free trial, it counts only after the trial ends and the first payment is made); anyone over 18 is eligible; payouts via PayPal only.
+  - FAQ https://help.lickd.co/knowledge/affiliate-scheme : payments only in USD, EUR or GBP; enter the PayPal email in the portal profile; payment via PayPal within 30 days of a successful referral; earnings paid at the end of every month, so between 1 and 30 days after a successful referral; tracking through a personalised affiliate portal, also reachable from the «Affiliate Scheme» tab in a Lickd account.
+  - Terms https://help.lickd.co/knowledge/affiliate-scheme-terms-and-conditions : over 18; not valid when you refer yourself, people who previously referred you, or someone already on a paid subscription, or when no payment is made; Lickd may refuse payouts after fraud investigations; rewards may be taxable and the participant is responsible for taxes; programme may be changed or ended at any time; unpaid earned rewards remain payable unless terminated for breach.
+- Signup: https://lickd.co/referral-affiliate-scheme/ (currency buttons USD / GBP / EUR). Not submitted.
+- غير متحقق: referral cookie duration (not stated on the pages read); minimum payout (not stated); whether PayPal payouts reach all Gulf countries.
+- Fit: medium for freelance video editors who publish tutorials or have a creator audience; low otherwise. Lickd is not mentioned on the site pages checked.
+- Not previously listed (grep -i lickd in opportunities.md and log.md: 0).
+- Status: researched only; not signed up; no link on the site.
