@@ -2902,3 +2902,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: medium for freelance writers and SEO freelancers with an audience (blog, YouTube, social media); low for those without an audience, since applications are reviewed. Koala AI is not mentioned on the site pages checked.
 - Not previously listed (grep -i koala in opportunities.md and log.md: 0).
 - Status: researched only; not signed up; no link on the site.
+
+## Tella Affiliate Program (Tella: screen recorder and video editor — screen, camera or both, browser, Chrome extension and macOS/Windows apps, AI editing that removes silences and filler words; for product demos, tutorials and online courses; usable by freelance course creators, tutorial makers and video freelancers; Tella HQ Inc.) (added 2026-12-24 11:00 Asia/Riyadh)
+- What: Tella pays affiliates a recurring commission for paying subscribers they refer. Affiliate page headline: «30% recurring commission, exclusive rewards, content and more.»
+- Official pages read 24 Dec 2026 (curl HTTP 200):
+  - Affiliate page https://www.tella.com/affiliate-program : after registration and approval you get an affiliate link; 30% commission on whatever the referred paying subscriber spends, «with no expiration date» (monthly renewals and annual renewals); referred users who sign up for a paid account get 20% off their first 3 months; commissions paid at the end of each month; tracking cookie valid for 60 days; bidding on keywords related to «Tella» in ad campaigns with the affiliate link is strictly forbidden, as is content made only to promote a discount code (removal and no commission).
+  - Terms https://www.tella.com/legal/affiliate-program-terms (last updated January 2025, effective 1 January 2025): must have a registered Tella account and apply at tella.com/affiliate-program; if approved, complete the affiliate account with Dub; approval at Tella's discretion and revocable; only Dub links; no spam or unsolicited email; no ads on Tella brand keywords or competitor names; no impersonation; minimum payout threshold USD $100, amounts below roll over; self-referrals and fraudulent referrals forfeit commission; affiliate handles own taxes; termination may forfeit unpaid commissions; terms may change without notice; Delaware law.
+  - Dub programme page https://partners.dub.co/tella : «Earn 30% per sale for the customer's lifetime»; new users get 20% off for 3 months.
+- Signup: application from https://www.tella.com/affiliate-program («Apply now»), reviewed by Tella; Dub portal https://partners.dub.co/tella . Not submitted.
+- غير متحقق: payout method; Gulf-country eligibility; whether a free Tella account is enough to apply.
+- Fit: medium for freelance course creators, tutorial makers and video freelancers with an audience; low without an audience, since applications are reviewed. Tella is not mentioned on the site pages checked.
+- Not previously listed (grep -iw tella in opportunities.md and log.md: 0).
+- Status: researched only; not signed up; no link on the site.
