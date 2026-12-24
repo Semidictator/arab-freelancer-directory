@@ -3050,3 +3050,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether commission is one-time or recurring; commission on monthly plans; payout schedule, method and minimum; the old help-center article https://help.linguix.com/docs/affiliate-program/ now returns 404; separate affiliate terms (Awin terms page not read); whether payouts are available to partners in Saudi Arabia and the Gulf; Linguix Arabic support.
 - Fit: medium-low. Relevant to freelance writers and editors working in English, but Linguix is not mentioned on the site pages and its Arabic support was not checked.
 - Status: researched only; not signed up; no link on the site.
+
+## PicWish Affiliate Program (PicWish: AI photo editor — background removal, object removal, photo enhancement/unblur, upscaling, product photos and AI backgrounds; usable by freelance designers, photographers, online sellers and social-media freelancers preparing client images) (added 2026-12-25 01:00 Asia/Riyadh)
+- What: official programme page read 25 Dec 2026: https://picwish.com/affiliate (HTTP 200, title «Become a PicWish Affiliate | PicWish Affiliate Program»). «Join our high-paying affiliate program and unlock up to 40% commission per sale! Plus, earn monthly performance bonuses as you scale your impact.»
+- Commission: FAQ «What commission rate do you offer and when do I get paid?»: «We provide a tiered commission structure starting from 30% and reaching up to 40% per sale for our top partners. In addition to high base rates, our partners benefit from recurring payouts and monthly performance bonuses.»
+- Payout timing: «Users' payments are locked 27 day(s) after end of the month they are tracked, and approved transactions are paid 20 day(s) after end of the month they lock».
+- Who can apply: content creators and influencers, bloggers and writers, email newsletters, media networks, entrepreneurs, photographers and designers, educators, «Agencies, Freelancers & Developers».
+- Materials: banners, product images, logos and landing page links; real-time dashboard for clicks, conversions and earnings.
+- Signup: «Apply Now» links to Impact https://app.impact.com/campaign-promo-signup/PicWish.brand (returned 403 Cloudflare check to our request on 25 Dec 2026; not opened). Not submitted.
+- Not previously listed (grep -i picwish in opportunities.md: only two «kept for later» notes on 24 Dec 2026, no entry).
+- غير متحقق: cookie duration; minimum payout; payout method; tier thresholds; how long «recurring payouts» continue; separate affiliate terms (not read); whether payouts are available to partners in Saudi Arabia and the Gulf.
+- Fit: medium-low. Relevant to freelance designers and photographers editing client or product images; PicWish is not mentioned on the site pages, and similar image-tool programmes are already listed (Photoroom, cutout.pro, Skylum).
+- Status: researched only; not signed up; no link on the site.
