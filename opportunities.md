@@ -2926,3 +2926,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Fit: medium for freelance video editors who publish tutorials or have a creator audience; low otherwise. Lickd is not mentioned on the site pages checked.
 - Not previously listed (grep -i lickd in opportunities.md and log.md: 0).
 - Status: researched only; not signed up; no link on the site.
+
+## Jitter Partner Program (Jitter: browser-based motion design and animation tool — UI/UX animations, social media motion, video titles, Lottie and GIF export, Figma import; usable by freelance motion designers, video editors and designers; Jitter) (added 2026-12-24 13:00 Asia/Riyadh)
+- What: Jitter pays a share of the revenue from subscriptions bought by referred customers. Changelog (3 Nov 2026): «earn a 50% commission on every customer you refer, for 12 months.»
+- Official pages read 24 Dec 2026:
+  - Changelog post «Jitter Partners», 3 Nov 2026 https://jitter.video/changelog/2026-11-03-jitter-affiliate-program/ : described as «great for content creators, motion design educators, and designers building their own template collections»; to join, go to the application page, fill in details and add a website or social media, and say how you plan to promote Jitter (tutorials, posts, or your own animation templates); Jitter reviews the application; once approved you get a unique referral link.
+  - Program page on Dub https://partners.dub.co/jitter : «for each subscription generated through your referral, you'll earn a share of the revenue on any plans they purchase»; «Earn 50% per sale for 1 year».
+  - Application form https://jitter.video/partners (redirects to https://partners.dub.co/jitter/apply): name, email, website / social media channel, and how you plan to promote Jitter are required; a checkbox «I agree to the Jitter Program Terms» links to https://jitter.video/terms, which is the general Terms and Conditions and does not mention the partner programme.
+- Signup: https://jitter.video/partners . Not submitted.
+- غير متحقق: partner programme terms (the linked page is the general terms); referral cookie duration; payout method, schedule and minimum payout; eligibility of partners in Gulf countries; whether renewals after the first 12 months pay anything.
+- Fit: medium for freelance motion designers, animators and video editors who publish tutorials or templates; low otherwise. Jitter is not mentioned on the site pages checked.
+- Not previously listed (grep -i jitter in opportunities.md, log.md and log archives: 0).
+- Status: researched only; not signed up; no link on the site.
