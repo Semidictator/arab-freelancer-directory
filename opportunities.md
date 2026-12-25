@@ -3090,3 +3090,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether the directory counts as a «photography or design related» website; whether approval is manual; separate affiliate terms beyond the page (the page refers to the website Terms and Conditions, not read); whether PayPal payouts reach partners in Saudi Arabia and the Gulf; whether commissions apply to mobile-app purchases.
 - Fit: medium. Relevant to freelance photographers, retouchers and video editors improving client images or footage; Topaz is not mentioned on the site pages, and several image-tool programmes are already listed (Photoroom, Skylum, cutout.pro, PicWish, Pixelcut).
 - Status: researched only; not signed up; no link on the site.
+
+## MotionElements Affiliate Program (MotionElements: stock media marketplace — After Effects, Premiere Pro, Resolve and other video templates, videos, music, sound effects, photos and vectors, GIFs, 3D, Lottie, graphic templates, UI, Notion and presentations — plus an Unlimited Subscription; usable by freelance video editors, motion designers, designers and content creators who license stock assets for client work) (added 2026-12-25 04:00 Asia/Riyadh)
+- What: official programme page read 25 Dec 2026: https://www.motionelements.com/referral (HTTP 200). «Get 30% on every sale you refer for 1 year.» Commission applies to marketplace purchases and the Unlimited Subscription.
+- Commission: 30% of MotionElements' earnings, not of the full transaction. «30% x (Transaction amount - contributor royalty)». Paid on successful sales by each new customer referred, for 365 days.
+- Tracking: referrals have 365 days from using the affiliate link to sign up and purchase. The programme says it tracks the affiliate ID for 1 year, unlike programmes with a 30-day cookie. If the visitor was referred first by this affiliate, this affiliate gets the commission. Commission is for a new member who joined through the affiliate ID.
+- Payout: monthly, between the 15th and 18th of the following month. Threshold $25. Payment method of choice: PayPal, Payoneer or Wise. Commissions cannot be used to buy MotionElements products.
+- Tools: text links, image banners, embeddable media players, Twitter player cards, and a favourites box. Page says no hidden fees.
+- Signup: https://www.motionelements.com/referral. The «Start earning» control is a button on that page, with no separate signup URL in the page HTML. Contact listed: affiliates@motionelements.com. Not submitted.
+- Terms: site Terms of Use https://www.motionelements.com/legal/terms linked in the footer; affiliate-specific restrictions were not read there.
+- Not previously listed (grep -i motionelements in opportunities.md: 0 matches).
+- غير متحقق: whether a separate affiliate agreement adds restrictions; approval requirements; whether payouts by PayPal, Payoneer or Wise are available to partners in Saudi Arabia and the Gulf; cookie versus account-ID attribution details beyond the FAQ wording.
+- Fit: medium. Relevant to freelance video editors and motion designers who buy stock templates, footage, music or sound effects for client projects. Similar stock programmes are already listed (Envato, Pond5, Dreamstime), but MotionElements itself was not listed.
+- Status: researched only; not signed up; no link on the site.
