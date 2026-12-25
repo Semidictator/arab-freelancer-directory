@@ -3168,3 +3168,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: minimum payout, cookie attribution details beyond the 90-day statement, refund handling, and whether Wise or PayPal payouts are available to partners in Saudi Arabia and the Gulf. Separate affiliate terms were not linked on the programme page.
 - Fit: medium. Relevant to freelancers who make training or explainer videos; other AI video tools are already listed.
 - Status: researched only; not signed up; no link on the site.
+
+## Clip Studio Paint Affiliate Program (Clip Studio Paint by Celsys: digital drawing, illustration, comics and animation software for Windows, macOS, iPad, iPhone, Android and Galaxy devices; usable by freelance illustrators, comic artists, animators and art teachers who recommend drawing tools to their audience) (added 2026-12-25 11:00 Asia/Riyadh)
+- What: official programme page https://www.clipstudio.net/content/affiliate/en/ (HTTP 200, read 25 Dec 2026). The programme is powered by the CJ Affiliate network. It is free for the content creator.
+- Commission: «25% commission for Clip Studio Paint PRO/EX single-payment license»; «25-50% commission for monthly plans»; «7% commission on above items during sale». The page headline says «up to 50%». Footnote: excludes volume licenses and GOLD points.
+- Cookie: «Cookies valid for 45 days». Footnote: sales are attributed when made within 45 days from clicking the link, unless the buyer clicked another participating publisher's link within those 45 days.
+- Payout: «The following month, you will receive a percentage commission for each sale made through your link.» Payment is through CJ Affiliate. Minimum payout and payout methods are not stated on the programme page.
+- Restrictions: sexually explicit, discriminatory, violent, infringing or otherwise unlawful content is prohibited.
+- Signup: https://signup.cj.com/member/signup/publisher/?cid=5422087 (linked from the programme page; redirects to https://public.cj.com/signup/publisher?advertiserId=5422087, HTTP 200). Contact listed: affiliate@celsys.com .
+- Not previously listed (grep -i "clip studio" and "clipstudio" in opportunities.md: 0).
+- غير متحقق: minimum payout, payout methods and whether CJ payouts reach partners in Saudi Arabia and the Gulf; whether annual plans are commissioned (the English page names single-payment licences and monthly plans only); country eligibility.
+- Fit: medium. Relevant to freelance illustrators and comic or animation artists; the site does not currently have a Clip Studio Paint section.
+- Status: researched only; not signed up; no link on the site.
