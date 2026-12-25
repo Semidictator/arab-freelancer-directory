@@ -3324,3 +3324,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: payout method; cookie or attribution window beyond the unique code; whether applicants in Saudi Arabia and the Gulf are accepted; whether the blog tiers still apply to anyone.
 - Fit: medium. Relevant to freelance social media managers. Similar scheduling programmes already listed include SocialPilot, SocialBee, Hootsuite, Metricool and Sendible. Planoly is a separate product.
 - Status: researched only; not signed up; no link on the site.
+
+## Later Affiliate Program (Later: social media management and scheduling platform, plus creator and influencer marketing tools; usable by freelance social media managers, content creators and marketers who plan and publish client posts) (added 2026-12-26 00:00 Asia/Riyadh)
+- What: affiliate programme for referring new paying customers to Later. Official pages read 26 Dec 2026, about 00:00 Asia/Riyadh: https://later.com/affiliate-program/ and the PartnerStack listing linked from it, https://market.partnerstack.com/page/later .
+- Commission: the Later affiliate page says affiliates earn «30% (or higher!) commission for every sale», that the programme is free to join, and that there are no caps on earnings. The PartnerStack listing says «20% commission for every sale for up to 1 year!» and that, unless otherwise stated, commissions last for up to 1 year.
+- Conflict: 30% or higher on the Later page versus 20% for up to 1 year on PartnerStack. Neither page states the cookie duration. Confirm the rate and attribution window after acceptance.
+- Payout, PartnerStack listing: payments are verified and paid out the month after the commission is earned; the example given is that commissions earned in February become available on 13 March. Withdrawal from the dashboard by PayPal or Stripe.
+- Join: application is reviewed. If accepted, Later emails to discuss the partnership. The page says the ideal affiliate is a small business owner, creator or influencer with an engaged audience.
+- Terms link on the PartnerStack page: https://later.com/ambassador-program/Later%20Ambassador%20Program%20Terms%20and%20Conditions.docx.pdf . That PDF is titled «Ambassador Program Terms and Conditions». Its summary says Later pays a percentage of the first month of the referred customer's subscription fee, but Schedule A lists payments for purchase of content by follower tier, not a referral percentage. It does not settle the 20% versus 30% conflict.
+- Signup: https://market.partnerstack.com/page/later (Apply to program), linked from https://later.com/affiliate-program/ . Nothing submitted.
+- Not previously listed (grep for later.com and Later Affiliate in opportunities.md and log.md: 0).
+- غير متحقق: which commission rate applies; cookie duration; whether applicants in Saudi Arabia and the Gulf are accepted; minimum payout.
+- Fit: medium. Relevant to freelance social media managers. Similar scheduling programmes already listed include Planoly, SocialPilot, SocialBee, Hootsuite, Metricool and Sendible. Later is a separate product.
+- Status: researched only; not signed up; no link on the site.
