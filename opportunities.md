@@ -3206,3 +3206,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: payout method; whether affiliates in Saudi Arabia and the Gulf are accepted; full Awin program terms.
 - Fit: medium. Relevant to freelance designers and content creators who use or recommend stock media; similar stock programmes already listed include Pond5, Dreamstime and Envato.
 - Status: researched only; not signed up; no link on the site.
+
+## CyberLink Affiliate Program (CyberLink Corp.: PowerDirector video editing, PhotoDirector photo editing, Director Suite and PowerDVD; usable by freelance video editors, photographers and content creators who edit client videos or recommend editing software) (added 2026-12-25 14:00 Asia/Riyadh)
+- What: official programme page https://www.cyberlink.com/cyberlink-affiliate-program (HTTP 200, title «CyberLink Affiliate Program», read 25 Dec 2026). Products named on the page: PowerDirector (video editing), PhotoDirector (photo editing), Director Suite, PowerDVD, «+ More!».
+- Commission: «Make up to 30% in UNLIMITED commissions from your sales» and «Earn up to 30% in uncapped commissions with 90-day cookie tracking even when your audience downloads the free version!»
+- Cookie: 90-day cookie tracking, as quoted above.
+- Signup: «Start My Application» links to CJ publisher signup https://signup.cj.com/member/signup/publisher/?cid=1097361 (redirected to https://public.cj.com/signup/publisher?advertiserId=1097361, HTTP 200). The older sign-up URL https://www.cyberlink.com/stat/edms/affiliate/affiliate-program/enu/affiliate-sign-up.jsp shows the same programme page. Marketing kit: https://www.cyberlink.com/cyberlink-affiliate-marketing-kit. Contact: affiliatemanager@cyberlink.com. Not a referral link.
+- Not previously listed (grep -i "cyberlink" and "powerdirector" in opportunities.md, log.md, log archives and site HTML: 0).
+- غير متحقق: the exact commission rate per product (page says only «up to 30%»); payout threshold, schedule and methods; programme terms (CJ advertiser terms not readable without an account); whether affiliates in Saudi Arabia and the Gulf are accepted.
+- Fit: medium. Relevant to freelance video editors; the site covers free video editing (DaVinci Resolve and CapCut) in free-tools #video-editing, but does not mention PowerDirector.
+- Status: researched only; not signed up; no link on the site.
