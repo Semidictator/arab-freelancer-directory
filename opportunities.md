@@ -3249,3 +3249,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: exact commission rate by network and product; payout threshold and methods of each network; whether affiliates in Saudi Arabia and the Gulf are accepted; the four brands named only as «4 world renowned brands» on the programme page.
 - Fit: medium. Relevant to freelance video and audio editors; the site covers video editing tools in free-tools, but does not mention MAGIX.
 - Status: researched only; not signed up; no link on the site.
+
+## Corel Affiliate Program (Corel Corporation: creative and productivity software including CorelDRAW, Painter, PaintShop Pro, VideoStudio, Pinnacle, Roxio, AfterShot Pro, WordPerfect and WinDVD; usable by freelance designers, illustrators, photo editors and video editors who use or recommend design and editing software) (added 2026-12-25 18:00 Asia/Riyadh)
+- What: official programme page https://www.corel.com/en/affiliate/ (HTTP 200 with curl, read 25 Dec 2026, about 18:00 Asia/Riyadh). The page was read by the 17:00 run but not added then.
+- Commission: «Earn up to a 25% commission». FAQ: «Basic commission is 10% from each sale. However, there is always an opportunity to increase your commissions on a case-by-case basis depending on sales performance. The highest commission paid is 25%.» Commission is «for each sale».
+- Cookie: «Cookies last 90 days.» A cookie is dropped «to each customer who reaches us through links from your website.»
+- Payout: «Monthly payouts.» «You will be paid monthly via the payment type you choose at registration. The following payment types are available: PayPal and ACH transfer.»
+- Eligibility: free to join («Joining the program is absolutely free»). «anyone can join except Russia and Belarus.» Approval by the affiliate manager is required. Bidding on brand keywords is prohibited; paid search otherwise «allowed on a case-by-case basis». Benefits listed include a new promo deal every month, personal promo codes depending on performance, and «Free key in exchange for quality content.»
+- Signup: the «Join now» buttons link to Impact https://app.impact.com/signup/none/create-new-mediapartner-account-flow.ihtml?execution=e2s1#/?viewkey=signUpPreStart (returned 403 to curl on 25 Dec 2026, so the form itself was not read). The FAQ still says sign-in and registration go to a Partnerize form and that links are created in the «Partnerize dashboard», so the network named in the FAQ and the network linked by the buttons differ. Contact: mailto:affiliates@corel.com . Not a referral link.
+- Not previously listed (grep -i "corel" in opportunities.md: 0 before this entry).
+- غير متحقق: payout threshold; which network (Impact or Partnerize) handles new signups now; full programme terms; whether commission applies to renewals or subscriptions; acceptance details for affiliates in Saudi Arabia and the Gulf beyond the stated exclusion of Russia and Belarus.
+- Fit: medium. Relevant to freelance designers, illustrators and video editors; the site covers design and video editing tools, but does not mention Corel.
+- Status: researched only; not signed up; no link on the site.
