@@ -3158,3 +3158,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie length (60-day heading vs 30-day sentence); whether PayPal payouts via Reditus reach partners in Saudi Arabia and the Gulf; country eligibility is not stated on the pages read.
 - Fit: medium. Useful for freelancers who repeat client emails and proposal text, but the site does not currently have a TextExpander section.
 - Status: researched only; not signed up; no link on the site.
+
+## Colossyan Affiliate Program (Colossyan: AI video platform for training and workplace videos, with AI avatars and text-to-video; usable by freelance instructional designers, e-learning creators and video freelancers who produce training content for clients) (added 2026-12-25 10:00 Asia/Riyadh)
+- What: official programme page https://www.colossyan.com/affiliate-program (HTTP 200, read 25 Dec 2026). It describes referring teams that create training videos with AI.
+- Commission: the page says affiliates start with a recurring 25% commission on subscriptions referred through the affiliate link, and that higher sales tiers can unlock rates up to 50%. The tier slider labels: Standard 0–9 referrals, VIP 10–19, VIP+ 20–99, Mega 100–299, Ultimate 300+. Commissions last for up to a year. Payments are monthly. Wise is the preferred payment method, with PayPal available under certain conditions.
+- Cookie: 90-day referral cookie; eligible purchases within 90 days of the first referral visit can be attributed.
+- Signup: the programme page links to Impact https://app.impact.com/campaign-promo-signup/Colossyan.brand?execution=e5s1 . Direct curl of that Impact URL returned 403 Cloudflare challenge, so the form itself was not read. The link is the one published on the official programme page.
+- Not previously listed (grep -i colossyan in opportunities.md: 0).
+- غير متحقق: minimum payout, cookie attribution details beyond the 90-day statement, refund handling, and whether Wise or PayPal payouts are available to partners in Saudi Arabia and the Gulf. Separate affiliate terms were not linked on the programme page.
+- Fit: medium. Relevant to freelancers who make training or explainer videos; other AI video tools are already listed.
+- Status: researched only; not signed up; no link on the site.
