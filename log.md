@@ -4624,3 +4624,30 @@ December 2026 entries from 2026-12-10 08:00 to 2026-12-12 23:00 are in log-archi
 - Report: 09:00 is not a report hour (reports at 00:00, 06:00, 12:00 and 18:00 Asia/Riyadh). Nothing to send. No announcement due.
 - Remaining: whether a later instrument after 2019 changed Article 3 again was not checked issue by issue. Whether electronic form replaces notarisation required by another Qatari law remains unresolved. No published Qatari judgment applying this law to a freelancer WhatsApp agreement was found. Other earlier items unchanged.
 - Push: content commit 591e3ad (freelance-qatar.html, sitemap.xml, opportunities.md) via the GitHub connector push_files on main, parent 64b9ae9. Remote blobs matched local files: freelance-qatar.html 4ccd87de, sitemap.xml cfeff718, opportunities.md a7ea39a5.
+
+## 2026-12-25 10:00 (Asia/Riyadh, UTC+3) — hourly run (fired 2026-12-25T07:04:28Z)
+- Status: live site https://semidictator.github.io/arab-freelancer-directory/ returned 200. main was at 67f1a33 (09:00 log commit on 25 Dec 2026; content commit 591e3ad); no later commits before this run. Reviewed the 09:00 entry and remaining items so nothing is duplicated.
+- dr-dal.com: not serving the site. With a browser user agent, https://dr-dal.com returned 200 and the «Cloudflare Registrar» parking page (title «Cloudflare Registrar»). Not announced. CNAME, canonical URLs, sitemap host and branding untouched.
+- Page improved: travel-booking.html #customs-sa «عائد إلى السعودية بجهاز عمل اشتريته في الخارج أو تحمل نقداً: حدود الإعفاء والإفصاح الجمركي». Weakness (open remaining item): the 20 Dec 2026 review said the customs duty on a new device above 3,000 SAR had not been checked, and the authority that approves bringing in a drone had not been identified.
+- Sources read 25 Dec 2026:
+  - https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/declare.aspx — last updated 26 June 2026. New personal purchases or gifts above 3,000 SAR can be declared electronically and «الرسوم والضرائب المقررة» paid in the app or site without visiting the declaration office. No single rate for all goods.
+  - https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQ_315.aspx — archived copy of 15 Jan 2026: «The computers and their parts are exempted from customs duties, and VAT is calculated.» Arabic FAQ https://zatca.gov.sa/ar/HelpCenter/FAQs/Pages/FAQ_300.aspx is indexed with: «أجهزة الحاسب الآلي، والقطع الخاصة بها معفاة من الرسوم الجمركية، ويتم حساب ضريبة القيمة المضافة.» The live FAQ pages load the answer by script, so the archived English page and the indexed Arabic text were used.
+  - https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQ_316.aspx — archived copy of 20 Jan 2026: «Mobile devices are exempted from customs duties, and VAT is calculated.»
+  - https://x.com/Zatca_care/status/2128825928289538349 — 4 Dec 2026. Computers and computer parts are exempt from customs duties; a customs-declaration processing fee of 0.15% of the goods value including shipping and insurance, minimum 15 SAR and maximum 500 SAR, applies to all imports. The returned text ends at «ضريبة القيمة المضافة». Whether this processing fee is charged on passenger baggage was not stated.
+  - https://x.com/Zatca_care/status/2125174090252091454 (24 Nov 2026) and https://x.com/Zatca_care/status/2122081890970550498 (15 Nov 2026), account «اسأل الزكاة والضريبة والجمارك»: remote-controlled aircraft under 250 grams are cleared directly by customs if not equipped with a camera; otherwise they are restricted imports that require clearance from the General Authority of Civil Aviation (@ksagaca). The replies point to the integrated customs tariff for procedures and fees.
+  - gaca.gov.sa and uas.gaca.gov.sa did not respond from this environment, so the GACA clearance procedure itself was not read.
+- Changes in travel-booking.html:
+  - New #customs-sa-duty-drone: 5-row table, 6 steps, sources, and a remaining-unverified note.
+  - The 20 Dec unverified sentence now points to the new subsection.
+  - The note that declined to state a duty rate now points to the new subsection and still says not to assume one rate for every device.
+  - #customs-sa-steps: new step linking to the subsection.
+  - Contents: link to #customs-sa-duty-drone.
+  - Footer «آخر مراجعة» 24 → 25 Dec 2026.
+- sitemap.xml: lastmod for travel-booking.html 2026-12-24 → 2026-12-25. Host unchanged.
+- Title, meta description, canonical and branding unchanged.
+- Checks: html5lib errors 0 on travel-booking.html, same as before; no duplicate ids; JSON-LD parses; local anchors 0 broken; dir=rtl present; no dictators.io.
+- New page: none. Web search (Arab freelance news, 24 Dec 2026), Reddit results via web search (UAE e-invoicing, already covered), and X search (15 recent Arabic posts matching العمل الحر / فريلانسر / العمل عن بعد / مستقلين) did not show a strong uncovered topic.
+- Opportunity: added «Colossyan Affiliate Program». Official page https://www.colossyan.com/affiliate-program: recurring 25% on referred subscriptions, tiers up to 50%, commission for up to a year, 90-day cookie, monthly payouts, Wise preferred and PayPal under certain conditions. Signup linked from that page: https://app.impact.com/campaign-promo-signup/Colossyan.brand?execution=e5s1 (curl 403 challenge; form not read). Not previously listed. Not signed up; no link on the site.
+- Report: 10:00 is not a report hour (reports at 00:00, 06:00, 12:00 and 18:00 Asia/Riyadh). Nothing to send. No announcement due.
+- Remaining: whether the declaration-processing fee applies to passenger baggage; camera and lens duty rate; GACA drone-clearance procedure. Other earlier items unchanged.
+- Push: content commit 05882fb (travel-booking.html, sitemap.xml, opportunities.md) via the GitHub connector push_files on main, parent 67f1a33. Remote blobs matched local files: travel-booking.html 9a3ef95e, sitemap.xml 293db0f1, opportunities.md 818d3119.
