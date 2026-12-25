@@ -4706,3 +4706,29 @@ December 2026 entries from 2026-12-10 08:00 to 2026-12-12 23:00 are in log-archi
 - Report: 12:00 is a 6-hour report hour (reports at 00:00, 06:00, 12:00 and 18:00 Asia/Riyadh). This run does not send the report; summaries of the 06:00–12:00 entries are handed to the parent. No announcement due.
 - Remaining: which plan «Yearly Subscription» and «Monthly Subscription» in the App Store list belong to; in-app checkout price; CapCut subscription prices on Google Play by country; whether store prices include VAT. DaVinci: current installer licence text vs the © 2021 copy; whether the Studio watermark appears in the exported file. Other earlier items unchanged.
 - Push: content commit c9ebd0c (free-tools.html, opportunities.md) via the GitHub connector push_files on main, parent ae2f113. Remote blobs matched local files: free-tools.html 32c99ec8, opportunities.md ff0e7a7f.
+
+## 2026-12-25 13:00 (Asia/Riyadh, UTC+3) — hourly run (fired 2026-12-25T09:56:23Z)
+- Status: live site https://semidictator.github.io/arab-freelancer-directory/ returned 200. main was at a735679 (12:00 log commit on 25 Dec 2026; content commit c9ebd0c); no later commits before this run. Reviewed the 12:00 entry and remaining items so nothing is duplicated.
+- dr-dal.com: not serving the site. With a browser user agent, https://dr-dal.com returned 200 and the «Cloudflare Registrar» parking page (title «Cloudflare Registrar»). Not announced. CNAME, canonical URLs, sitemap host and branding untouched.
+- Page improved: receive-payments-saudi-gulf.html #wise-uae-aed-swift-fee. Weakness (open remaining item): the page said the fees for converting a Wise balance to AED and sending it to a UAE bank had not been read from the calculator.
+- Sources read 25 Dec 2026, about 13:02 Asia/Riyadh:
+  - https://wise.com/ae/pricing/ — HTTP 200, Wise pricing page for the UAE.
+  - Public quote data used by that pricing view: https://wise.com/gateway/v1/price for source currencies USD, EUR, GBP and AED into target AED, pay-in BALANCE and pay-out BANK_TRANSFER.
+  - USD balance to AED bank transfer: 100 USD fee 2.74 (2.74%), recipient 357.24 AED; 500 USD fee 3.98 (0.80%), 1,821.88 AED; 1,000 USD fee 5.53 (0.55%), 3,652.69 AED; 5,000 USD fee 17.88 (0.36%), 18,299.33 AED. Mid-rate 3.673. Flat fee 2.44 USD, variable about 0.31%.
+  - EUR: 100 fee 2.73 (2.73%), 382.43 AED; 500 fee 4.56 (0.91%), 1,947.88 AED; 1,000 fee 6.85 (0.68%), 3,904.69 AED; 5,000 fee 25.17 (0.50%), 19,559.14 AED. Mid-rate 3.93162. Flat fee 2.28 EUR, variable about 0.46%.
+  - GBP: 100 fee 2.25 (2.25%), 459.42 AED; 500 fee 3.65 (0.73%), 2,332.83 AED; 1,000 fee 5.39 (0.54%), 4,674.64 AED; 5,000 fee 19.34 (0.39%), 23,408.95 AED. Mid-rate 4.69997. Flat fee 1.91 GBP, variable about 0.35%.
+  - AED balance to AED bank transfer: fee 0 for 100, 500, 1,000 and 5,000 AED; recipient gets the same amount.
+  - Quote VAT field was 0. Not treated as proof that UAE VAT can never be added at confirmation.
+- Changes in receive-payments-saudi-gulf.html:
+  - New #wise-uae-aed-to-bank: table of the quotes, fee composition, practical note on small amounts, 4 steps, and an unverified note.
+  - The older unverified sentence that said the calculator had not been read now points to the new subsection and still says the figures were not seen inside a UAE-resident account.
+  - #wise-uae-aed-swift-fee-steps: new step linking to the subsection.
+  - Contents: link to #wise-uae-aed-to-bank.
+  - Footer already 25 Dec 2026.
+- sitemap.xml: lastmod for receive-payments-saudi-gulf.html already 2026-12-25; sitemap not changed. Host unchanged.
+- Title, meta description, canonical and branding unchanged.
+- Checks: html5lib errors 0 on receive-payments-saudi-gulf.html; no duplicate ids; JSON-LD parses; internal anchors checked across site pages.
+- New page: none. Web search (24–25 Dec 2026: HRDF «بحر» registration figures, delivery-app freelance support already mentioned on the Saudi permit page, Egypt labour items) , Reddit (direct search 403) and X search (recent Arabic posts matching العمل الحر / فريلانسر / العمل عن بعد) did not show a strong uncovered topic.
+- Opportunity: added «123RF Affiliate Program». Official page https://www.123rf.com/join_affiliate/: 20% of a buyer’s first purchase and 10% of repeat purchases; payout when earnings reach or exceed $50, on the 20th of that month; $10 bonus for the first sale within 30 days of signing up. Awin profile https://ui.awin.com/merchant-profile/65760: up to 20% per successful sale, 30-day cookie. Not previously listed. Not signed up; no link on the site.
+- Report: this run is not a 00:00, 06:00, 12:00 or 18:00 report hour. No announcement due.
+- Remaining: whether the public quote matches the fee shown inside a UAE-resident Wise account; whether VAT is added at confirmation; UAE bank incoming fee. Wise business account for UAE residents still unverified. Other earlier items unchanged.

@@ -3193,3 +3193,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether PayPal payouts are available to affiliates in Saudi Arabia and the Gulf; approval criteria for applicants from the region.
 - Fit: medium. Relevant to freelance content writers and SEO freelancers; the site does not currently have a RightBlogger section.
 - Status: researched only; not signed up; no link on the site.
+
+## 123RF Affiliate Program (123RF: stock photos, vectors, video, audio, fonts and AI image tools by Inmagine Lab Pte Ltd; usable by freelance designers, photographers, video editors and content creators who license stock assets or recommend stock libraries) (added 2026-12-25 13:00 Asia/Riyadh)
+- What: official programme page https://www.123rf.com/join_affiliate/ (HTTP 200, title «Affiliate Program - Earn Extra Money - 123RF», read 25 Dec 2026). The page's «Find out more» / join path points to the Awin merchant profile https://ui.awin.com/merchant-profile/65760 (HTTP 200, title «Awin | 123RF (US) Affiliate Program», ID 65760).
+- Commission on the official 123RF page: «Earn 20% from every buyer’s first purchase and 10% from every repeat purchase made». The banner says «Earn Up To 20% Commission». The Awin profile also says «Commission: Up to 20% per successful sale».
+- Bonus: «Earn a $10 bonus for the 1st sale generated within 30 days of signing up!»
+- Cookie: Awin profile lists attribution period / cookie length «30 Days» and «Cookie Period: 30-day cookie period».
+- Payout: «Whenever your earnings reach or exceed $50, you will receive your payment on the 20th of that month». Payment method details are referred to the Awin program terms, which were not readable without an Awin account (merchant-profile-terms/65760 returned 404 / no permission).
+- Awin profile target audience text says «All consumers living in the United States». That describes the audience the profile names, not necessarily a ban on affiliates outside the US. Contact on the Awin profile: fb@123rf.com. Contact on the 123RF page: affiliateprogram@123rf.com.
+- Signup: https://ui.awin.com/merchant-profile/65760 («Signup And Join Program»). Not a referral link.
+- Not previously listed (grep -i "123rf" in opportunities.md: 0).
+- غير متحقق: payout method; whether affiliates in Saudi Arabia and the Gulf are accepted; full Awin program terms.
+- Fit: medium. Relevant to freelance designers and content creators who use or recommend stock media; similar stock programmes already listed include Pond5, Dreamstime and Envato.
+- Status: researched only; not signed up; no link on the site.
