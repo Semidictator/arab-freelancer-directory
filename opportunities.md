@@ -3226,3 +3226,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie or attribution window; payout threshold, schedule and methods; whether commission is recurring; exact rate by plan; programme terms; whether affiliates in Saudi Arabia and the Gulf are accepted.
 - Fit: medium. Relevant to freelance video editors and marketers; the site covers free video editing in free-tools #video-editing, but does not mention Steve AI.
 - Status: researched only; not signed up; no link on the site.
+
+## PremiumBeat Affiliate Program (PremiumBeat, a Shutterstock company: royalty-free music library of exclusive tracks for videos, films, apps, games and television; usable by freelance video editors, motion designers and content creators who license music for client videos or recommend a music library) (added 2026-12-25 16:00 Asia/Riyadh)
+- What: official programme page https://www.premiumbeat.com/affiliates (read 25 Dec 2026 via the page text returned by the fetch tool, and via the Wayback copy of 13 Dec 2026: https://web.archive.org/web/20261213090053/https://www.premiumbeat.com/affiliates). Direct curl received HTTP 403 («Please enable JS and disable any ad blocker»). The page describes PremiumBeat as a Shutterstock company and a curated library of royalty-free music whose tracks are exclusive and copyright clear.
+- Commission: «Earn a generous 30% revenue share on the net sales amount when new customers make a purchase.»
+- Cookie: «Track results via cookie-based affiliate tracking software which allows affiliates to be credited within 30 days after the first click.»
+- Payout: «Receive regular and flexible automatic monthly payments via PayPal or e-transfer.»
+- Signup: the archived page links «Apply» to Impact signup https://app.impact.com/campaign-mediapartner-signup/Shutterstock-Photo-and-Footage-Sale-Campaign.brand?execution=e2s1 . The page text says «Apply now at Shutterstock or contact affiliate@shutterstock.com». The Impact URL returned a Cloudflare challenge (HTTP 403) to curl on 25 Dec 2026. Not a referral link.
+- Not previously listed (grep -i "premiumbeat" in opportunities.md: 0). The listed «Shutterstock Contributor Referral Program» is the contributor referral programme, not this customer-purchase affiliate programme.
+- غير متحقق: payout threshold; whether commission applies only to the first purchase or to later purchases by the new customer; programme terms beyond the page; whether affiliates in Saudi Arabia and the Gulf are accepted; whether the Impact campaign named for Shutterstock photo and footage also covers PremiumBeat sales in the same way.
+- Fit: medium. Relevant to freelance video editors who buy or recommend licensed music; the site covers video editing tools, but does not mention PremiumBeat.
+- Status: researched only; not signed up; no link on the site.
