@@ -3180,3 +3180,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: minimum payout, payout methods and whether CJ payouts reach partners in Saudi Arabia and the Gulf; whether annual plans are commissioned (the English page names single-payment licences and monthly plans only); country eligibility.
 - Fit: medium. Relevant to freelance illustrators and comic or animation artists; the site does not currently have a Clip Studio Paint section.
 - Status: researched only; not signed up; no link on the site.
+
+## RightBlogger Affiliate Program (RightBlogger, LLC: AI blog automation platform for bloggers, agencies and content teams — keyword research, article writing, SEO optimization, autoblogging and publishing to WordPress/Shopify; usable by freelance content writers, SEO freelancers and bloggers who recommend writing tools) (added 2026-12-25 12:00 Asia/Riyadh)
+- What: official programme page https://rightblogger.com/affiliates (HTTP 200, read 25 Dec 2026) and Affiliate Program Terms https://rightblogger.com/affiliate-terms (last updated 20 Dec 2026). The programme runs through Rewardful. Applying means agreeing to the terms; every application is reviewed.
+- Commission: monthly plans: «50% of the referred customer's first three successful monthly payments» (programme page examples: Solo $88.50, Pro $133.50, Agency $448.50 per referral). Annual plans: «50% of the first annual payment» (Solo $294, Pro $414, Agency $1,194 per referral).
+- Cookie: 60 days; a referral counts when a new customer clicks the link and starts a paid plan within 60 days; last affiliate link clicked wins. Existing customers are not eligible.
+- Lock and payout: commissions lock 60 days after the customer's payment, once the refund and chargeback window has passed (both the programme page and the terms say 60 days). Refunds, chargebacks, failed payments or fraudulent orders void the commission. PayPal only; minimum payout $5.00 in locked commissions; paid on or around the 1st of each month. The affiliate pays taxes and PayPal fees.
+- Disclosure: a clear commission disclosure is required on every page, email, video and social post with the link, placed before the link; undisclosed promotion makes referrals ineligible.
+- Restrictions: no self-referrals (including household, employer, own business, or clients billed for RightBlogger); no bidding on RightBlogger brand terms in search ads and no search ad sent straight to the affiliate link (social ads not targeting brand terms are allowed); no brand names in domains or handles; no cookie stuffing; no unsolicited email/SMS/DM; no cashback or paid signups; no coupon sites with unofficial offers.
+- Signup: https://rightblogger.com/affiliates/apply (linked from the programme page as «Apply to join», HTTP 200). Contact: contact@rightblogger.com.
+- Not previously listed (grep -i "rightblogger" in opportunities.md: 0).
+- غير متحقق: whether PayPal payouts are available to affiliates in Saudi Arabia and the Gulf; approval criteria for applicants from the region.
+- Fit: medium. Relevant to freelance content writers and SEO freelancers; the site does not currently have a RightBlogger section.
+- Status: researched only; not signed up; no link on the site.
