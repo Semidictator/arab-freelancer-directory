@@ -3114,3 +3114,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether General Referrer and Standard Affiliate rewards are cash or sample credit; payout availability for partners in Saudi Arabia and the Gulf; cookie window, which the page does not state.
 - Fit: medium-low for a directory audience unless the reader already sells products or memberships. Cash percentage commissions require Affiliate Plus ($1,000 profit or 50 referrals). Not signed up; no link on the site.
 - Status: researched only; not signed up; no link on the site.
+
+## Let's Enhance Affiliate Program (Let's Enhance by LetsEnhance, Inc.: AI image upscaler and enhancer — upscaling, denoising, sharpening, DPI increase, product and photo enhancement; usable by freelance designers, photographers, photo retouchers, online sellers and print designers who enlarge or clean up client images) (added 2026-12-25 06:00 Asia/Riyadh)
+- What: official page read 25 Dec 2026: https://letsenhance.io/affiliate-program (HTTP 200). Help-center FAQ updated 30 Nov 2026: https://help.letsenhance.io/en/article/affiliate-program-faq-1ihf6j3/
+- Commission: 20% recurring commission for every paying customer referred, «as long as they stay customers». Includes monthly and yearly subscriptions and one-time bundle purchases. No cap stated.
+- Cookie: 60 days. If someone signs up within 60 days of a referral, their sales are tracked and commissions paid.
+- Payout: monthly, around the 15th of each month for the previous month. Minimum withdrawal $20. Standard payment option PayPal; other options on request to the programme.
+- Rules: you do not have to be a Let's Enhance user to be an affiliate. Google Ads and paid search ads on any search engine, including Bing, are not allowed, even on generic phrases or via your own tutorial; paid promotion of a YouTube tutorial through Google Ads is also prohibited. Tutorials, reviews, newsletters, directories and organic social posts are allowed. Other paid advertising must follow the affiliate terms, including not targeting the LetsEnhance and Claid brand names or variations.
+- Signup: https://partners.letsenhance.io/signup (linked from the programme page; HTTP 200 on 25 Dec 2026). Partner login: https://partners.letsenhance.io/login. Contact: partners@letsenhance.io
+- Not previously listed (grep -i 'letsenhance\|lets enhance' in opportunities.md: 0 matches).
+- غير متحقق: payout availability for partners in Saudi Arabia and the Gulf beyond PayPal; commission on refunds; full affiliate terms text, which was not found as a separate page.
+- Fit: medium. Image upscaling is a common freelance task, but similar AI image programmes are already listed (PicWish, Pixelcut, Topaz Labs, cutout.pro).
+- Status: researched only; not signed up; no link on the site.
