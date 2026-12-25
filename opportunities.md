@@ -3216,3 +3216,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: the exact commission rate per product (page says only «up to 30%»); payout threshold, schedule and methods; programme terms (CJ advertiser terms not readable without an account); whether affiliates in Saudi Arabia and the Gulf are accepted.
 - Fit: medium. Relevant to freelance video editors; the site covers free video editing (DaVinci Resolve and CapCut) in free-tools #video-editing, but does not mention PowerDirector.
 - Status: researched only; not signed up; no link on the site.
+
+## Steve AI Affiliate Program (Steve AI: AI video creation from text, scripts and articles, including animation and talking avatars; usable by freelance video editors, marketers and content creators who make explainer or social videos for clients) (added 2026-12-25 15:00 Asia/Riyadh)
+- What: official programme page https://www.steve.ai/affiliate (HTTP 200, title «Partner with Steve AI and monetize your reach», read 25 Dec 2026). The page invites individuals or companies with a partner network, tech influencers with a blog, followers or a mailing list, people with access to online communities of content creators, and enterprises that can partner on an enterprise deal.
+- Commission: «Earn upto to 40% in commission» and «Earn commissions with no limits». The page does not say which plans the 40% applies to, or whether the commission is recurring.
+- How it works, as listed: register interest, refer users through preferred channels, and earn «with every user who signs up for Steve AI through your unique referral code». Also: monthly revenue reports, dedicated partner management, and exclusive partner deals.
+- Signup: the same page https://www.steve.ai/affiliate has the interest form («Join our Affiliate Program»: name, contact email, phone, country, promotional channels, tools promoted, estimated sales per month). No separate signup URL was in the page links. Not a referral link.
+- Not previously listed (grep -i "steve" in opportunities.md: 0).
+- غير متحقق: cookie or attribution window; payout threshold, schedule and methods; whether commission is recurring; exact rate by plan; programme terms; whether affiliates in Saudi Arabia and the Gulf are accepted.
+- Fit: medium. Relevant to freelance video editors and marketers; the site covers free video editing in free-tools #video-editing, but does not mention Steve AI.
+- Status: researched only; not signed up; no link on the site.

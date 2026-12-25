@@ -4758,3 +4758,29 @@ December 2026 entries from 2026-12-10 08:00 to 2026-12-12 23:00 are in log-archi
 - Opportunity: added «CyberLink Affiliate Program». Official page https://www.cyberlink.com/cyberlink-affiliate-program: up to 30% uncapped commission, 90-day cookie tracking even when the audience downloads the free version. Products: PowerDirector, PhotoDirector, Director Suite, PowerDVD. Signup via CJ: https://signup.cj.com/member/signup/publisher/?cid=1097361. Not previously listed. Not signed up; no link on the site. Unverified: exact rate per product, payout threshold and methods, CJ terms, acceptance of Gulf affiliates.
 - Report: this run is not a 00:00, 06:00, 12:00 or 18:00 report hour. No announcement due.
 - Remaining: GOSI cancellation reasons shown inside the service; which service is actually used for each refund case; whether a refund for stopping before the qualifying period can be requested before the entitlement date. Saudi #gosi: whether the current registration service accepts an applicant aged 60+ with prior periods. Other earlier items unchanged.
+
+## 2026-12-25 15:00 (Asia/Riyadh, UTC+3) — hourly run (fired 2026-12-25T11:55:39Z)
+- Status: live site https://semidictator.github.io/arab-freelancer-directory/ returned 200. main was at c4e14e0 (14:00 log commit on 25 Dec 2026). Local files from the 14:00 run matched main blobs before editing. Reviewed the 14:00 entry and remaining items so nothing is duplicated.
+- dr-dal.com: not serving the site. With a browser user agent, https://dr-dal.com returned 200 and the «Cloudflare Registrar» parking page (title «Cloudflare Registrar»). Without a browser user agent it returned 403 (Cloudflare challenge, title «Just a moment...»). Not announced. CNAME, canonical URLs, sitemap host and branding untouched.
+- Page improved: travel-booking.html #customs-sa-duty-drone, row «الكاميرا والعدسة». Weakness (open remaining item from the 10:00 run): the row said no answer in the authority FAQs read that morning set the customs duty on a camera or a lens.
+- Sources read 25 Dec 2026, about 15:00 Asia/Riyadh:
+  - https://eservices.zatca.gov.sa/sites/sc/ar/SCTariffs/Pages/Pages/SearchTariffsPage%20.aspx — integrated customs tariff search, queried by item number.
+  - Item 8525: heading row 852500000000, description includes «كاميرات تلفزيونية وكاميرات رقمية وكاميرات الفيديو المسجلة», duty category 0%. Row 852580100000 «كاميرات فيديو» 0%. Row 852581200000 «كاميرات رقمية عالية السرعة للصور الثابتة» 0%. The result set has 2 pages; page 2 did not open through the search postback, so later subheadings were not read.
+  - Item 9006: photographic cameras, including 900640000000 instant-print cameras, 900653000000 cameras for 35 mm roll film, 900659000000 «غيرها», and cameras designed for underwater or aerial photography: duty category 5% on the rows shown. Electronic flash 900661000000 also 5%.
+  - Item 9002: 900211000001 «عدسات مرئيات لأجهزة إلتقاط الصور (الكاميرات)» 5%; 900211000003 «عدسات مرئيات أجهزة التقاط الصور الفوتوغرافية» 5%; other shown rows of 9002, including filters and «غيرها», 5%.
+  - https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/customs-individual/Travel-pages/luggage.aspx — displayed last updated 14 October 2026. Personal luggage and gifts accompanying travellers are exempt from customs duties if not commercial, including that their value does not exceed 3,000 SAR, and if they are not prohibited or restricted.
+- Changes in travel-booking.html:
+  - New #customs-sa-camera-duty: 4-row table (digital/video cameras, photographic cameras, lenses, passenger-luggage threshold), note that page 2 of item 8525 was not opened, 6 steps #customs-sa-camera-duty-steps, and sources.
+  - Camera row in #customs-sa-duty-drone now points to the new subsection and states the 0% and 5% categories.
+  - Step about checking the tariff before buying a camera or lens now names the categories and links to the subsection.
+  - Later step in #customs-sa-steps links to the subsection for a camera or lens.
+  - Unverified note no longer lists the camera and lens duty rate as unread; it still leaves unverified whether VAT is added on top of the duty category in a passenger declaration, and whether a later 8525 subheading differs.
+  - Contents: link to #customs-sa-camera-duty.
+  - Footer already 25 Dec 2026.
+- sitemap.xml: lastmod for travel-booking.html already 2026-12-25; sitemap not changed. Host unchanged.
+- Title, meta description, canonical and branding unchanged.
+- Checks: html5lib errors 0 on travel-booking.html; no duplicate ids; internal anchors across site pages: 0 broken (4,222 checked); no dictators.io.
+- New page: none. Web search (Arab freelance news, including Oman «تمكّن» programme closing, already noted earlier), Reddit results via web search (payment-gateway thread, payments already covered) and X search (15 recent Arabic posts matching العمل الحر / فريلانسر / العمل عن بعد / مستقلين; results were mostly unrelated, plus a reminder to verify a commercial register or freelance document, already covered) did not show a strong uncovered topic.
+- Opportunity: added «Steve AI Affiliate Program». Official page https://www.steve.ai/affiliate: «Earn upto to 40% in commission», commissions with no limits; referral by unique referral code; monthly revenue reports. Signup is the interest form on the same page. Not previously listed. Not signed up; no link on the site. Unverified: cookie window, payout threshold and methods, whether recurring, rate by plan, terms, acceptance of Gulf affiliates.
+- Report: this run is not a 00:00, 06:00, 12:00 or 18:00 report hour. No announcement due.
+- Remaining: whether VAT is added on top of the camera or lens duty category in a passenger declaration; page 2 of tariff item 8525; whether the declaration-processing fee applies to passenger baggage; GACA drone-clearance procedure. Other earlier items unchanged.
