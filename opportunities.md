@@ -3337,3 +3337,17 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: which commission rate applies; cookie duration; whether applicants in Saudi Arabia and the Gulf are accepted; minimum payout.
 - Fit: medium. Relevant to freelance social media managers. Similar scheduling programmes already listed include Planoly, SocialPilot, SocialBee, Hootsuite, Metricool and Sendible. Later is a separate product.
 - Status: researched only; not signed up; no link on the site.
+
+## Wave.video Affiliate Program (Wave.video by Animatron Inc.: online video maker, editor, live streaming, templates, captions and video hosting; usable by freelance video editors, content creators and social-media freelancers who make client videos) (added 2026-12-26 01:00 Asia/Riyadh)
+- What: affiliate programme for promoting Wave.video. Official pages read 26 Dec 2026, about 01:00 Asia/Riyadh: https://wave.video/partner , the signup page https://animatron.tapfiliate.com/ , and the programme terms https://animatron.tapfiliate.com/programs/wave-affiliate-program/tos/ .
+- Commission: the partner page says «Earn 20% recurring commissions for promoting Wave.video». The signup page says «You get a 20% commission on all valid purchases of your referral during the first year», and lists a standard commission of 20%. It also says the commission percentage increases if the affiliate provides a steady stream of referrals, without stating the higher rate.
+- Conflict: «recurring» on the partner page versus «during the first year» on the signup page. Confirm the duration after acceptance.
+- Referral offer: the signup page says the referred audience gets a 10% discount on Wave.video.
+- Cookie: signup page says a 60-day period from the click on the referral link to the purchase.
+- Payout, programme terms: commissions are typically paid once a month. The referred account must remain active for a minimum of 37 days. One commission per referral: if a click leads to multiple accounts, commission is on the first order only. No commission on refunds or chargebacks. No self-referrals. Payout method and minimum payout are not stated on the pages read.
+- Rules: free to join; application reviewed and may be rejected. Disclose the affiliate relationship where endorsement rules require it. No spam. No rebates or kickbacks from the commission. No running ads containing the affiliate link. PPC bidding is not allowed without prior written permission. Coupon and deal sites are restricted. The terms are governed by Massachusetts law.
+- Signup: https://animatron.tapfiliate.com/ (linked from https://wave.video/partner). Nothing submitted.
+- Not previously listed (grep -i wave.video in opportunities.md: 0).
+- غير متحقق: whether commission is recurring beyond the first year; the increased commission rate; payout method and minimum; whether applicants in Saudi Arabia and the Gulf are accepted.
+- Fit: medium. Relevant to freelance video editors and content creators. Similar video-tool programmes already listed include VEED, Kapwing, InVideo and FlexClip. Wave.video is a separate product.
+- Status: researched only; not signed up; no link on the site.
