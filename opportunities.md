@@ -3274,3 +3274,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration; minimum payout beyond the per-referral $15; whether the current reward covers monthly subscriptions and the Mastering Plugin or only yearly Studio, given the wording conflict; acceptance of applicants in Saudi Arabia and the Gulf; whether a directory site without a music audience meets «substantial audience».
 - Fit: medium to low. Relevant to freelance musicians, producers and audio engineers; the site covers freelance tools and payments more than music distribution.
 - Status: researched only; not signed up; no link on the site.
+
+## Fontspring Affiliate Program (Fontspring: marketplace for professional fonts and font licenses from independent foundries, including desktop, web and app licenses; usable by freelance designers, brand designers, web designers and developers who license fonts for client work or recommend a font source) (added 2026-12-25 20:00 Asia/Riyadh)
+- What: official page https://www.fontspring.com/affiliates (read 25 Dec 2026, about 20:00 Asia/Riyadh, via the web fetch tool; direct curl returned a Cloudflare challenge, HTTP 403). The page title is «Become an Affiliate Partner».
+- Network: «Our affiliate program is hosted on CJ (formerly Commission Junction)».
+- Commission: «20% standard commission rate for new customer purchases» and «10% standard commission rate for returning customer purchases». FAQ: «Periodically, we may run affiliate incentives as well that can earn you even more.»
+- Cookie: «30-day cookie attribution window».
+- Other claims on the page: «$80+ average order value»; «Product feed available to easily promote fonts»; «Global audience».
+- Signup: start from the official page https://www.fontspring.com/affiliates. A Fontspring-specific CJ advertiser signup URL was not shown in the text we read. Not a referral link for this site.
+- Not previously listed (grep -i "fontspring" in opportunities.md and log.md: 0 before this entry).
+- غير متحقق: minimum payout and payout schedule; cookie or attribution rules beyond the 30-day window; whether applicants in Saudi Arabia and the Gulf are accepted; the rest of the FAQ, which was cut off after «What tools and resources do you provide to affiliates to promote fonts?». A support article titled «Commission and Sales» describes a 50% foundry seller commission, not the affiliate rate, so it was not used.
+- Fit: medium. Relevant to freelance designers who license fonts for clients. The directory covers design tools more than font licensing.
+- Status: researched only; not signed up; no link on the site.
