@@ -3512,3 +3512,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed (grep -i bonjoro in opportunities.md: 0 before this entry).
 - Fit: medium for freelancers who already use or recommend personal video messages to clients or an audience.
 - Status: researched only; not signed up; no link on the site.
+
+
+## SolidGigs Affiliate Program (SolidGigs: paid service that sends curated freelance job leads to the freelancer's inbox; usable by freelancers looking for client leads, and by people who recommend job-lead tools to freelancers) (added 2026-12-26 15:00 Asia/Riyadh)
+- What: affiliate programme for SolidGigs. Official programme page https://solidgigs.com/affiliates (HTTP 200, read 26 Dec 2026, about 15:00 Asia/Riyadh). The page says: «Earn up to 35% recurring revenue for the life of each customer you refer.» It also says the programme is built with FirstPromoter, payouts are via PayPal in USD, there are no earning caps, and «Start making money as quickly as 7 days.»
+- Signup page https://solidgigs.firstpromoter.com/ (HTTP 200 on GET; HEAD returned 403) says: «SolidGigs helps freelancers generate job leads on autopilot. Earn 20% by referring new freelancers.» This differs from the «up to 35%» wording on the programme page. Both figures are recorded; which rate applies to a new affiliate was not shown.
+- Cookie duration, minimum payout, and whether Gulf residents can join or receive PayPal payouts: not stated on the two pages read.
+- Signup: https://solidgigs.firstpromoter.com/ . Nothing submitted.
+- Not previously listed (grep -i SolidGigs in opportunities.md: 0 before this entry).
+- غير متحقق: the commission that applies to a new affiliate (20% on the signup page vs up to 35% on the programme page); cookie length; payout threshold; Gulf eligibility.
+- Fit: medium for freelancers who already look for client leads, or who write about finding freelance work.
+- Status: researched only; not signed up; no link on the site.
