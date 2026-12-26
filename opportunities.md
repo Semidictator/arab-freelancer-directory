@@ -3389,3 +3389,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration; minimum payout; whether applicants in Saudi Arabia and the Gulf are accepted; which of the two PartnerStack application links is the current one.
 - Fit: medium for freelance consultants and support or IT freelancers who recommend helpdesk tools; narrower for designers and writers.
 - Status: researched only; not signed up; no link on the site.
+
+## Fliki Affiliate Program (Fliki, Nine Thirty Five LLC: AI tool that turns text, scripts, ideas and long content into videos with AI voiceovers, avatars, translation and a video editor; usable by freelance video editors, content creators, e-learning and social-media freelancers who make client videos) (added 2026-12-26 05:00 Asia/Riyadh)
+- What: affiliate programme for promoting Fliki. Official pages read 26 Dec 2026, about 05:00 Asia/Riyadh: programme page https://fliki.ai/affiliate-program and affiliate terms https://fliki.ai/affiliate-program/terms (terms «Updated on Dec 4, 2026»; agreement with Nine Thirty Five LLC, DBA Fliki.ai).
+- Commission: 30% on eligible subscription payments made by each referred customer, for 12 months from the date of that customer's first payment (terms 6.1). No commission on payments after that period, even if the customer stays subscribed. Cancelling, resubscribing or changing plans does not restart the 12-month period. The programme page says the same: «30% commission for 12 months».
+- Cookie: referral cookie life 30 days (programme page and FAQ).
+- Payout: each commission becomes eligible 60 days after the corresponding customer payment, and eligible commissions are paid on the 1st of the following month (terms 6.2). Wise or PayPal, minimum balance $50 (terms 6.4). The FAQ says PayPal payouts need a request to support@fliki.ai, while Wise is the default monthly method.
+- Refunds: no commission on payments that are refunded, disputed or charged back; commission already paid may be deducted from future payouts (terms 6.3).
+- Signup: free to join, no paid account required. Signup link from the programme page: https://affiliates.fliki.ai/signup (HTTP 200, title «Fliki | Sign up»). Terms say applications are submitted on the Rewardful server and are auto-approved, but Fliki may re-evaluate or reject later. Nothing submitted.
+- Rules: no spam or unsolicited commercial email; no PPC bidding on Fliki brand keywords that sends traffic straight to Fliki; no coupon or discount sites and, per the programme page, no paid ads; do not use «Fliki» in a domain name; do not imitate the Fliki site; sites promoting sexual content, violence, discrimination, illegal activity or infringement are unsuitable.
+- Not previously listed as a programme (grep -i "fliki.ai/affiliate-program" in opportunities.md: 0). An earlier log note recorded Fliki /affiliates returning 404 and did not add it; the current programme is at /affiliate-program.
+- غير متحقق: whether applicants in Saudi Arabia and the Gulf are accepted; whether the auto-approval applies to every applicant; Wise payout availability for Gulf bank accounts.
+- Fit: medium for freelance video editors, content creators and course creators who recommend AI video tools; narrower for writers and developers.
+- Status: researched only; not signed up; no link on the site.
