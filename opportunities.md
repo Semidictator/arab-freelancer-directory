@@ -3502,3 +3502,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: how long the recurring monthly commission continues; whether applicants in Saudi Arabia and the Gulf are accepted; whether PayPal, Stripe or bank withdrawal is available to a Gulf resident.
 - Fit: medium for freelance social media managers who already recommend analytics or scheduling tools to clients or an audience.
 - Status: researched only; not signed up; no link on the site.
+
+## Bonjoro Affiliate Program (Bonjoro: personalized video messaging, screen recording and customer testimonials; usable by freelancers who send personal video follow-ups to leads or clients) (added 2026-12-26 14:00 Asia/Riyadh)
+- What: affiliate programme for Bonjoro. Official programme page https://www.bonjoro.com/partners (HTTP 200, read 26 Dec 2026, about 14:00 Asia/Riyadh). The page says: «Join the Bonjoro affiliate program and get 30% commission for 12 months» and «Get a 30% month-to-month payout for each referral for 12 months.»
+- Examples printed on the same page, not independently calculated: refer a friend to the Video Messaging Pro plan and earn $140; refer a business to the Growth plan with 2 extra users and earn $465; refer a large organisation to the Company plan and earn $1440.
+- How it starts, as the page describes it: apply to join; Bonjoro emails a link to the partner portal and the affiliate link; promotional videos are sent to help positioning.
+- Signup linked from the official programme page: https://bonjoro.plandalf.dev/partners/join (HTTP 200). The host is plandalf.dev, not bonjoro.com, but it is the join link on the official partners page. Nothing submitted.
+- Cookie duration, minimum payout, payout method, and whether Gulf residents are accepted: not stated on the programme page read.
+- Not previously listed (grep -i bonjoro in opportunities.md: 0 before this entry).
+- Fit: medium for freelancers who already use or recommend personal video messages to clients or an audience.
+- Status: researched only; not signed up; no link on the site.
