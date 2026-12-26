@@ -3415,3 +3415,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether applicants in Saudi Arabia and the Gulf are accepted; whether PayPal payouts are available to Gulf affiliates; separate affiliate terms if they exist outside the programme page.
 - Fit: medium for freelance audio engineers, podcast editors, video editors and music producers; low for writers and developers.
 - Status: researched only; not signed up; no link on the site.
+
+## Yellow Images Affiliate Program (Yellow Images Inc.: creative marketplace for PSD mockups, PNG images, fonts and design assets; usable by freelance designers, packaging designers and design educators who recommend mockups and design assets) (added 2026-12-26 07:00 Asia/Riyadh)
+- What: affiliate programme for promoting Yellow Images. Official pages read 26 Dec 2026, about 07:00 Asia/Riyadh: programme page https://yellowimages.com/become-an-affiliate , help article https://help.yellowimages.com/hc/en-us/articles/360003078798-How-can-I-become-an-Affiliate (updated 10 May 2021), and withdrawal article https://help.yellowimages.com/hc/en-us/articles/360003422478-How-can-I-withdraw-my-earnings (updated 23 December 2026).
+- Commission: programme page heading «20% commission / 365 days a year on every paid Yellow Images item you refer». FAQ: «You will receive 20% on every purchase users make during the year since their first purchase.» No earnings cap stated.
+- Cookie: FAQ «Cookies are kept for 14 days.» An unregistered user who clicks the link has 14 days to register to become the referral. If that person clicks another referral link within the period, they remain the first referrer unless cookies were deleted before registration.
+- Payout: payout cycle is the 15th of each month. A request is paid on the 15th of the month following the month of the request. Programme FAQ says withdrawal via Payoneer or PayPal, minimum $20. The withdrawal help article updated 23 December 2026 says payouts via Payoneer and Volet (AdvCash), minimum $20 and maximum $3000 for Payoneer, and Payoneer deducts $3 per payout. Conflict recorded: PayPal is named on the programme page and not in the 23 December 2026 withdrawal article.
+- Signup: https://yellowimages.com/become-an-affiliate . Help article says press «Join now» on the Affiliate Program page. ID verification is required before withdrawal. Nothing submitted.
+- Not previously listed (grep -i "yellow images" and "yellowimages" in opportunities.md: 0).
+- غير متحقق: whether applicants in Saudi Arabia and the Gulf are accepted; whether PayPal is still a payout method after the 23 December 2026 withdrawal article; cookie duration if a later terms page differs from the FAQ.
+- Fit: medium for freelance designers, packaging designers and design educators; low for writers and developers.
+- Status: researched only; not signed up; no link on the site.
