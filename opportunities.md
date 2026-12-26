@@ -3442,3 +3442,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether the July 2026 FAQ details (first payment only, PayPal/Payoneer/paper check, milestone amounts) are unchanged on the live page, because the live FAQ tabs were not expanded in the fetched text; whether applicants in Saudi Arabia and the Gulf are accepted; whether the 1,000-follower requirement applies to a directory website.
 - Fit: medium for freelance video editors, filmmakers and podcasters; low for writers and developers. The follower requirement makes it less suitable for a small new site.
 - Status: researched only; not signed up; no link on the site.
+
+## Audiosocket Affiliate Program (Audiosocket: royalty-free music and sound effects library, stated on the programme page as 100,000+ songs and 150,000+ sound effects; usable by freelance video editors, filmmakers, podcasters and content creators who license music for client videos) (added 2026-12-26 09:00 Asia/Riyadh)
+- What: affiliate and partner programme for promoting Audiosocket royalty-free music and sound effects. Official programme page https://www.audiosocket.com/affiliate . Read 26 Dec 2026, about 09:00 Asia/Riyadh (HTTP 200).
+- Commission stated on the live page: «Earn recurring commissions for up to 1 year on every subscriber you refer». Standard Tier: 35% recurring commission. VIP Tier: 50% recurring commission (approval required for high-traffic partners).
+- The page says partners get tailored promo codes, marketing materials and support, and describes «clear tracking, timely payouts». It addresses both influencers and publishers (blogs, websites).
+- Signup: «Join Now» links to https://audiosocket.firstpromoter.com/ (HTTP 200 on 26 Dec 2026, title «Audiosocket», heading «Apply to Join the Audiosocket Partnership Program»). The application page states a catalog of over 85,000 songs and 25,000 sound effects, which differs from the 100,000+ songs and 150,000+ sound effects on the programme page. Nothing submitted.
+- Not previously listed (grep -i "audiosocket" in opportunities.md before this entry: 0).
+- غير متحقق: cookie duration; payout schedule, minimum payout and payout method; whether applicants in Saudi Arabia and the Gulf are accepted; which catalogue size is current.
+- Fit: medium for freelance video editors, filmmakers and podcasters; low for writers and developers.
+- Status: researched only; not signed up; no link on the site.
