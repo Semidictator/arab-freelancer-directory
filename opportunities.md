@@ -3476,3 +3476,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: payout threshold amount, payout methods, whether commission recurs on renewals, and the affiliate guidelines, which are sent only after acceptance.
 - Fit: medium for freelance video editors and creators who already recommend online editing tools to an audience.
 - Status: researched only; not signed up; no link on the site.
+
+## Brand24 Partner Program (Brand24 Global Inc.: media monitoring and social listening for mentions of a brand, product or keyword across social media, news, blogs, forums and reviews; usable by freelance social media managers, PR freelancers, marketers and content creators who monitor client brands or recommend a monitoring tool) (added 2026-12-26 12:00 Asia/Riyadh)
+- What: partner programme for Brand24. Official programme page https://brand24.com/partner-program/ (HTTP 200, read 26 Dec 2026, about 12:00 Asia/Riyadh). Agreement: https://brand24.com/app/uploads/Brand24_Partner_Program_Agreement.pdf (HTTP 200, 8 pages), titled «Brand24 Partner Program Agreement (in cooperation with the marketplace platform PartnerStack)».
+- Commission: the page says «up to 30% recurring commission». The agreement: monthly subscription plans earn a recurring commission on each subscription payment for up to 12 months from the referral's first paid subscription purchase, while the paid account stays active. Annual plans earn a one-time commission on the initial annual payment only; renewals of an annual subscription do not generate commission. No commission on add-ons, upgrades, extensions or additional purchases.
+- Tiers in the agreement: Bronze, 0–4 referrals, 20%; Silver, 5–7 referrals, 25%; Gold, 8 or more referrals, 30%.
+- Tracking: cookies expire 90 days after the referral's last click on the referral link. Attribution is through cookies and/or PartnerStack.
+- Payout: calculated and paid monthly, by PayPal, Stripe, bank transfer, or another method provided by PartnerStack. If commission for a calendar month does not exceed 25 USD, Brand24 may carry it forward until the accumulated amount exceeds 25 USD. Self-purchases do not earn commission. Partner must be at least 18.
+- Restrictions: no bidding on Brand24 brand keywords or on generic monitoring keywords listed in the agreement; no unauthorized coupon or cashback promotion.
+- Signup: the programme page links PartnerStack applications, including https://dash.partnerstack.com/application?company=brand24&group=affiliategrouptier1 . From this environment that application URL returned 403 with a Cloudflare challenge page, so the form itself was not read. Nothing submitted.
+- Not previously listed (grep -i brand24 in opportunities.md and log.md before this entry: 0).
+- غير متحقق: whether applicants in Saudi Arabia and the Gulf are accepted; whether PayPal or bank payout is available to a Gulf resident; the non-monetary tier benefits beyond the directory listing.
+- Fit: medium for freelance social media managers and marketers who already follow brand mentions for clients or an audience.
+- Status: researched only; not signed up; no link on the site.
