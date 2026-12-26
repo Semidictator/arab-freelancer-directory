@@ -3573,3 +3573,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration (not stated on the programme page or the terms read; third-party directories mention 60 days, not confirmed officially); minimum payout amount (not stated); whether a Gulf-resident affiliate can receive PayPal or Stripe payouts.
 - Fit: medium for freelance SEO and digital-marketing specialists who compare competitors' traffic for clients. Less relevant to freelancers outside marketing.
 - Status: researched only; not signed up; no link on the site.
+
+## Ecamm Affiliate Program (Ecamm Network: Ecamm Live, Mac app for live streaming, recording, interviews and presentations; usable by freelance video producers, trainers, podcasters and social-media freelancers who stream or record client sessions, and by people who recommend a Mac streaming tool) (added 2026-12-26 21:00 Asia/Riyadh)
+- What: affiliate programme of Ecamm, run on FirstPromoter. Official signup page https://affiliates.ecamm.com/ (HTTP 200, read 26 Dec 2026, about 21:08 Asia/Riyadh): «Become an Ecamm Affiliate»; «you’ll earn a 30% commission on every successful subscription you refer»; approval within 7 days; «you must have an active Ecamm subscription to be an affiliate».
+- Terms in the official help centre https://support.ecamm.com/en/articles/3217764-ecamm-live-affiliate-program (read 26 Dec 2026; article date shown «March 31, 2026»): «We use FirstPromoter for our Ecamm affiliate program. We pay 30% commission on new Ecamm subscriptions.» «Monthly subscriptions will provide recurring commission for up to 12 months. Annual subscriptions will provide a 1-time commission.» «Self-referrals or accounts created by the affiliate are not eligible for commissions.» Approval within 7 days. «we do not accept accounts for generic coupon and deal websites.»
+- Signup: https://affiliates.ecamm.com/ (FirstPromoter). Nothing submitted.
+- Not previously listed: case-insensitive search for «ecamm» in opportunities.md returned 0 before this entry.
+- غير متحقق: cookie duration; payout method and minimum payout; whether an affiliate without an active paid subscription is rejected in practice; whether a Gulf-resident affiliate can receive payouts.
+- Fit: medium for freelance video producers and trainers who stream or record on a Mac. Requires a Mac, and the signup page requires an active Ecamm subscription, so it is not a no-cost programme for someone who does not already use the app.
+- Status: researched only; not signed up; no link on the site.
