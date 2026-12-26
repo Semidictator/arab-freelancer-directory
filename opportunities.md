@@ -3426,3 +3426,19 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether applicants in Saudi Arabia and the Gulf are accepted; whether PayPal is still a payout method after the 23 December 2026 withdrawal article; cookie duration if a later terms page differs from the FAQ.
 - Fit: medium for freelance designers, packaging designers and design educators; low for writers and developers.
 - Status: researched only; not signed up; no link on the site.
+
+## Viralnoise Affiliate Program (Viralnoise: royalty-free music and sound effects library, 70,000+ tracks, by subscription; usable by freelance video editors, filmmakers, podcasters and content creators who license music for client videos) (added 2026-12-26 08:00 Asia/Riyadh)
+- What: affiliate programme for promoting Viralnoise royalty-free music and sound effects. Official programme page https://www.viralnoise.com/licensing/affiliate-program . Read 26 Dec 2026, about 08:00 Asia/Riyadh, through the fetch tool (direct curl returned a Vercel security checkpoint, 429). Headline terms on the live page: approval within 2–3 business days, a free Viralnoise subscription and a unique promo code, 15% commission on every paid subscription brought in via the promo code, bonus incentives at referral milestones, monthly payouts once the $50 minimum is reached. Requirements on the live page: 1,000+ engaged followers on the primary platform, regular content creation (at least 2 posts per week), a professional online presence.
+- Detailed FAQ terms read from the archived copy of the same official page (Wayback snapshot 15 July 2026, http://web.archive.org/web/20260715045136/https://www.viralnoise.com/licensing/affiliate-program ; FAQ answers extracted from the page data):
+  - Commission: 15% on every paid subscription referred using the promo code; no minimum number of referrals to start earning.
+  - Not recurring: «You earn commissions on initial subscription purchases only—the first month of a monthly plan or the first year of a yearly plan.» The page meta description still says «earn recurring revenue», which conflicts with this FAQ answer; the FAQ answer is recorded as the specific term.
+  - Milestone bonuses: 25 paid referrals/month $50; 50 paid referrals/month $100; 100 paid referrals/month $250.
+  - No earnings cap stated, though Viralnoise reserves the right to introduce limits.
+  - Tracking is by promo code, not a cookie: «Every time someone signs up for a paid subscription using your promo code, the system tracks it».
+  - Payment: monthly, within 15 days of month-end; minimum payout $50.00 USD; PayPal, Payoneer, or paper check.
+  - Rules: no paid ads on branded keywords or trademark bidding without approval, no spam, no misleading claims, no self-referrals; chargebacks disqualify the commission; affiliate disclosure required; terms may change with 30-day notice.
+- Signup: «Apply Now» on the programme page links to the Google form https://docs.google.com/forms/d/e/1FAIpQLSd0Ao9wqb44bJVOSkR4UJUqj10PiMxr8kp_waP5oWW0qmw6uA/viewform (HTTP 200 on 26 Dec 2026, title «Viralnoise Affiliate Application»). Nothing submitted.
+- Not previously listed (grep -i "viralnoise" in opportunities.md before this entry: 0).
+- غير متحقق: whether the July 2026 FAQ details (first payment only, PayPal/Payoneer/paper check, milestone amounts) are unchanged on the live page, because the live FAQ tabs were not expanded in the fetched text; whether applicants in Saudi Arabia and the Gulf are accepted; whether the 1,000-follower requirement applies to a directory website.
+- Fit: medium for freelance video editors, filmmakers and podcasters; low for writers and developers. The follower requirement makes it less suitable for a small new site.
+- Status: researched only; not signed up; no link on the site.
