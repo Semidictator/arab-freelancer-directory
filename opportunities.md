@@ -3463,3 +3463,16 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: the cash value of referrer credits; payout schedule and minimum payout for ambassadors (a $90 minimum appears only on third-party pages, not on the official page read today); cookie duration; whether applicants in Saudi Arabia and the Gulf are accepted; ambassador terms and conditions, which were not opened.
 - Fit: low to medium for freelance video editors and podcasters who already pay for an Epidemic Sound subscription; low for someone who does not subscribe, because cash payouts start only at the ambassador level.
 - Status: researched only; not signed up; no link on the site.
+
+## Flixier Affiliate Program (Flixier: cloud-based online video editor with AI tools such as captions, voiceovers, translation and audio enhancement; usable by freelance video editors, content creators and online educators) (added 2026-12-26 11:00 Asia/Riyadh)
+- What: affiliate programme for Flixier, an online video editor. Official programme page https://flixier.com/affiliate-program (HTTP 200, read 26 Dec 2026, about 11:00 Asia/Riyadh). The older address https://flixier.com/affiliates redirects to it.
+- Commission: «50% commission on monthly plans and 25% on annual plans». The page does not say whether the commission repeats on renewals.
+- Tracking: «120-day cookie tracking»; FAQ: «Every click is tracked through your unique link and then credited for up to 120 days.»
+- Acceptance: «We handpick our affiliates to keep quality high». After acceptance, the affiliate receives a referral link and a dashboard on FirstPromoter. The FAQ says a big audience is not required: «some of your top performers have fewer than 5k followers.»
+- Countries: «Can I become a Flixier Affiliate in any country? Yes!»
+- Payout: «Payments are made on a monthly basis. As soon as you hit the payout threshold, your earnings head straight to the payment method linked to your account.»
+- Signup: https://flixier.firstpromoter.com (HTTP 200, title «Flixier»). Nothing submitted.
+- Not previously listed (grep -i flixier in opportunities.md and log.md before this entry: 0).
+- غير متحقق: payout threshold amount, payout methods, whether commission recurs on renewals, and the affiliate guidelines, which are sent only after acceptance.
+- Fit: medium for freelance video editors and creators who already recommend online editing tools to an audience.
+- Status: researched only; not signed up; no link on the site.
