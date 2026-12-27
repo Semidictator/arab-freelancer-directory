@@ -3711,3 +3711,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration; payout schedule, minimum payout and payout methods available to partners in Saudi Arabia or the Gulf; the exact definition of «eligible self-serve new business».
 - Fit: medium for freelance web developers who already recommend a host to clients. 20% for up to 12 months is a real published rate, but certification for the longer 24-month rate requires being an active customer and demonstrated production delivery.
 - Status: researched only; not signed up; no link on the site.
+
+## Redbubble Affiliate Partner Program (Redbubble, Inc.: global marketplace for products printed with designs by independent artists, including apparel, prints, stickers and home goods; usable by freelance illustrators, designers and content publishers who recommend artist products) (added 2026-12-27 10:00 Asia/Riyadh)
+- What: official programme page https://www.redbubble.com/p/398-affiliate-program (read 27 December 2026, about 10:05 Asia/Riyadh, through the web fetch; direct curl returned a Cloudflare challenge). The page invites publishers to link to Redbubble and says the affiliate gets a cut of purchases made through those links. It describes the marketplace as products designed by independent artists.
+- Commission: the official page says «Earn up to 2% commission with a 30-day attribution window, plus bonus incentive opportunities.» Third-party directories quote higher rates, including 10%; those figures are not used because the official page says up to 2%.
+- Eligibility: application is reviewed by Redbubble. The FAQ says approval is one-stop: if accepted, the affiliate is in, without multiple approvals from other companies.
+- Terms: tracking is through Impact. The public programme page does not publish a separate terms document, payout schedule, minimum payout, or payment method. Contact given on the page: affiliates@redbubble.com.
+- Signup: https://app.impact.com/campaign-promo-signup/Redbubble-Affiliate-Partner-Program.brand (Impact signup page titled «Redbubble, Inc. - Redbubble Affiliate Partner Program», found from the official programme listing). Not submitted.
+- Not previously listed: case-insensitive search for «redbubble» in opportunities.md found no match.
+- غير متحقق: payout timing, minimum payout, payout methods for Saudi Arabia or the Gulf, and the written programme terms beyond the public page.
+- Fit: low to medium. Relevant to freelance designers and illustrators, but the official commission is only up to 2%, so it is weaker than print-on-demand programmes already listed, such as Gelato at up to 12%.
+- Status: researched only; not signed up; no link on the site.
