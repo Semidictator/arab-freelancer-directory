@@ -3855,3 +3855,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration, payout timing, minimum payout, payout method, and whether residents of Saudi Arabia or the Gulf can be approved and paid.
 - Fit: medium for a freelancer who writes about notes, documents or productivity tools. The published rate is clear, but payout and cookie terms are not published on the programme page.
 - Status: researched only; not signed up; no link on the site.
+
+## Listnr Affiliate Programme (Listnr AI: text-to-speech, AI voices, voice cloning, dubbing and podcast audio; usable by freelance voice-over artists, video editors, podcasters and content creators who recommend an AI voice tool) (added 2026-12-28 00:00 Asia/Riyadh)
+- What: official affiliate page https://listnr.ai/affiliate, read 28 December 2026 about 00:15 Asia/Riyadh. It says «earn 30–40% commission on every referral» and «Join Now — it's free». Tiers on the same page: 30% starter on every referred subscription; 35% once the affiliate refers 30 active customers; 40% once the affiliate refers 50 active customers. The page says commissions recur across the 12-month commission period modelled in its calculator, and the FAQ repeats that commissions keep accruing across that 12-month period.
+- Signup: https://listnr.tolt.io/ , linked from the official affiliate page as the Tolt affiliate portal. The portal returned HTTP 200 and the title «Listnr». It is a JavaScript app, so form fields were not read. Not signed up.
+- Terms: the official affiliate page states the 30%, 35% and 40% tiers, the 12-month commission period, and that joining is free. It says payouts and referral tracking are handled through Tolt. It does not state a cookie duration, a payout schedule, a minimum payout, or a payout method. No separate public affiliate terms page was linked from it.
+- Not previously listed: no «Listnr» mention in opportunities.md.
+- غير متحقق: cookie duration, payout timing, minimum payout, payout method, and whether residents of Saudi Arabia or the Gulf can be approved and paid.
+- Fit: medium for a freelancer who reviews or uses AI voice tools for client videos, podcasts or narration. The published tiers are clear, but cookie and payout terms are not on the programme page.
+- Status: researched only; not signed up; no link on the site.
