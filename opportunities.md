@@ -3773,3 +3773,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: the exact returning-customer rate inside a given contract; payout method after Impact for a resident of Saudi Arabia or the Gulf; whether the «VIP Affiliate Program» line, which the page limits to Q1 2026, is still offered.
 - Fit: medium for a directory or freelancer who recommends software deals. The new-customer commission is capped at $50, and the cookie is only 7 days.
 - Status: researched only; not signed up; no link on the site.
+
+## DistroKid Referral Program (DistroKid: music distribution to Spotify, Apple Music, TikTok and other services; usable by freelance musicians, music producers and audio creators who already have a DistroKid account, and distinct from DistroKid's affiliate and influencer programs) (added 2026-12-27 16:00 Asia/Riyadh)
+- What: official help article «Referring Your Friends To DistroKid» https://support.distrokid.com/hc/en-us/articles/360013647613-Referring-Your-Friends-To-DistroKid, read 27 December 2026. It says DistroKid has a referrals program and pays $10 every time a referred person signs up through the referral link. There are two referral links: DistroKid, and DistroVid/Mixea.
+- Referred person: new signups using the DistroKid or DistroVid/Mixea link receive 7% off their first year.
+- Timing: referral earnings may not appear on the DistroKid account until 3 months after the person using the referral link signs up for a paid DistroKid account.
+- Signup / access: the article says to sign in, open the profile picture, and choose «Refer friends, get $10», or go directly to https://distrokid.com/referrals. The links are copied from the referrals dashboard. This requires a DistroKid account. Not signed in; no referral link created.
+- Separate programs: the official partner page https://distrokid.com/product/partners/ describes affiliate and influencer programs and says affiliates earn a commission for every qualifying purchase, but it does not print the commission rate. The help article https://support.distrokid.com/hc/en-us/articles/50266142300307-How-to-Become-an-Affiliate-or-Influencer-with-DistroKid likewise says to see the application for details. That affiliate program was checked earlier and not added because the rate was not published. This entry is the member referral program, which does state $10.
+- Not previously listed as an entry: no «DistroKid Referral Program» heading in opportunities.md.
+- غير متحقق: payout method and minimum for the $10 referral earnings; whether residents of Saudi Arabia or the Gulf can receive them; cookie duration, which the referral article does not state.
+- Fit: medium for a freelancer who already distributes music through DistroKid. It is not open to someone without an account, and $10 is a flat referral fee, not a recurring commission.
+- Status: researched only; not signed up; no link on the site.
