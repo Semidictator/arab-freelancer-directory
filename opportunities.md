@@ -3814,3 +3814,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration, payout schedule, minimum payout, the commission below the «up to» amounts, and whether residents of Saudi Arabia or the Gulf can join and receive payouts. The partner page does not state those.
 - Fit: medium for a freelancer who teaches languages or has an audience of language learners. The commission is a fixed euro amount per subscription sale, not a recurring share stated on the page.
 - Status: researched only; not signed up; no link on the site.
+
+## Busuu Affiliate Program (Busuu Ltd: language-learning app and online courses; usable by freelance language teachers, translators and education content creators who refer learners) (added 2026-12-27 20:00 Asia/Riyadh)
+- What: official partner page https://www.busuu.com/en/partners (HTTP 200), read 27 December 2026. It says: «Interested in becoming a Busuu affiliate partner? Join our affiliate program.» The page is mainly about brand partnerships and corporate language training; the affiliate sentence is the only affiliate statement on it.
+- Signup: the affiliate link on that page goes to CJ publisher signup https://signup.cj.com/member/signup/publisher/?cid=5386858 (redirects to https://public.cj.com/signup/publisher?advertiserId=5386858, HTTP 200).
+- Terms: Busuu affiliate terms https://www.busuu.com/en/terms/affiliates (HTTP 200). Participation is subject to written acceptance by Busuu, which may reevaluate participation at any time. Payment is «NET 30 EOM» and «All accounts will be paid in EUROS (€ EU)». The terms describe prohibited practices (cookie stuffing, parasitic marketing, misleading coupon claims) and fraud monitoring.
+- Commission: not stated on the partner page or in the affiliate terms. Third-party directories report about 10% per sale via CJ and a 30-day cookie; not confirmed from Busuu (غير متحقق).
+- Not previously listed: no «Busuu» entry in opportunities.md, and no mention in log.md.
+- غير متحقق: commission rate, cookie duration, minimum payout, and whether residents of Saudi Arabia or the Gulf can join CJ and receive euro payouts.
+- Also checked and not added: Vexels Affiliate Program (official page https://www.vexels.com/affiliate-program/ says up to 30% on new subscriptions, but its signup page https://vexels.tapfiliate.com/signup/ returned HTTP 403 with «Registration not available»); Lingoda Ambassador Program (official page https://www.lingoda.com/en/affiliate-program/ shows «Closed — Applications are currently closed»); WorldFirst referral (official page says the referral program runs from 31 July 2026 to 31 December 2026, ending in days).
+- Fit: medium for a freelancer who teaches languages or has an audience of language learners. Lower confidence than Babbel or Cambly because the commission is not published on Busuu's own pages.
+- Status: researched only; not signed up; no link on the site.
