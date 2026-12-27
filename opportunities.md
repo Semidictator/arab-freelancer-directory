@@ -3733,3 +3733,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: the payment threshold amount, payout schedule, and payout methods available to someone in Saudi Arabia or the Gulf.
 - Fit: medium for freelance designers and illustrators who already sell or recommend printed products. The 15% cross-promotion rate is higher than Redbubble's official «up to 2%», but self-promotion earnings depend on being the creator of the product.
 - Status: researched only; not signed up; no link on the site.
+
+## Bonfire Invite a Friend program (Bonfire: custom merchandise campaign platform for selling designed apparel and products in campaigns; usable by freelance designers and illustrators who run or recommend merch campaigns) (added 2026-12-27 12:00 Asia/Riyadh)
+- What: official help article «Invite a Friend program» https://help.bonfire.com/en/articles/1614171-invite-a-friend-program, written by Bonfire Team, dated 26 November 2024, read 27 December 2026 about 12:10 Asia/Riyadh. After launching a campaign, a seller can invite others to join Bonfire. For each new account, the inviter can earn up to $100.
+- Commission: for every product the invited person sells in a campaign, the invited seller gets an extra $1 and the inviter gets $1, up to $100 on that campaign. There are currently no invite benefits for custom orders.
+- Payout: available rewards automatically link to the inviter's PayPal account, with requested payouts. The article does not state a minimum payout, a cookie duration, or eligibility by country.
+- Signup: the help article says to get the invite link from the Bonfire account; no separate public application URL is stated. Not submitted.
+- Not previously listed: case-insensitive search for «bonfire» in opportunities.md found no match before this entry.
+- غير متحقق: whether the program is open to residents of Saudi Arabia or the Gulf, the payout minimum, and whether later terms changed after 26 November 2024.
+- Fit: low to medium. It rewards inviting new sellers, not referring buyers, and the cap is $100 per invited campaign. Useful only for designers who already use or recommend campaign merch platforms.
+- Status: researched only; not signed up; no link on the site.
