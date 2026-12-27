@@ -3762,3 +3762,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: how the «up to 50%» headline relates to the «additional 41%» of the net price; payout minimum and schedule; whether PayPal payouts are available to residents of Saudi Arabia or the Gulf; whether a later terms page changes the 2025 article.
 - Fit: medium for freelance illustrators who already sell, or plan to sell, their own designs on Displate. It is an artist share program, not a general publisher program for a directory that does not sell the artwork.
 - Status: researched only; not signed up; no link on the site.
+
+## AppSumo Affiliate Program (AppSumo: marketplace for discounted software deals and lifetime deals used by freelancers and small businesses; usable by freelancers who recommend software deals, and by publishers writing about tools for independent workers) (added 2026-12-27 15:00 Asia/Riyadh)
+- What: official affiliate page https://appsumo.com/p/affiliates, read 27 December 2026. It invites applicants to promote any product on AppSumo with a unique affiliate link and creatives, and says the program is housed on Impact Radius.
+- Commission: the same page says a new AppSumo customer earns the affiliate «100% of sale up to $50 in commission», and «Returning customer commissions vary between 0-15% based on contract terms.» It lists a 7-day cookie.
+- Payout: the FAQ on that page says commissions are calculated 60 days after the end of the month in which a purchase was made, and payments are made via Impact on the 10th of the following month. Returned purchases are not paid. The page says affiliates from anywhere in the world are accepted. It says applicants usually hear back within two business days.
+- Terms: Affiliate Publisher Services Agreement https://appsumo.com/affiliate-terms-of-service/, marked last modified 9 March 2022, names Sumo Group, Inc. It prohibits buying deals to resell, unauthorized coupon codes, coupon or cashback sites, contacting marketplace partners, brand bid matching, implying the ad comes from AppSumo, and targeting current or past AppSumo customers. The help article https://help.appsumo.com/article/50-appsumo-affiliate-program is marked last updated 17 January 2025 and does not restate the commission.
+- Signup: apply from https://appsumo.com/p/affiliates. Not submitted.
+- Not previously listed: case-insensitive search for «appsumo» in opportunities.md and log.md found no match.
+- غير متحقق: the exact returning-customer rate inside a given contract; payout method after Impact for a resident of Saudi Arabia or the Gulf; whether the «VIP Affiliate Program» line, which the page limits to Q1 2026, is still offered.
+- Fit: medium for a directory or freelancer who recommends software deals. The new-customer commission is capped at $50, and the cookie is only 7 days.
+- Status: researched only; not signed up; no link on the site.
