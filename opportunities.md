@@ -3805,3 +3805,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: commission tiers above $30; cookie or attribution window; minimum payout; whether residents of Saudi Arabia or the Gulf can join and receive payouts; whether the Ambassador code and the personalized referral link are the same mechanism.
 - Fit: medium for a freelancer who teaches English or has an audience of English learners. The $30 payment depends on the referred learner both subscribing and spending at least $50.
 - Status: researched only; not signed up; no link on the site.
+
+## Babbel Partner Program (Babbel GmbH: language-learning app and Babbel Live subscriptions; usable by freelance language teachers, translators and education content creators who refer learners) (added 2026-12-27 19:00 Asia/Riyadh)
+- What: official partner page https://uk.babbel.com/babbel-partner-program (HTTP 200), read 27 December 2026. It invites affiliate publishers to promote Babbel and earn a commission for every subscription sold. Participation is free of charge and can be cancelled at any time. Partners can also advertise Babbel sitewide discount promotions.
+- Commission: «you will earn up to 75€ commission for every sale of a Babbel App subscription.» Special rate for Babbel Live: «earn 80€ for each Babbel Live subscription sold.» The page says «up to», so the amount can be lower; it does not publish the lower tiers.
+- Signup: «Apply now» goes to Impact https://app.impact.com/campaign-promo-signup/Babbel1646312339521.brand?execution=e1s1. The page says to register through Impact. If most of the audience is in North and South America, it points to the Babbel US program at https://www.performcb.com/agency/clients/babbel-affiliate-program/. Questions: affiliate@babbel.com.
+- Not previously listed: no «Babbel» entry in opportunities.md.
+- غير متحقق: cookie duration, payout schedule, minimum payout, the commission below the «up to» amounts, and whether residents of Saudi Arabia or the Gulf can join and receive payouts. The partner page does not state those.
+- Fit: medium for a freelancer who teaches languages or has an audience of language learners. The commission is a fixed euro amount per subscription sale, not a recurring share stated on the page.
+- Status: researched only; not signed up; no link on the site.
