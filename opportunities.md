@@ -3795,3 +3795,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: commission release period length, payout methods and minimum, and whether residents of Saudi Arabia or the Gulf can receive payouts. The affiliate article does not state those.
 - Fit: medium for a freelancer who already has an audience for courses or digital products. The rate is set by each creator, not by Hotmart as a fixed percentage.
 - Status: researched only; not signed up; no link on the site.
+
+## Cambly Ambassador Program (Cambly Inc.: online English lessons with native-speaking tutors; usable by freelance English teachers, language tutors and education content creators who refer learners to Cambly) (added 2026-12-27 18:00 Asia/Riyadh)
+- What: official ambassador page https://www.cambly.com/ambassador?lang=en (HTTP 200), read 27 December 2026. It invites ambassadors, influencers and professionals to refer people to Cambly and says a commission is earned when a referral is successful. Help article https://studentsupport.cambly.com/hc/en-us/articles/360029188031-Cambly-s-Ambassador-Program (HTTP 200) says the ambassador uses an Ambassador code, and earns money when someone subscribes to Cambly using that code.
+- Commission: the ambassador page says payment is made every time a referral starts a Cambly subscription and spends at least $50 learning English with Cambly, «starting at $30 per qualified conversion». It does not publish the higher tiers behind «starting at».
+- Payment: «Every month» earnings are deposited into an electronic payment account, with PayPal and Alipay named as examples, or another approved payment account.
+- Signup: https://www.cambly.com/ambassador?lang=en, «Join Now» / «Sign up». The page says registering takes a minute and the applicant is notified after a quick approval process. After approval, a personalized referral link is used to share Cambly.
+- Not previously listed: no «Cambly» entry in opportunities.md.
+- غير متحقق: commission tiers above $30; cookie or attribution window; minimum payout; whether residents of Saudi Arabia or the Gulf can join and receive payouts; whether the Ambassador code and the personalized referral link are the same mechanism.
+- Fit: medium for a freelancer who teaches English or has an audience of English learners. The $30 payment depends on the referred learner both subscribing and spending at least $50.
+- Status: researched only; not signed up; no link on the site.
