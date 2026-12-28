@@ -4041,3 +4041,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration, payout method, minimum payout, whether payout is available to a resident of Saudi Arabia or the Gulf, and whether any renewal commission exists beyond the one-commission-per-referral limit.
 - Fit: medium. Relevant to freelance marketers and web designers who set up lead capture for client websites, but the site does not currently have an OptinMonster section, and commission is one payment per referral after 37 active days.
 - Status: researched only; not signed up; no link on the site.
+
+## Podia Affiliate Program (Podia: platform for selling online courses, digital downloads, webinars, memberships and community; usable by freelancers who teach, build course sites or advise creators on selling digital products) (added 2026-12-28 18:00 Asia/Riyadh)
+- Official programme page: https://www.podia.com/affiliates (HTTP 200, read 28 December 2026, about 18:15 Asia/Riyadh). It says: 30% commission on all sales made through the affiliate link, capped at 12 months; commission paid out after 30 days; minimum payout $50; cookie window 90 days. It says Podia does not offer coupons or partner with coupon sites, and welcomes reviews, tutorials and comparisons.
+- Help centre: https://help.podia.com/en/articles/11370941-becoming-a-podia-affiliate (found in search, dated 24 September 2026): application at https://affiliates.podia.com/; payouts are sent between the 1st and 5th of each month and cover referrals made two months earlier; self-referrals are not allowed; the affiliate link may not be used in paid media such as search or Facebook ads. The «after 30 days» wording on the programme page and the two-month lag in the help centre are not the same; the help-centre wording is the more specific one.
+- Signup: apply at https://affiliates.podia.com/. Not signed up.
+- Not previously listed: no match for «Podia» in opportunities.md before this entry.
+- غير متحقق: payout method, whether payout is available to a resident of Saudi Arabia or the Gulf, the full terms document (https://www.podia.com/affiliate-program-terms returned 404), and whether Podia sells to and supports Arabic-language stores well.
+- Fit: medium. Relevant to freelancers who build or teach digital-product businesses; the site has no Podia section today, and commission stops after 12 months.
+- Status: researched only; not signed up; no link on the site.
