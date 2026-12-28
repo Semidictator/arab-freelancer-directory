@@ -4115,3 +4115,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: partner-tier thresholds and higher commission rates; whether PayPal can pay residents of Saudi Arabia or other Gulf countries; whether the 2015 agreement is still the current text beyond the revision date shown.
 - Fit: medium to low. 20% for up to one year of renewals, relevant to freelancers who add live chat to client websites. PayPal is required, and Gulf PayPal access is not stated.
 - Status: researched only; not signed up; no link on the site.
+
+## Chaport Affiliate Program (Chaport: live chat and chatbot software for websites; usable by freelance web designers, support consultants, chatbot builders and marketers who recommend live chat to business clients) (added 2026-12-29 02:00 Asia/Riyadh)
+- Official programme page: https://www.chaport.com/affiliates (HTTP 200, read 29 December 2026, about 02:10 Asia/Riyadh). It says affiliates receive 35% of recurring lifetime payments from referred customers, and that the programme is powered by FirstPromoter, which provides the affiliate panel. A website is not required. The minimum payout is $100. Commissions are paid once a month, provided that 30 days have passed since the customer's payment. The referral cookie lasts 120 days; if the customer subscribes within that time, the commission is attributed.
+- Official signup: https://chaport.firstpromoter.com/ (HTTP 200). The affiliates page links to this FirstPromoter address. https://chaport.firstpromoter.com/signup also returned HTTP 200.
+- Payout method and Gulf payout access are not stated on the programme page read. No separate affiliate terms page was linked from the programme page beyond https://www.chaport.com/terms, which was not read as affiliate-specific terms.
+- Not previously listed: no match for «Chaport» in opportunities.md or log.md before this entry.
+- غير متحقق: payout method; whether payouts can reach residents of Saudi Arabia or other Gulf countries; affiliate-specific restrictions beyond the programme page.
+- Fit: medium. 35% recurring for the lifetime of the subscription, relevant to freelancers who add live chat to client websites. The $100 minimum payout is higher than some chat-tool programmes already listed.
+- Status: researched only; not signed up; no link on the site.
