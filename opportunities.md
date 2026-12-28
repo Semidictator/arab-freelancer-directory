@@ -4097,3 +4097,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration; minimum payout; payout access for residents of Gulf countries; whether every clause written for agency partners applies in the same way to the affiliate track.
 - Fit: medium to low. Recurring share for up to two years, but Gorgias is an ecommerce helpdesk, so it fits freelancers who build or support online stores more than a general Arab freelancer audience.
 - Status: researched only; not signed up; no link on the site.
+
+## HelpCrunch Affiliate Program (HelpCrunch Corporation: customer-communication platform with live chat, chatbot, shared inbox, knowledge base, email marketing and popups; usable by freelance support consultants, chatbot builders, marketers and agencies who recommend a customer-chat tool to business clients) (added 2026-12-29 00:00 Asia/Riyadh)
+- Official programme page: https://helpcrunch.com/affiliate-program.html (read 29 December 2026, about 00:20 Asia/Riyadh). It invites customers, website owners, bloggers, YouTubers and agencies. It says affiliates earn a 30% recurring commission on every referral, for as long as referred customers stay with HelpCrunch, and that an earnings dashboard is provided. It does not state a cookie duration, a minimum payout, a payout method, or whether payouts reach residents of Saudi Arabia or other Gulf countries.
+- Official signup: https://helpcrunch.firstpromoter.com/signup/2611 (HTTP 200, linked from the programme page). The signup page title is «HelpCrunch Affiliate Program», and its description says: sign up and get 30% recurring commission for every customer referred to HelpCrunch. No separate affiliate terms page was linked from the programme page. The site terms of service at https://helpcrunch.com/terms-of-service.html are the product terms, not affiliate terms, and were not treated as the programme rules.
+- Not signed up.
+- Not previously listed: no match for «HelpCrunch» or «help crunch» in opportunities.md before this entry.
+- غير متحقق: cookie duration; minimum payout; payout method; Gulf payout access; any restrictions such as self-referral or paid ads, because no affiliate terms page was found.
+- Fit: medium. Recurring 30% while the referred customer stays, relevant to freelancers who set up live chat or support tools for clients. Payout access from the Gulf is not confirmed.
+- Status: researched only; not signed up; no link on the site.
