@@ -4002,3 +4002,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: commission rate, cookie duration, payout method, and whether a resident of Saudi Arabia or the Gulf can join and be paid.
 - Fit: medium. The product is an invoicing and estimating app for freelancers, but the public programme page does not publish the reward amount.
 - Status: researched only; not signed up; no link on the site.
+
+
+## Keap Affiliate Partner Program (Keap, formerly Infusionsoft: CRM, sales and marketing automation for small businesses; usable by freelance marketers, consultants, automation freelancers and agencies who recommend a CRM to small-business clients) (added 2026-12-28 14:00 Asia/Riyadh)
+- Official programme page: https://keap.com/partners (HTTP 200, read 28 December 2026). The Affiliate Partner section says it is for anyone who wants to help small businesses by referring them to Keap’s CRM and business automation software, and: «You will earn 20% recurring commission for one full year for each referral who purchases Keap.» A separate Referral Partner track says «You'll earn $250 for every deal that closes» when a referral becomes a Keap or Thryv customer.
+- Signup: the Affiliate Partner paragraph links «Sign up on PartnerStack» to https://keap.partnerstack.com/?group=customers (HTTP 200, title «Partner Program»). The same URL is also used by a «Become a Referral Partner» button on the partners page, so the group name in the URL does not by itself distinguish the two tracks. A different referral button points to https://dash.partnerstack.com/application?company=thryv&group=referralpartnerb. Not signed up.
+- Terms: the partners page does not state cookie duration, minimum payout, or payout method for the affiliate track. The PartnerStack page is a template with placeholders such as {{offer}}, and its FAQ text about 90-day cookies and PayPal or Stripe is generic PartnerStack wording, not confirmed as Keap-specific terms. Not used as Keap terms.
+- Not previously listed: no match for «Keap» in opportunities.md before this entry.
+- غير متحقق: cookie duration, minimum payout, payout method, and whether a resident of Saudi Arabia or the Gulf can join and be paid.
+- Fit: medium. Useful for freelancers who recommend CRM and automation tools to small businesses, but the reward depends on a referred purchase and Gulf payout access is unverified.
+- Status: researched only; not signed up; no link on the site.
