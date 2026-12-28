@@ -3906,3 +3906,17 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration, payout method, and whether residents of Saudi Arabia or the Gulf can join and be paid.
 - Fit: medium. A task and calendar app is useful to freelancers, but it is not a payment or licensing tool.
 - Status: researched only; not signed up; no link on the site.
+
+## Crisfix Invoices Affiliate Programme (Crisfix Digital Ltd: online invoicing, quotes, estimates, receipts and expense tracking; usable by freelance accountants, bookkeepers, consultants and freelancers who recommend an invoicing tool) (added 2026-12-28 05:00 Asia/Riyadh)
+- Official programme page: https://invoices.crisfix.com/affiliate-programme (HTTP 200, read 28 December 2026). It says «Earn 30% for 2 years, for every business you refer», and «earn 30% of every payment they make for 2 years». Free to join. Every Crisfix Invoices account, including the free plan, has its own referral link on the Affiliate page of the dashboard. Commission starts when a referred business signs up with the link and pays for a plan.
+- Signup linked from that page: https://invoices.crisfix.com/register (checked 28 December 2026). It redirected to https://account.crisfix.com/login, a sign-in page that offers «Create an account». The registration page https://account.crisfix.com/register returned HTTP 200. Not signed up.
+- Commission examples on the programme page, based on current prices and assuming the customer pays for the full 2 years: £324 per Enterprise Plan customer, £108 per Growth Plan customer, and £36 per Starter Plan customer, over 2 years. Paid plans that earn commission: Starter, Growth and Enterprise.
+- Payouts: commission is settled at the end of each quarter. If the balance is £20 or more, it is paid within a few days by bank transfer, PayPal, or a payment link sent to Crisfix. Smaller balances roll over to the next quarter.
+- Self-referrals and duplicate accounts do not earn commission.
+- Terms: https://invoices.crisfix.com/terms-and-conditions (HTTP 200, last updated 15 October 2026). Section 5 says the Affiliate Programme has its own rules, set out on its page, and that those programme rules apply if they differ. Places, approvals and commission are at Crisfix's discretion. Self-referrals, duplicate accounts and other attempts to game a programme are not allowed, and benefits or commission may be withheld.
+- An explanatory article dated 22 December 2026, https://crisfix.com/invoicing-software-referral-programme/, repeats 30% for 2 years, free joining, and the same payout terms. It also says a referred business on the free plan earns nothing until it pays for a plan.
+- Cookie duration is not stated on the programme page or the terms page read today.
+- Not previously listed: no «Crisfix» entry in opportunities.md.
+- غير متحقق: cookie duration, and whether residents of Saudi Arabia or the Gulf can join and be paid by bank transfer or PayPal.
+- Fit: medium. Invoicing is a core freelancer task, and the product has a freelancers page, but the programme is a UK invoicing product and Gulf payout eligibility was not stated.
+- Status: researched only; not signed up; no link on the site.
