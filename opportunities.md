@@ -3957,3 +3957,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration for the tracking link, minimum payout if any, and whether a partner outside Saudi Arabia can receive the bank transfer. The terms refer to a signed agreement between the referral partner and Foodics, which was not seen.
 - Fit: medium. Foodics is a Saudi restaurant-software company, and the programme names accountants and contractors as participants, but it pays for referring restaurants, not for a tool most freelancers use themselves.
 - Status: researched only; not signed up; no link on the site.
+
+## Zenfolio Ambassador Program (Zenfolio, Inc.: photography websites, client galleries, proofing, online sales, booking and scheduling; usable by freelance photographers, photo editors and photography educators who recommend a portfolio and client-gallery service) (added 2026-12-28 09:00 Asia/Riyadh)
+- Official programme page: https://zenfolio.com/affiliate/ redirects to https://zenfolio.com/company/affiliate/ (HTTP 200, read 28 December 2026). The page is titled «Zenfolio Photography Affiliate Program» and says: «Be an Ambassador—empower photographers, get rewarded.» Joining is described as free. Referral links are tracked in real time. Commission is paid for every paid-plan customer referred, with «direct bank deposit payments made daily».
+- Signup: https://dash.partnerstack.com/application?company=zenfolio&group=ambassadors (linked from the programme page). The application page is titled «Zenfolio Ambassador Application» and says it is «For photographers who love Zenfolio and are passionate about equipping others». It asks how the applicant plans to promote Zenfolio, whether the applicant is a photography educator, and whether the applicant promotes or is an ambassador for competitors. Not signed up.
+- Terms: the programme page does not publish a commission percentage, cookie duration, minimum payout, or country eligibility. Site terms: https://zenfolio.com/termsofuse/ (HTTP 200) are the general terms of use, not affiliate terms.
+- Not previously listed: no «Zenfolio» entry in opportunities.md.
+- غير متحقق: commission rate and whether it recurs, cookie duration, and whether a partner in the Gulf can receive the daily bank deposit. Third-party directories give conflicting rates, so no rate is recorded here.
+- Fit: medium. Useful for freelance photographers who already recommend client-gallery software, narrower than a general freelancer tool.
+- Status: researched only; not signed up; no link on the site.
