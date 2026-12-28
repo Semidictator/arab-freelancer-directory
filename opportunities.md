@@ -3975,3 +3975,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether the 0.01 lead commission is 0.01 currency units, payout access for a Gulf-based affiliate, and the exact signup button destination on the help page.
 - Fit: medium. Relevant to freelance photographers, and close to the Zenfolio ambassador programme added at 09:00, but it is a separate programme with published commission and cookie terms.
 - Status: researched only; not signed up; no link on the site.
+
+## HyperPay Partner Program (HyperPay: payment gateway and payment-processing solutions for online businesses in the MENA region; usable by freelance web and app developers, consultants and agencies who refer merchants that need to accept online payments) (added 2026-12-28 11:00 Asia/Riyadh)
+- Official programme page: https://www.hyperpay.com/partner-program/ (HTTP 200, read 28 December 2026). Title: «Become a HyperPay Partner: Earn Referral Fees». The page says partners are rewarded for every lead referred, and names the ideal partners as marketing or advertising agencies, freelancers or consultants, web and app development companies, and accelerator and incubator hubs.
+- How it works, as listed on the page: submit a request online to join; an account manager contacts the applicant and evaluates eligibility; sign the agreement; refer potential clients; «Close a deal and get paid a referral fee.» The page also says the tech team trains partners, and that account managers offer support.
+- Signup: the application form is on the same programme page. Fields shown: Name, Email Address, Phone Number, countries where the referred merchants are registered, number of merchants served, and an optional note. Not signed up.
+- Terms: the programme page does not state the referral-fee amount or percentage, whether it recurs, cookie duration, minimum payout, payout method, or a separate partner-terms URL. No separate terms page was linked from the programme page.
+- Not previously listed: grep -i hyperpay was 0 in opportunities.md, log.md and the December log archives checked this run.
+- غير متحقق: referral-fee amount, payout timing, and whether an individual freelancer without a company can be accepted. Eligibility is assessed by an account manager after the application.
+- Fit: medium. Directly relevant to freelance developers and consultants who set up online payments for clients in the region, but the reward is a referral fee after a closed deal, not a self-serve affiliate link, and the rate is unpublished.
+- Status: researched only; not signed up; no link on the site.
