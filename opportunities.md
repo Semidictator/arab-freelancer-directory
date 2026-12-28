@@ -3920,3 +3920,20 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: cookie duration, and whether residents of Saudi Arabia or the Gulf can join and be paid by bank transfer or PayPal.
 - Fit: medium. Invoicing is a core freelancer task, and the product has a freelancers page, but the programme is a UK invoicing product and Gulf payout eligibility was not stated.
 - Status: researched only; not signed up; no link on the site.
+
+## Xolo Partner Program (Xolo OÜ: business administration and invoicing for solopreneurs, including Xolo Go invoicing without a company, Xolo Leap for an e-Residency company, and Xolo Spain and Xolo Italy; usable by freelancers who invoice clients or recommend a company and invoicing service to independent workers) (added 2026-12-28 06:00 Asia/Riyadh)
+- Official programme page: https://www.xolo.io/zz-en/partner-program (HTTP 200, read 28 December 2026). The page says to submit an application form, and that Xolo evaluates whether the applicant meets its affiliate criteria. After acceptance, the affiliate creates and tracks links in the Xolo affiliate dashboard.
+- Signup: the «Join the program» button points to the application form on the same page, `#application-form`. Not signed up.
+- Commission stated on the programme page:
+  - Xolo Go: for every referred Xolo Go customer who has used the service at least once to invoice somebody and got paid for at least €2000, Xolo pays €50 to the affiliate and €50 to the referred person.
+  - Xolo Leap, including Growth and Pro: for every confirmed paying subscription referred, €150 to the affiliate and €100 to the referred person. The heading says «Earn up to €150 per referral!» and «Xolo will pay €150 for each qualified Xolo Leap customer you bring».
+  - Xolo Spain: refer a new subscriber and Xolo pays each €50 when they activate their subscription.
+  - Xolo Italy: refer a new subscriber and both the affiliate and the referred person get €50.
+- Tracking: the FAQ says the affiliate link can be tracked for up to 90 days.
+- Payout: minimum payout threshold is €60, paid within 45 days from receiving the invoice (NET45), after confirming no fraudulent activity. The FAQ also says the minimum payout sum per month is €60, and a smaller amount is paid once it exceeds the threshold. Fake leads are excluded. The affiliate link is emailed after acceptance.
+- Terms: https://docs.google.com/document/d/1aOitWcfrs20MjBPbrQdLFTSKZEgqHzSiLQ8G3Jd6Yrw/edit (exported as text, HTTP 200, read 28 December 2026), titled «AFFILIATE TERMS & CONDITIONS», last updated 28 March 2023. The terms do not restate the euro commission amounts. They say payouts are by bank transfer, and Xolo may require an invoice from a legal entity that must issue invoices in its country. Commission includes applicable taxes and bank-transfer and currency-exchange charges. No commission if the referred person is already a Xolo customer, already took part in the affiliate or referral program, or if the affiliate signed up as a customer with their own link, or if Xolo terminates the customer's service agreement before the first year from signup ends. Direct pay-per-click campaigns for Xolo are prohibited, as are coupon, cashback, and adult sites, and posting the tracking link on Xolo's own public channels. The affiliate confirms that these activities are ancillary to other professional activities and are not the greater part of their income.
+- Contact on the programme page: partner@xolo.io.
+- Not previously listed: no «Xolo» entry in opportunities.md or log.md.
+- غير متحقق: whether residents of Saudi Arabia or the Gulf can join and receive a bank transfer, and the exact commission if the dashboard later differs from the programme page. The terms were last updated 28 March 2023, while the programme page was read on 28 December 2026.
+- Fit: medium. Xolo is built around invoicing and company setup for independent workers, including invoicing without a company, but Gulf eligibility and payout access were not stated.
+- Status: researched only; not signed up; no link on the site.
