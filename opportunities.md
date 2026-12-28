@@ -4022,3 +4022,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: which tier scale applies, cookie details beyond the landing-page 60-day tracking window, whether PayPal payout is available to a resident of Saudi Arabia or the Gulf, and the registration terms.
 - Fit: medium. Relevant to freelancers who build or recommend WhatsApp and Instagram automation for clients, but the published tier rules conflict between two official pages.
 - Status: researched only; not signed up; no link on the site.
+
+## Wuilt Affiliate Program (Wuilt / ويلت: Arabic website and online-store builder for the MENA region; usable by freelance web designers, ecommerce freelancers and publishers who recommend a website or store builder to Arab businesses) (added 2026-12-28 16:00 Asia/Riyadh)
+- Official programme page: https://wuilt.com/affiliate (HTTP 200, read 28 December 2026, about 16:10 Asia/Riyadh). It says: «earn 20% on every new subscription and an extra 15% on each annual renewal.» It also says «Withdraw your commission after 5+ subscriptions». The FAQ says registration is free, and «there’s no minimum of sales to earn commission.» Those two sentences are not the same: one sets a withdrawal threshold of 5 subscriptions, the other says there is no sales minimum to earn commission. Do not treat the payout minimum as settled.
+- Arabic programme page: https://wuilt.com/affiliate/wuilt-affiliate-ar (HTTP 200). It repeats 20% on each new subscription and 15% on each annual renewal, and «سحب العمولة متاح بعد 5 اشتراكات فأكثر». Its FAQ also says there is no minimum sales target to earn commission.
+- Signup: https://affiliate.wuilt.com (HTTP 200). The form asks for first name, last name, email, password and phone number, and is protected by reCAPTCHA. Not signed up.
+- Terms: the programme pages link «Terms & Conditions» to https://wuilt.com/terms-of-use, the general terms of use, «Last updated 1 Jan 2020», not a separate affiliate agreement. Cookie duration, payout method, and whether payout is available to a resident of Saudi Arabia or the Gulf are not stated on the programme pages.
+- Not previously listed: no match for «Wuilt» in opportunities.md, log.md, the log archives, or the site HTML before this entry.
+- غير متحقق: cookie duration, payout method, Gulf payout access, and whether withdrawal requires 5 subscriptions.
+- Fit: medium to high. Wuilt describes itself as an Arab platform for ready-made websites and online stores in MENA, which matches freelancers who build or recommend sites for Arab clients. The withdrawal rule is inconsistent between the headline and the FAQ.
+- Status: researched only; not signed up; no link on the site.
