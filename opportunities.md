@@ -3895,3 +3895,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether residents of Saudi Arabia or the Gulf can be approved and paid through PayPal or Stripe, and the exact commission shown inside the PartnerStack dashboard if it differs from the public 20%.
 - Fit: medium for freelance chatbot and automation builders who already recommend Landbot to clients. Recurring commission is capped at 2 years on the FAQ, and approval is required.
 - Status: researched only; not signed up; no link on the site.
+
+## Any.do Ambassador Program (Any.do Inc.: to-do list, calendar, reminders and daily planner; usable by freelancers who organise client tasks, and by productivity writers who recommend a task app) (added 2026-12-28 04:00 Asia/Riyadh)
+- Official programme page: https://www.any.do/ambassadors (HTTP 200, read 28 December 2026). It says «Earn a 20% commission on each sale». The FAQ answer «How much can I earn?» says «You’ll receive 20% of the total transaction amount for each referral. The exact amount will depend on which plan and currency the user selects.» It also says there is no limit on earnings, and that rewards continue as long as new upgrades are referred. The programme is managed on First Promoter.
+- Signup linked from that page: https://any.firstpromoter.com/ (HTTP 200, checked 28 December 2026). Application and acceptance are required. Not signed up.
+- Terms: https://www.any.do/ambassadors/tos (HTTP 200, read 28 December 2026). Commission is «20% commission on each sale of new paid service subscriptions, for the first 12 months of the initial sale». A sale is eligible only after the new customer’s paid subscription has been active for 30 days, because new customers can get a full refund within 30 days of purchase. First Promoter pays rewards on the 13th of the month. Minimum payout is $50; a smaller balance stays pending until it reaches that amount.
+- Not approved: referral links on coupon, promo or deal sites; paid search; using Any.do in a domain; unapproved banners; referring your own account; unsolicited email batches. Reviews, comparisons, social media and approved banners are listed as approved uses.
+- Cookie duration is not stated on the programme page or the terms page read today.
+- Not previously listed: no «Any.do» or «anydo» entry in opportunities.md or log.md.
+- غير متحقق: cookie duration, payout method, and whether residents of Saudi Arabia or the Gulf can join and be paid.
+- Fit: medium. A task and calendar app is useful to freelancers, but it is not a payment or licensing tool.
+- Status: researched only; not signed up; no link on the site.
