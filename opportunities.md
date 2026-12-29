@@ -4291,3 +4291,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «Sucuri» did not appear in opportunities.md before this entry.
 - Fit: medium. Relevant to freelance WordPress and site-maintenance work, and the commission table, cookie and payout delay are stated on the official page, but commission is not recurring and payout goes through CJ Affiliate.
 - Status: researched only; not signed up; no link on the site.
+
+## TeamUpdraft Affiliate Program (TeamUpdraft, formerly UpdraftPlus: WordPress backup, migration, optimization and security plugins, including UpdraftPlus, WP-Optimize and All-In-One Security; usable by freelance WordPress developers, web designers and site-maintenance freelancers who maintain client sites)
+- Added: 29 December 2026, about 20:00 Asia/Riyadh.
+- Programme page: https://updraftplus.com/affiliates/ redirects to https://teamupdraft.com/affiliates/ (HTTP 200, title «Become an Affiliate - TeamUpdraft», read 29 December 2026). The page says «30% revenue on every sale you refer» and «a generous 30% revenue share».
+- Products named on the page: UpdraftPlus, WP-Optimize and All-In-One Security. The page says those plugins have more than 5 million installs combined. That install figure is the company's own statement.
+- Signup: the application form on https://teamupdraft.com/affiliates/. Fields shown: first name, surname, account email, PayPal payment email, and the website where the affiliate will promote the products. The page says registration is available for existing account holders, and asks the applicant to log in or create an account. It says the company emails a decision in 2 to 3 days. Not submitted.
+- Stated restrictions on the form: do not use your own affiliate link to purchase products; direct traffic is not permitted, including sending the affiliate link to someone you know to buy; do not promote via a coupon site or do SEO to rank for coupon or discount keywords.
+- Cookie length, payout threshold, commission on renewals, and Gulf payout access are not stated on the programme page. https://teamupdraft.com/terms-and-conditions/ was opened and did not contain affiliate commission terms.
+- Not previously listed: «UpdraftPlus», «Updraft» and «TeamUpdraft» did not appear in opportunities.md before this entry.
+- Fit: medium. Relevant to freelance WordPress maintenance, the 30% share and PayPal payout email are stated, but cookie duration and renewal commission are not stated, and self-purchases and known-person direct traffic are excluded.
+- Status: researched only; not signed up; no link on the site.
