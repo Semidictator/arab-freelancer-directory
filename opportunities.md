@@ -4230,3 +4230,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «Copper» does not appear in opportunities.md before this entry.
 - Fit: medium. Relevant to freelancers who set up CRMs for small-business clients on Google Workspace, but the referral track has activity requirements, and commission duration and payout method are not stated.
 - Status: researched only; not signed up; no link on the site.
+
+## Intercom Solution Partner Program (Intercom: customer-service platform with helpdesk, live chat, inbox and Fin AI Agent; usable by freelance support consultants, agencies, BPOs and implementation freelancers who refer or set up Intercom for client businesses) (added 2026-12-29 14:00 Asia/Riyadh)
+- Programme page: https://www.intercom.com/solution-partner-program (HTTP 200, title «Intercom's Solution Partner Program», read 29 December 2026, about 14:05 Asia/Riyadh). The page says: «Earn commission on clients you refer to us, and connect with over 30,000 Intercom customers.» It does not state the commission rate, whether commission is recurring, cookie duration, payout schedule, payout method, or Gulf payout access.
+- Who may apply, from the same page: «Agencies, BPOs, and SIs are welcome to apply. If you're a good fit, we'll schedule an intro call.» Then: «We'll share our official agreement with you. Once you've reviewed and signed it, you're set.» The agreement itself is not published on the page.
+- Signup: the «Apply now» control on the programme page is a button, and the page HTML did not expose a separate application URL. Not submitted.
+- Terms: no separate partner or affiliate terms page was linked in this reading. A technology-partner track is linked separately and is for B2B SaaS integrations, not for referral commission.
+- Not previously listed: «Intercom» does not appear in opportunities.md before this entry.
+- Fit: medium-low. Relevant to freelancers and small agencies who implement customer-support tools for clients, but the programme is aimed at agencies, BPOs and system integrators, needs approval and an intro call, and the commission terms are not public.
+- Status: researched only; not signed up; no link on the site.
