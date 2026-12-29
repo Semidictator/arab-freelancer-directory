@@ -4313,3 +4313,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «MainWP» did not appear in opportunities.md before this entry.
 - Fit: medium. Relevant to freelancers who maintain client WordPress sites, with a stated 15% rate, 12-month recurring commissions on subscriptions, and PayPal. The $100 minimum payout is high for a small site, and the registration form was not visible in the fetched page.
 - Status: researched only; not signed up; no link on the site.
+
+## MalCare Affiliate Program (MalCare: WordPress malware scanning, malware removal, firewall and related site security; usable by freelance WordPress developers, web designers and site-maintenance freelancers who secure or recommend security for client sites)
+- Added: 29 December 2026, about 22:00 Asia/Riyadh.
+- Programme page: https://www.malcare.com/affiliate/ (HTTP 200, read 29 December 2026). It says «Refer MalCare with your affiliate link and earn a 20% commission for every unique customer you send our way.» It lists a 60-day cookie, real-time tracking of free trials, sales and earnings, a marketing kit, and payments to PayPal.
+- Commission detail on the same page: «Anyone you refer buys a MalCare account through your affiliate link, you get the 20% of the amount paid.» If the customer upgrades to a higher plan, the commission increases too. The earnings table shows 20% of listed yearly plan prices, for example Plus at $149/yr gives $29.80, and Max at $499/yr for one site gives $99.80. The FAQ says «We share 20% of all revenues earned from the referred customers with our Affiliates.» The page does not separately state how long a recurring commission continues.
+- Payment: PayPal. The FAQ says that when affiliate earnings are over $100, the affiliate should get in touch. It does not state a payout schedule.
+- Restrictions on the FAQ: ads that drive affiliate traffic are not allowed, and doing so voids the commission and deactivates the affiliate account. Self-referral is not allowed.
+- Signup: https://app.malcare.com/affiliate/signup (HTTP 200, read 29 December 2026; page title «Affiliate Log in for MalCare»). Linked from the programme page as «Become an Affiliate Now». Not submitted.
+- Gulf payout access is not stated beyond PayPal.
+- Not previously listed: «MalCare» did not appear in opportunities.md before this entry.
+- Fit: medium. Relevant to freelancers who maintain WordPress client sites, with a stated 20% rate, a 60-day cookie and PayPal. Paid ads are prohibited, and the $100 contact threshold is high for a small site.
+- Status: researched only; not signed up; no link on the site.
