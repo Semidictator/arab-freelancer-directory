@@ -4325,3 +4325,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «MalCare» did not appear in opportunities.md before this entry.
 - Fit: medium. Relevant to freelancers who maintain WordPress client sites, with a stated 20% rate, a 60-day cookie and PayPal. Paid ads are prohibited, and the $100 contact threshold is high for a small site.
 - Status: researched only; not signed up; no link on the site.
+
+## MonsterInsights Affiliate Program (MonsterInsights, LLC: Google Analytics plugin for WordPress; usable by freelance WordPress developers, web designers, marketers and site-maintenance freelancers who set up or recommend analytics for client sites)
+- Added: 29 December 2026, about 23:00 Asia/Riyadh.
+- Programme page: https://www.monsterinsights.com/affiliates/ (HTTP 200, title «MonsterInsights Affiliate Program», read 29 December 2026). It says «Earn 20% From EVERY Sale!» and «When MonsterInsights is purchased by a customer you refer, we pay you a commission for the sale.»
+- Joining: free; «there are no monthly charges and no minimum sales requirements.» Applications are reviewed manually within 48 hours. «persons outside of the U.S. may join the affiliate program.» A blog or website is not required; the link may be shared by email or social media.
+- Payment: commissions are sent monthly, around the 1st, and held for a full 30 days for processing and chargebacks. Example on the page: payment for August is received on October 1st. Payment method is not named on the programme page.
+- Terms: https://www.monsterinsights.com/affiliate-terms-and-conditions/ (HTTP 200, read 29 December 2026). «Commissions will be paid once a month. For an Affiliate to receive a commission, the referred account must remain active for a minimum of 37 days.» Self-referral is not paid. «There is also a limit of one commission per referral.» Chargebacks and refunds are not paid. Coupon promotion is restricted unless pre-approved. PPC bidding is not allowed without prior written permission. Affiliate disclosure is required where endorsement rules apply. The terms mention completing the ShareASale and/or MonsterInsights application process. Cookie duration is not stated. Recurring renewal commission is not stated. Gulf payout access is not stated beyond eligibility outside the U.S.
+- Signup: the registration form «Register a new affiliate account» is on the programme page. Login: https://www.monsterinsights.com/affiliate-login/ (HTTP 200). Not submitted.
+- Not previously listed: «MonsterInsights» did not appear in opportunities.md before this entry.
+- Fit: medium. Relevant to freelancers who install analytics on WordPress client sites, with a stated 20% commission. Cookie length and payout method are not stated, and self-purchases are excluded.
+- Status: researched only; not signed up; no link on the site.
