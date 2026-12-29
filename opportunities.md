@@ -4268,3 +4268,14 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «BlogVault» does not appear in opportunities.md before this entry.
 - Fit: medium. Relevant to freelancers who maintain WordPress sites for clients, and the commission and cookie are stated on the official page, but renewal commission and a separate terms page were not found.
 - Status: researched only; not signed up; no link on the site.
+
+
+## Flywheel Agency Partners Program (Flywheel, WP Engine, Inc.: managed WordPress hosting used by freelance WordPress developers, web designers and small agencies who host client sites)
+- Added: 29 December 2026, about 18:00 Asia/Riyadh.
+- Programme page: https://getflywheel.com/partners/ (HTTP 200). The page says referral commissions are «3x the first month’s payment». Silver tier: refer or resell $0–99/mo. Gold tier: refer or resell $100+/mo, plus priority support, an account manager, free hosting for the agency website, and a directory listing.
+- Who can join: «Any agency building WordPress sites for clients is eligible, whether you’re an ‘agency of one’…». A Flywheel plan is not required: «If you’re just getting started or prefer to just refer clients, you’re still welcome to join.»
+- Separate referral track: the FAQ says «You will need to formally apply for the referral program to earn referral commissions, though; it doesn’t happen automatically.» Cookie length, payout method, commission duration after the first month, and Gulf payout access are not stated on this page.
+- Signup: application form on https://getflywheel.com/partners/ («Apply by filling out the form below»). No separate signup URL was exposed. Program PDF linked from the page: https://getflywheel.com/wp-content/uploads/2020/04/Agency-Partners-PDF.pdf (older brochure; commission wording taken from the current programme page).
+- Not previously listed: «Flywheel» did not appear in opportunities.md before this entry.
+- Fit: medium. Relevant to freelance WordPress developers, but the referral commission needs a separate application, and payout method is not stated.
+- Status: researched only; not signed up; no link on the site.
