@@ -4279,3 +4279,15 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «Flywheel» did not appear in opportunities.md before this entry.
 - Fit: medium. Relevant to freelance WordPress developers, but the referral commission needs a separate application, and payout method is not stated.
 - Status: researched only; not signed up; no link on the site.
+
+## Sucuri Referral Program (Sucuri, GoDaddy Media Temple, Inc.: website security platform, firewall and malware cleanup; usable by freelance WordPress developers, web designers and site-maintenance freelancers who recommend website security for client sites)
+- Added: 29 December 2026, about 19:10 Asia/Riyadh.
+- Programme page: https://sucuri.net/referral/ (HTTP 200, title «Website Security Referral Program. Be an Affiliate| Sucuri», read 29 December 2026). The page says referral partners «receive a kickback when using their referral link – 25% off the initial net purchase of a single-site plan (see table below) and $100 for every Agency Plan.» The wording «25% off» is the page's own phrase for the partner kickback; the commission table on the same page lists amounts, not a customer discount.
+- Commission table on that page: Security Platform Basic $49.99, Professional $74.99, Business $124.99; Website Firewall WAF Basic $29.97, WAF Professional $59.97; Agency Referral $100.00 per signup, described as a customer with 10+ sites who joins the Agency Plan using the referral link.
+- FAQ on the same page: joining goes through CJ Affiliate («Do I have to go through CJ Affiliate to join? Yes.»); the referred customer must click the referral link; affiliate cookies last 30 days; payouts happen after referred customers remain subscribed for at least 65 days starting from the end of the month that the sale took place; «No we do not offer recurring commissions at this time»; affiliates are prohibited from creating accounts on behalf of their customers. Application is reviewed and approved in a few days.
+- Guide: https://sucuri.net/guides/referral-program/ says the program pays «25% commission based upon annual amount the customer would be paying us and $100 for each agency you refer to us», and points to https://sucuri.net/referral/ as the page that contains the current commission rates. It names freelancers and agencies among the affiliate types, and says freelancers and agencies may use the referral program without the minimum number of websites required by the agency partner program.
+- Signup: the Join button on https://sucuri.net/referral/, which the FAQ says opens the CJ Affiliate insertion order. No separate signup URL was copied. Not submitted.
+- Gulf payout access and payout method are not stated on the referral page.
+- Not previously listed: «Sucuri» did not appear in opportunities.md before this entry.
+- Fit: medium. Relevant to freelance WordPress and site-maintenance work, and the commission table, cookie and payout delay are stated on the official page, but commission is not recurring and payout goes through CJ Affiliate.
+- Status: researched only; not signed up; no link on the site.
