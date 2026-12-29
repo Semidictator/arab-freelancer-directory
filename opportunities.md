@@ -4188,3 +4188,13 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - غير متحقق: whether a bank wire is actually available despite the terms saying PayPal only; whether payout is available to a resident of Saudi Arabia or another Gulf country; whether PayPal payout works for a Gulf resident.
 - Fit: medium. A recurring 25% commission and a 90-day cookie fit freelance marketers and web designers who add popups to client sites, but the payout-method conflict and Gulf payout access are unresolved.
 - Status: researched only; not signed up; no link on the site.
+
+## EngageBay Affiliate Program (EngageBay: all-in-one CRM, marketing automation, help desk and live chat for small businesses; usable by freelance marketers, CRM implementers, web designers and consultants who recommend a CRM or email-marketing suite to clients) (added 2026-12-29 10:00 Asia/Riyadh)
+- Programme page: https://www.engagebay.com/affiliate-program (HTTP 200, title «Affiliate Program: Earn 30% Recurring Commission | EngageBay», read 29 December 2026). It says affiliates earn 30% recurring commission on each referred client, with no earnings cap. It says the commission is received every month for as long as the referred subscribers continue their paid subscription, and describes the 30% as going «straight into your bank».
+- Payout notes on the same page: payouts are currently made before the 5th of every month. Affiliate commissions are approved before the 3rd of every month. EngageBay has a 30-day refund policy, and commissions are cleared after 30 days after refunds, if any, are taken into account.
+- Official signup: https://app.engagebay.com/signup?route=referrer/overview , linked from the programme page. Not submitted.
+- Terms link shown on the site: https://www.engagebay.com/legal/terms-of-service . This is the general terms of service, not a separate affiliate-terms page. No separate affiliate terms page was found in this reading.
+- Cookie duration, minimum payout, and whether a Gulf resident can receive the bank payout: not stated on the programme page read.
+- Not previously listed: no match for «EngageBay» in opportunities.md or log.md before this entry.
+- Fit: medium. A 30% recurring commission fits freelancers who set up CRM or marketing tools for clients, but cookie duration, minimum payout and Gulf payout access are unverified.
+- Status: researched only; not signed up; no link on the site.
