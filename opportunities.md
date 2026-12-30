@@ -4439,3 +4439,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «WPCode» did not appear in opportunities.md before this entry.
 - Fit: medium. Relevant to freelance WordPress developers. Commission is 20% of a new sale only, not recurring. Payout is PayPal.
 - Status: researched only; not signed up; no link on the site.
+
+## SearchWP Affiliate Program (SearchWP, SearchWP LLC: WordPress search plugin for custom search forms, result ordering, document search and WooCommerce search; usable by freelance WordPress developers, web designers and site-maintenance freelancers who improve or recommend site search for client sites) (added 2026-12-30 12:00 Asia/Riyadh)
+- Programme page: https://searchwp.com/affiliates/ (HTTP 200, read 30 December 2026), titled «Affiliate Area - SearchWP». It is a registration and login area («Register a new affiliate account») and does not itself state the commission rate.
+- Signup: https://searchwp.com/affiliates/ (read 30 December 2026). The registration form was not submitted.
+- Terms: https://searchwp.com/affiliates/agreement/ (read 30 December 2026), titled «Affiliate Agreement». It says all SearchWP affiliates receive 20% of the revenue as commission from orders placed through properly coded affiliate links, and that commission levels may change. A sale qualifies only if the customer completes the order and pays in full through searchwp.com. Word-of-mouth sales do not earn commission. Payment is processed only through PayPal, a PayPal account is required, and affiliate payouts are delayed one month. Affiliates may not resell SearchWP, may not use the SearchWP name in a site URL, and may not host coupon-stacking sites. PPC bidding is not allowed without prior written permission. Spam is prohibited. Cookie duration and renewal commission are not stated in the agreement text read.
+- Not previously listed: «SearchWP» did not appear in opportunities.md before this entry.
+- Fit: medium. Relevant to freelance WordPress developers who work on client site search. Commission is 20%. Payout is PayPal, delayed one month.
+- Status: researched only; not signed up; no link on the site.
