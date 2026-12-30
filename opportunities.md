@@ -4421,3 +4421,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «Squirrly» did not appear in opportunities.md before this entry.
 - Fit: medium. Relevant to freelance SEO and WordPress work. Recurring commission is stated, the cookie is 90 days, and the minimum is $20. The advertised starting rate differs between the programme page and the commissions table.
 - Status: researched only; not signed up; no link on the site.
+
+## Pretty Links Affiliate Program (PrettyLinks, Caseproof, LLC: WordPress plugin for shortening, cloaking and tracking links; usable by freelance marketers, affiliate publishers, content creators and WordPress freelancers who recommend a link-management plugin) (added 2026-12-30 10:00 Asia/Riyadh)
+- Programme page: https://prettylinks.com/affiliate-program/ (HTTP 200, read 30 December 2026), titled «The PrettyLinks Affiliate Program». It says: «Earn 25% commission on the first sale of every customer you refer.» It also states a 60-day cookie window, monthly payouts via PayPal on the 1st of each month, that joining is free, and that tracking uses the Easy Affiliate plugin. It does not say whether renewals earn commission.
+- Signup: https://prettylinks.com/affiliate-signup/ (HTTP 200, read 30 December 2026). The form asks for first name, last name, email, the websites used to promote, how the applicant plans to promote, and social media handles. Not submitted.
+- Payment-schedule document: https://prettylinks.com/docs/when-do-you-pay-affiliates/ redirected (HTTP 301) to the programme page on 30 December 2026, so the older note that commissions must be 30 days old was not re-read and is not relied on here.
+- Terms: the programme page links general «Terms and Conditions» at https://prettylinks.com/terms/. A separate affiliate agreement was not found in this run. Minimum payout, refund treatment and Gulf payout access are not stated on the programme page.
+- Not previously listed: «Pretty Links» and «PrettyLinks» did not appear in opportunities.md before this entry.
+- Fit: medium. Relevant to freelance marketers and WordPress freelancers. The stated commission is 25% of the first sale, and the cookie is 60 days. Renewal commission is not stated.
+- Status: researched only; not signed up; no link on the site.
