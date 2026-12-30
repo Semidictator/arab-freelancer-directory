@@ -4478,3 +4478,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «Verpex» did not appear in opportunities.md or log.md before this entry.
 - Fit: medium. Relevant to freelance developers who host client sites. Commission is a fixed first payment, not recurring, and the minimum payout is $80.
 - Status: researched only; not signed up; no link on the site.
+
+## Greenshift Affiliate / Referral Program (Greenshift, Wpsoul: WordPress block editor and animation builder plugin for building client and business sites; usable by freelance WordPress developers and designers who recommend a block builder) (added 2026-12-30 17:00 Asia/Riyadh)
+- Programme page: https://greenshiftwp.com/partnership-program/ returned HTTP 200, checked 30 December 2026. It says «Earn up to 30% from each sale» and «It's 20% by default from our profit. In some scenarios, if you provide good traffic, you can ask for private affiliate program and you can get 30%». Cookie: 30 days. Commission applies to purchases from the site regardless of the landing page. Last affiliate link has priority. Sources must be legal; no spam or hacking requirement beyond that is stated. Minimum payout: $100, stated as a way to prevent using one's own affiliate link for a discount. Payout method and cookie renewal are not stated on this page.
+- Signup: https://shop.greenshiftwp.com/affiliate-area/ returned HTTP 200 and shows «Register a new affiliate account» with name, username, account email, payment email, website URL and how you will promote. The conditions link on that page points back to the partnership program page. Not submitted.
+- Terms: https://greenshiftwp.com/terms-and-conditions/ returned HTTP 200. It says products cannot be resold on public spaces, forums and social media, and points to the affiliate program if you want to sell the products and get a commission. It does not add a separate commission rate.
+- Not previously listed: «Greenshift» and «Wpsoul» did not appear in opportunities.md before this entry.
+- Fit: medium. Relevant to freelance WordPress developers who build client sites with the block editor. Default commission is 20% of Greenshift profit, not of the sale price, and the minimum payout is $100.
+- Status: researched only; not signed up; no link on the site.
