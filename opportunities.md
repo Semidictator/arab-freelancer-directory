@@ -4462,3 +4462,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «Crocoblock» did not appear in opportunities.md or log.md before this entry.
 - Fit: medium. Relevant to freelance WordPress developers who build client sites with Elementor and Crocoblock. Commission is 50% of a successful purchase, excluding license upgrades. The $400 minimum payout is high for a small directory.
 - Status: researched only; not signed up; no link on the site.
+
+## Contabo Affiliate Program (Contabo GmbH: VPS, VDS and dedicated servers used by freelance developers and agencies hosting client sites or portfolios) (added 2026-12-30 15:00 Asia/Riyadh)
+- Programme page: https://contabo.com/en-us/affiliate-program/ (HTTP 200, read 30 December 2026), titled «Earn money by recommending Contabo VPS and Dedicated Servers». Commission is a fixed amount per new customer's first order, not a recurring percentage. Listed examples include Cloud VPS 4 at €20.00, Cloud VPS 8 at €55.00, and AMD Turin 64 Cores at €250.00. The dedicated-server rows shown with those higher amounts were marked «Out of Stock» on the programme page. If one customer orders multiple products, commission is paid for the product ordered first. Manual approval is required before earning.
+- Signup: https://signup.cj.com/member/signup/publisher/?cid=4639721 redirected to https://public.cj.com/signup/publisher?advertiserId=4639721 and returned HTTP 200, checked 30 December 2026. The form was not submitted.
+- Terms on the programme page: a qualifying order must be paid and not cancelled within the first 30 days. Commission is credited to the CJ account after a 60-day waiting period, then CJ pays by a method it offers for the affiliate's location. Cookie duration is 45 days. Paid advertising may be allowed under certain conditions; affiliates must not bid on Contabo branded keywords and should share planned ads with Contabo in advance for written approval. Recurring commission is not stated.
+- Not previously listed: «Contabo» did not appear in opportunities.md, log.md, or the December log archives before this entry.
+- Fit: medium. Relevant to freelance developers who host client sites on a VPS. The fixed first-order commission is clear, but it is not recurring, and payout goes through CJ.
+- Status: researched only; not signed up; no link on the site.
