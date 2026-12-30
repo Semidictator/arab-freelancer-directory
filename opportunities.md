@@ -4430,3 +4430,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: «Pretty Links» and «PrettyLinks» did not appear in opportunities.md before this entry.
 - Fit: medium. Relevant to freelance marketers and WordPress freelancers. The stated commission is 25% of the first sale, and the cookie is 60 days. Renewal commission is not stated.
 - Status: researched only; not signed up; no link on the site.
+
+
+## WPCode Affiliate Program (WPCode, WPCode, LLC: WordPress code-snippets plugin for inserting PHP, JavaScript, CSS and HTML snippets, conversion pixels and related site customizations; usable by freelance WordPress developers, web designers and site-maintenance freelancers who recommend a snippets plugin) (added 2026-12-30 11:00 Asia/Riyadh)
+- Programme page: https://wpcode.com/affiliates/ (read 30 December 2026), titled «WPCode Affiliate Program». It says: «We will pay you a 20% commission on every sale you generate using your referral link.» Listed examples: Basic $49 earns $9.80; Plus $99 earns $19.80; Pro $199 earns $39.80; Elite $399 earns $79.80. It says affiliates are reviewed manually and approval can take up to 72 hours.
+- Signup: https://library.wpcode.com/affiliate-area/ (HTTP 200, read 30 December 2026), titled «Affiliate Area - WPCode Library». The page links https://library.wpcode.com/register/. Neither form was submitted.
+- Terms: https://library.wpcode.com/affiliate-terms-of-use/ (read 30 December 2026). 20% commission on a new WPCode license purchased through the referral link, based on the total cart amount. No recurring referrals. No commission on the affiliate's own purchases, including a different email address. Commissions older than 30 days are paid in USD to PayPal in the first week of every month, because of a 14-day money-back guarantee. The affiliate must register a PayPal account with the PayPal payouts service. Cookie lifetime: 30 days. A refunded purchase does not earn commission. A dormant account with no visits for 6 months may be temporarily deactivated. Applications can be rejected, including sites outside their industry.
+- Not previously listed: «WPCode» did not appear in opportunities.md before this entry.
+- Fit: medium. Relevant to freelance WordPress developers. Commission is 20% of a new sale only, not recurring. Payout is PayPal.
+- Status: researched only; not signed up; no link on the site.
