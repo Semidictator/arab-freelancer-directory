@@ -4904,3 +4904,12 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: case-insensitive search for «ulysses» in opportunities.md returned 0 before this entry.
 - Fit: medium for freelance writers and editors who already use or review writing apps. The app is for Apple devices. Not signed up. No referral link placed on the site.
 - Unverified: commission duration, cookie window, minimum payout, payout method, and eligibility of a resident of Saudi Arabia or the Gulf.
+
+## Atticus Affiliate Program (Atticus: writing and book-formatting app for authors, working in the browser on desktop and tablet; usable by freelance writers, editors and book formatters who recommend a writing and formatting tool) (added 2027-01-01 19:00 Asia/Riyadh)
+- Programme page: https://www.atticus.io/affiliates/ was read on 1 January 2027. It says «We pay 20% commission on all referrals» and «Earn $29.40 for each sale of Atticus made with your affiliate link». It says to fill out the form below, that the team reviews and approves applications within 72 hours, that the affiliate then receives a personalized link, and that every 30 days the affiliate receives a payout for customers referred in the previous month.
+- Signup: the application form is on the same programme page. Not submitted.
+- Terms: https://www.atticus.io/terms-conditions/ was read on 1 January 2027. The word «affiliate» there referred to company affiliates in the user agreement, not to affiliate-programme terms. The programme page does not state a cookie duration, a minimum payout, a payout method, or whether commission applies only to the first purchase.
+- Price context: https://www.atticus.io/ shows «$249 eBook and Print» and «$147 eBook and Print». $29.40 is 20% of $147. The programme page does not say which listed price the $29.40 example uses, and it does not explain the $249 figure.
+- Not previously listed: case-insensitive search for «atticus» in opportunities.md returned 0 before this entry.
+- Fit: medium for freelance writers, editors and book formatters. The product is aimed at authors formatting ebooks and print books, and it runs as a browser app on desktop and tablet. Not signed up. No referral link placed on the site.
+- Unverified: cookie window, minimum payout, payout method, commission on later purchases, and eligibility of a resident of Saudi Arabia or the Gulf.
