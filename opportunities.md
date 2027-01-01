@@ -4896,3 +4896,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
 - Not previously listed: case-insensitive search for «flocksy» in opportunities.md returned 0 before this entry.
 - Fit: medium for freelance designers and video editors. Not signed up. No referral link placed on the site.
 - Unverified: whether the commission is actually recurring despite the agreement wording; cookie window; payout method and minimum; Gulf eligibility.
+
+## Ulysses Affiliate Program (Ulysses GmbH & Co. KG: writing app for Mac, iPad and iPhone, with iCloud sync; usable by freelance writers, editors and content freelancers who recommend a writing app) (added 2027-01-01 18:00 Asia/Riyadh)
+- Programme page: https://ulysses.app/affiliate/ returned HTTP 200 on 1 January 2027, title «Ulysses › Affiliate Program». It says an affiliate earns 25% commission for every subscriber brought in. It says the affiliate shares a unique affiliate link or offer code and offers the community 25% off the first year of the Ulysses Yearly Plan. It says paid subscriptions attributable to the affiliate are tracked, and commission payments are carried quarterly. Contact given: mail@ulysses.app.
+- Signup: application form on the same page, form action https://wh.ulysses.app/affiliate, method POST. Not submitted.
+- Terms: no separate affiliate terms page was linked from the programme page. The page does not state whether the 25% applies only to the first payment or to renewals, and it does not state a cookie duration, a minimum payout, or a payout method. Pricing page https://ulysses.app/pricing/ returned HTTP 200 and lists the U.S. price as $39.99 per year or $5.99 per month, and says local pricing may differ.
+- Not previously listed: case-insensitive search for «ulysses» in opportunities.md returned 0 before this entry.
+- Fit: medium for freelance writers and editors who already use or review writing apps. The app is for Apple devices. Not signed up. No referral link placed on the site.
+- Unverified: commission duration, cookie window, minimum payout, payout method, and eligibility of a resident of Saudi Arabia or the Gulf.
