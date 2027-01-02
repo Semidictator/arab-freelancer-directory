@@ -5087,3 +5087,11 @@ Note: program availability/terms change; some require residence/tax info. No ref
   - Stats update every 2 hours. Promotional tools include text links, banners and API access for approved affiliates.
 - Not previously listed: case-insensitive search for «currencyfair» in opportunities.md returned 0 before this entry.
 - Fit: relevant to readers who compare international transfers, including freelancers paid from abroad. Commission amount is not published. Territory eligibility for Gulf residents is not confirmed from the fetched FAQ text. Not signed up. No referral link placed on the site.
+
+## N26 Affiliate Program (N26 SE: personal and business bank accounts, with a business plan described on the site as free for freelancers; usable by freelancers and remote workers who write about banking or holding money) (added 2027-01-02 17:00 Asia/Riyadh)
+- Programme page: https://n26.com/en-eu/affiliate read 2 January 2027, about 17:08 Asia/Riyadh (HTTP 200), title «Become N26 Affiliate». It invites affiliate or partnership proposals and says affiliates can publish content and earn money for every acquired user.
+- Commission: the page does not state a commission amount or percentage. It says to create a free account on the affiliate platform, or contact affiliate@n26.com to receive a personalized affiliate partnership offer, plus a fact sheet and creatives.
+- Signup: the programme page links «Become an affiliate» to https://app.impact.com/campaign-promo-signup/N26-Europe.brand?ch=affiliatePage&lang=en . That Impact URL returned HTTP 403 with a Cloudflare challenge page titled «Just a moment...», so the signup form itself was not read. The form was not submitted. No account created.
+- Terms: no separate public affiliate terms page was linked from the fetched programme page. Payout method, cookie duration, and country eligibility were not stated on that page.
+- Not previously listed: case-insensitive search for «n26» in opportunities.md and log.md returned 0 before this entry.
+- Fit: medium. N26 is a bank account, not a freelance payout platform. The site navigation describes Business Standard as «Freelancers bank for free», which is a product description, not an affiliate term. Commission is unpublished. Not signed up. No referral link placed on the site.
